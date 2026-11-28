@@ -1,6 +1,6 @@
 import { ContactEntity } from "../../contact.entity";
-import type { IntegrationSupplierEntity } from "../../integration/supplier/supplier.entity";
+import type { SettingsProviderEntity } from "../../settings/provider.entity";
 export declare class ContactVendorEntity extends ContactEntity {
-    supplier: IntegrationSupplierEntity;
+    supplier: SettingsProviderEntity;
     externalId: string;
 }

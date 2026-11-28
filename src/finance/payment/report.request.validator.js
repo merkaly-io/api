@@ -12,7 +12,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.FinancePaymentReportSearchRequestValidator = exports.FinancePaymentReportRangeRequestValidator = void 0;
 const class_transformer_1 = require("class-transformer");
 const class_validator_1 = require("class-validator");
-const charge_enum_1 = require("../../integration/payment/charge.enum");
+const gateway_charge_enum_1 = require("../../settings/gateway.charge.enum");
 const abstract_validator_1 = require("../../abstract.validator");
 const payment_enum_1 = require("./payment.enum");
 class FinancePaymentReportRangeRequestValidator extends abstract_validator_1.AbstractRequestValidator {
@@ -42,7 +42,7 @@ __decorate([
     __metadata("design:type", String)
 ], FinancePaymentReportSearchRequestValidator.prototype, "org", void 0);
 __decorate([
-    (0, class_validator_1.IsEnum)(charge_enum_1.PaymentChargeStatusEnum),
+    (0, class_validator_1.IsEnum)(gateway_charge_enum_1.SettingsGatewayChargeStatusEnum),
     (0, class_validator_1.IsOptional)(),
     __metadata("design:type", String)
 ], FinancePaymentReportSearchRequestValidator.prototype, "status", void 0);

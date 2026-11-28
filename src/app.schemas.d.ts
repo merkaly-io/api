@@ -37,8 +37,10 @@ export declare abstract class AppSchemas {
         saleItems: string;
         sales: string;
     };
-    static get integration(): {
-        suppliers: string;
+    static get settings(): {
+        gateways: string;
+        gatewaysConfig: string;
+        organization: string;
+        providers: string;
     };
-    static get settings(): string;
 }

@@ -1,6 +1,6 @@
 import { Schema as MongoSchema } from 'mongoose';
 import { AccountUserEntity } from "../../account/user/user.entity";
-import { PaymentPixKeyTypeEnum } from "../../integration/payment/account.enum";
+import { SettingsGatewayPixKeyTypeEnum } from "../../settings/gateway.subaccount.enum";
 import { AbstractEntity } from "../../abstract.entity";
 import { FinanceWithdrawalKindEnum, FinanceWithdrawalStatusEnum } from './withdrawal.enum';
 export declare class FinanceWithdrawalHistoryEntity {
@@ -17,7 +17,7 @@ export declare const FinanceWithdrawalHistorySchema: MongoSchema<FinanceWithdraw
     __v: number;
 }>;
 export declare class FinanceWithdrawalPixKeyEntity {
-    type?: PaymentPixKeyTypeEnum | null;
+    type?: SettingsGatewayPixKeyTypeEnum | null;
     masked?: string | null;
 }
 export declare const FinanceWithdrawalPixKeySchema: MongoSchema<FinanceWithdrawalPixKeyEntity, import("mongoose").Model<FinanceWithdrawalPixKeyEntity, any, any, any, import("mongoose").Document<unknown, any, FinanceWithdrawalPixKeyEntity, any, {}> & FinanceWithdrawalPixKeyEntity & {

@@ -56,13 +56,13 @@ class AppSchemas {
             sales: 'order.sales',
         };
     }
-    static get integration() {
-        return {
-            suppliers: 'integration.suppliers',
-        };
-    }
     static get settings() {
-        return 'settings';
+        return {
+            gateways: 'settings.gateways',
+            gatewaysConfig: 'settings.gateways.config',
+            organization: 'settings',
+            providers: 'settings.providers',
+        };
     }
 }
 exports.AppSchemas = AppSchemas;

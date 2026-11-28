@@ -1,6 +1,6 @@
 import type { FinancePaymentMethodEnum, FinancePaymentStatusEnum } from './payment.enum';
-import type { PaymentChargeStatusEnum } from "../../integration/payment/charge.enum";
-export type FinancePaymentReportStatus = PaymentChargeStatusEnum;
+import type { SettingsGatewayChargeStatusEnum } from "../../settings/gateway.charge.enum";
+export type FinancePaymentReportStatus = SettingsGatewayChargeStatusEnum;
 export interface FinancePaymentReportTotal {
     amount: number;
     count: number;

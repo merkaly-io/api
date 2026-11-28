@@ -1,0 +1,13 @@
+export declare enum SettingsGatewayChargeStatusEnum {
+    PENDING = "PENDING",
+    IN_PROCESS = "IN_PROCESS",
+    APPROVED = "APPROVED",
+    SETTLED = "SETTLED",
+    MANUAL = "MANUAL",
+    REFUNDING = "REFUNDING",
+    REFUNDED = "REFUNDED",
+    DISPUTED = "DISPUTED",
+    CHARGEBACK_LOST = "CHARGEBACK_LOST",
+    CANCELLED = "CANCELLED",
+    EXPIRED = "EXPIRED"
+}
