@@ -33,6 +33,7 @@ export declare class FinanceDebtEntity extends AbstractEntity {
     amount: number;
     reason: FinanceDebtReasonEnum;
     payment: FinancePaymentEntity | string;
+    refund?: string | null;
     status: FinanceDebtStatusEnum;
     history: FinanceDebtHistoryEntity[];
     collected?: FinanceDebtCollectedEntity | null;

@@ -4,6 +4,7 @@ exports.FinanceDebtStatusEnum = exports.FinanceDebtReasonEnum = void 0;
 var FinanceDebtReasonEnum;
 (function (FinanceDebtReasonEnum) {
     FinanceDebtReasonEnum["REFUND_FEE"] = "REFUND_FEE";
+    FinanceDebtReasonEnum["REFUND_SHARE"] = "REFUND_SHARE";
 })(FinanceDebtReasonEnum || (exports.FinanceDebtReasonEnum = FinanceDebtReasonEnum = {}));
 var FinanceDebtStatusEnum;
 (function (FinanceDebtStatusEnum) {

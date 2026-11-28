@@ -3,10 +3,6 @@ export interface SupplierQuoteRequest {
     externalVariantId: string;
     quantity: number;
 }
-export interface SupplierImportTaxBracket {
-    rate: number;
-    upTo: number | null;
-}
 export interface SupplierQuote extends SupplierQuoteRequest {
     available: boolean;
     currency: string;
@@ -19,7 +15,6 @@ export interface SupplierQuote extends SupplierQuoteRequest {
     freightService?: string;
     platformShipping?: boolean;
     freeShippingThreshold?: number;
-    taxBrackets?: SupplierImportTaxBracket[];
     shipsFrom?: string;
     deliveryDays?: {
         max?: number;

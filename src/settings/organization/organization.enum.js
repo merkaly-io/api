@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.SettingsOrganizationStoreNameReasonEnum = exports.SettingsOrganizationSocialEnum = exports.SettingsOrganizationBrandingAssetEnum = void 0;
+exports.SettingsOrganizationPlanEnum = exports.SettingsOrganizationStoreNameReasonEnum = exports.SettingsOrganizationSocialEnum = exports.SettingsOrganizationBrandingAssetEnum = void 0;
 var SettingsOrganizationBrandingAssetEnum;
 (function (SettingsOrganizationBrandingAssetEnum) {
     SettingsOrganizationBrandingAssetEnum["FAVICON"] = "favicon";
@@ -24,4 +24,10 @@ var SettingsOrganizationStoreNameReasonEnum;
     SettingsOrganizationStoreNameReasonEnum["SAME"] = "same";
     SettingsOrganizationStoreNameReasonEnum["TAKEN"] = "taken";
 })(SettingsOrganizationStoreNameReasonEnum || (exports.SettingsOrganizationStoreNameReasonEnum = SettingsOrganizationStoreNameReasonEnum = {}));
+var SettingsOrganizationPlanEnum;
+(function (SettingsOrganizationPlanEnum) {
+    SettingsOrganizationPlanEnum["STARTER"] = "STARTER";
+    SettingsOrganizationPlanEnum["SELLING"] = "SELLING";
+    SettingsOrganizationPlanEnum["SCALING"] = "SCALING";
+})(SettingsOrganizationPlanEnum || (exports.SettingsOrganizationPlanEnum = SettingsOrganizationPlanEnum = {}));
 //# sourceMappingURL=organization.enum.js.map
