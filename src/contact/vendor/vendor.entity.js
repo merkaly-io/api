@@ -21,7 +21,7 @@ let ContactVendorEntity = class ContactVendorEntity extends contact_entity_1.Con
 };
 exports.ContactVendorEntity = ContactVendorEntity;
 __decorate([
-    (0, mongoose_1.Prop)({ ref: app_schemas_1.AppSchemas.integration.suppliers, required: true, type: mongoose_2.Schema.Types.ObjectId }),
+    (0, mongoose_1.Prop)({ ref: app_schemas_1.AppSchemas.settings.providers, required: true, type: mongoose_2.Schema.Types.ObjectId }),
     __metadata("design:type", Function)
 ], ContactVendorEntity.prototype, "supplier", void 0);
 __decorate([

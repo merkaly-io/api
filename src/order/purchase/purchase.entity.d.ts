@@ -1,12 +1,12 @@
 import { Schema as MongoSchema } from 'mongoose';
 import { ContactVendorEntity } from "../../contact/vendor/vendor.entity";
-import { SupplierErrorCodeEnum, SupplierProviderEnum } from "../../integration/supplier/provider.enum";
+import { SettingsProviderErrorCodeEnum, SettingsProviderEnum } from "../../settings/provider.enum";
 import { ItemEntity } from "../item/item.entity";
 import { TransactionEntity } from "../../transaction.entity";
 import { OrderPurchaseStatusEnum } from './purchase.enum';
 import type { OrderSaleEntity } from '../sale/sale.entity';
 export declare class OrderPurchaseSupplierErrorEntity {
-    code: SupplierErrorCodeEnum | null;
+    code: SettingsProviderErrorCodeEnum | null;
     message: string;
 }
 export declare const OrderPurchaseSupplierErrorSchema: MongoSchema<OrderPurchaseSupplierErrorEntity, import("mongoose").Model<OrderPurchaseSupplierErrorEntity, any, any, any, import("mongoose").Document<unknown, any, OrderPurchaseSupplierErrorEntity, any, {}> & OrderPurchaseSupplierErrorEntity & {
@@ -64,7 +64,7 @@ export declare const OrderPurchaseLogisticsSchema: MongoSchema<OrderPurchaseLogi
     __v: number;
 }>;
 export declare class OrderPurchaseSupplierOrderEntity {
-    provider: SupplierProviderEnum;
+    provider: SettingsProviderEnum;
     orderIds: string[];
     orders?: OrderPurchaseSupplierOrderPartEntity[];
     reference?: string;

@@ -13,8 +13,8 @@ exports.FinancePaymentEntity = exports.FinancePaymentSplitSchema = exports.Finan
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../app.schemas");
-const charge_enum_1 = require("../../integration/payment/charge.enum");
 const sale_entity_1 = require("../../order/sale/sale.entity");
+const gateway_charge_enum_1 = require("../../settings/gateway.charge.enum");
 const abstract_entity_1 = require("../../abstract.entity");
 const debt_enum_1 = require("../debt/debt.enum");
 const payment_enum_1 = require("./payment.enum");
@@ -44,7 +44,7 @@ __decorate([
     __metadata("design:type", String)
 ], FinancePaymentGatewayEntity.prototype, "method", void 0);
 __decorate([
-    (0, mongoose_1.Prop)({ enum: charge_enum_1.PaymentChargeStatusEnum, required: true, type: String }),
+    (0, mongoose_1.Prop)({ enum: gateway_charge_enum_1.SettingsGatewayChargeStatusEnum, required: true, type: String }),
     __metadata("design:type", String)
 ], FinancePaymentGatewayEntity.prototype, "status", void 0);
 __decorate([
@@ -95,7 +95,7 @@ __decorate([
     __metadata("design:type", String)
 ], FinancePaymentAttemptEntity.prototype, "method", void 0);
 __decorate([
-    (0, mongoose_1.Prop)({ enum: charge_enum_1.PaymentChargeStatusEnum, required: true, type: String }),
+    (0, mongoose_1.Prop)({ enum: gateway_charge_enum_1.SettingsGatewayChargeStatusEnum, required: true, type: String }),
     __metadata("design:type", String)
 ], FinancePaymentAttemptEntity.prototype, "status", void 0);
 __decorate([

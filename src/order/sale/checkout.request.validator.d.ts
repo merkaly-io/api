@@ -1,6 +1,6 @@
 import { AbstractRequestValidator } from "../../abstract.validator";
 import { SaleDeliveryRequestValidator } from './delivery.request.validator';
-import type { StorePaymentMethod } from "../../integration/payment/charge";
+import type { SettingsGatewayStoreMethod } from "../../settings/gateway.charge";
 export declare class CheckoutItemRequestValidator extends AbstractRequestValidator {
     product: string;
     variant: string;
@@ -11,5 +11,5 @@ export declare class CreateCheckoutRequestValidator extends AbstractRequestValid
     delivery: SaleDeliveryRequestValidator;
     notes?: string;
     quotedTotal: number;
-    method?: StorePaymentMethod;
+    method?: SettingsGatewayStoreMethod;
 }

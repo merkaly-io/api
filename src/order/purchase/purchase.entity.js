@@ -14,8 +14,8 @@ const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../app.schemas");
 const vendor_entity_1 = require("../../contact/vendor/vendor.entity");
-const provider_enum_1 = require("../../integration/supplier/provider.enum");
 const purchase_item_schema_1 = require("../schemas/purchase.item.schema");
+const provider_enum_1 = require("../../settings/provider.enum");
 const abstract_entity_1 = require("../../abstract.entity");
 const transaction_entity_1 = require("../../transaction.entity");
 const purchase_enum_1 = require("./purchase.enum");
@@ -26,7 +26,7 @@ let OrderPurchaseSupplierErrorEntity = class OrderPurchaseSupplierErrorEntity {
 };
 exports.OrderPurchaseSupplierErrorEntity = OrderPurchaseSupplierErrorEntity;
 __decorate([
-    (0, mongoose_1.Prop)({ default: null, enum: provider_enum_1.SupplierErrorCodeEnum, type: String }),
+    (0, mongoose_1.Prop)({ default: null, enum: provider_enum_1.SettingsProviderErrorCodeEnum, type: String }),
     __metadata("design:type", String)
 ], OrderPurchaseSupplierErrorEntity.prototype, "code", void 0);
 __decorate([
@@ -132,7 +132,7 @@ let OrderPurchaseSupplierOrderEntity = class OrderPurchaseSupplierOrderEntity {
 };
 exports.OrderPurchaseSupplierOrderEntity = OrderPurchaseSupplierOrderEntity;
 __decorate([
-    (0, mongoose_1.Prop)({ enum: provider_enum_1.SupplierProviderEnum, required: true, type: String }),
+    (0, mongoose_1.Prop)({ enum: provider_enum_1.SettingsProviderEnum, required: true, type: String }),
     __metadata("design:type", String)
 ], OrderPurchaseSupplierOrderEntity.prototype, "provider", void 0);
 __decorate([

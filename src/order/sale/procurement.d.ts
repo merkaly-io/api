@@ -1,5 +1,5 @@
-import type { SupplierProviderEnum } from "../../integration/supplier/provider.enum";
-import type { SupplierQuote } from "../../integration/supplier/quote";
+import type { SettingsProviderEnum } from "../../settings/provider.enum";
+import type { SettingsProviderQuote } from "../../settings/provider.quote";
 export interface ProcurementLine {
     item: string;
     product: {
@@ -17,12 +17,12 @@ export interface ProcurementLine {
     quotedUnitCost?: number;
     shippingCost?: number;
     taxCost?: number;
-    quote?: SupplierQuote;
+    quote?: SettingsProviderQuote;
 }
 export interface ProcurementGroup {
     supplier: {
         id: string;
-        provider: SupplierProviderEnum;
+        provider: SettingsProviderEnum;
     };
     vendors: {
         id: string;

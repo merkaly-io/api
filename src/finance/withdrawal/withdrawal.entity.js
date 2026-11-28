@@ -13,7 +13,7 @@ exports.FinanceWithdrawalEntity = exports.FinanceWithdrawalGatewaySchema = expor
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../app.schemas");
-const account_enum_1 = require("../../integration/payment/account.enum");
+const gateway_subaccount_enum_1 = require("../../settings/gateway.subaccount.enum");
 const abstract_entity_1 = require("../../abstract.entity");
 const withdrawal_enum_1 = require("./withdrawal.enum");
 const cents = { validate: { validator: Number.isInteger } };
@@ -40,7 +40,11 @@ let FinanceWithdrawalPixKeyEntity = class FinanceWithdrawalPixKeyEntity {
 };
 exports.FinanceWithdrawalPixKeyEntity = FinanceWithdrawalPixKeyEntity;
 __decorate([
-    (0, mongoose_1.Prop)({ default: null, enum: [...Object.values(account_enum_1.PaymentPixKeyTypeEnum), null], type: String }),
+    (0, mongoose_1.Prop)({
+        default: null,
+        enum: [...Object.values(gateway_subaccount_enum_1.SettingsGatewayPixKeyTypeEnum), null],
+        type: String,
+    }),
     __metadata("design:type", String)
 ], FinanceWithdrawalPixKeyEntity.prototype, "type", void 0);
 __decorate([

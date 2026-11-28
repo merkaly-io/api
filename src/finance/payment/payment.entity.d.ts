@@ -1,6 +1,6 @@
 import { Schema as MongoSchema } from 'mongoose';
-import { PaymentChargeStatusEnum } from "../../integration/payment/charge.enum";
 import { OrderSaleEntity } from "../../order/sale/sale.entity";
+import { SettingsGatewayChargeStatusEnum } from "../../settings/gateway.charge.enum";
 import { AbstractEntity } from "../../abstract.entity";
 import { StatusEntity } from "../../status.plugin";
 import { ITransitionable } from "../../transitionable.types";
@@ -16,7 +16,7 @@ export declare class FinancePaymentGatewayEntity {
     provider: string;
     reference?: string | null;
     method: FinancePaymentMethodEnum;
-    status: PaymentChargeStatusEnum;
+    status: SettingsGatewayChargeStatusEnum;
     providerStatus?: string | null;
     attempt: number;
     amount: number;
@@ -36,7 +36,7 @@ export declare const FinancePaymentGatewaySchema: MongoSchema<FinancePaymentGate
 export declare class FinancePaymentAttemptEntity {
     reference?: string | null;
     method: FinancePaymentMethodEnum;
-    status: PaymentChargeStatusEnum;
+    status: SettingsGatewayChargeStatusEnum;
     providerStatus?: string | null;
     amount: number;
     expiresAt?: Date | null;
