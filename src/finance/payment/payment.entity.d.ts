@@ -52,8 +52,22 @@ export declare const FinancePaymentAttemptSchema: MongoSchema<FinancePaymentAtte
 } & {
     __v: number;
 }>;
+export declare class FinancePaymentSplitLineEntity {
+    variant: string;
+    profit: number;
+}
+export declare const FinancePaymentSplitLineSchema: MongoSchema<FinancePaymentSplitLineEntity, import("mongoose").Model<FinancePaymentSplitLineEntity, any, any, any, import("mongoose").Document<unknown, any, FinancePaymentSplitLineEntity, any, {}> & FinancePaymentSplitLineEntity & {
+    _id: import("mongoose").Types.ObjectId;
+} & {
+    __v: number;
+}, any>, {}, {}, {}, {}, import("mongoose").DefaultSchemaOptions, FinancePaymentSplitLineEntity, import("mongoose").Document<unknown, {}, import("mongoose").FlatRecord<FinancePaymentSplitLineEntity>, {}, import("mongoose").DefaultSchemaOptions> & import("mongoose").FlatRecord<FinancePaymentSplitLineEntity> & {
+    _id: import("mongoose").Types.ObjectId;
+} & {
+    __v: number;
+}>;
 export declare class FinancePaymentSplitEntity {
-    percentage: number;
+    amount: number;
+    lines: FinancePaymentSplitLineEntity[];
     status?: string | null;
     error?: string | null;
 }

@@ -53,6 +53,7 @@ let FinanceDebtEntity = class FinanceDebtEntity extends abstract_entity_1.Abstra
     amount;
     reason;
     payment;
+    refund;
     status;
     history = [];
     collected;
@@ -70,6 +71,10 @@ __decorate([
     (0, mongoose_1.Prop)({ ref: app_schemas_1.AppSchemas.finance.payments, required: true, type: mongoose_2.Schema.Types.ObjectId }),
     __metadata("design:type", Object)
 ], FinanceDebtEntity.prototype, "payment", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: null, ref: app_schemas_1.AppSchemas.finance.refunds, type: mongoose_2.Schema.Types.ObjectId }),
+    __metadata("design:type", String)
+], FinanceDebtEntity.prototype, "refund", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: debt_enum_1.FinanceDebtStatusEnum.OPEN, enum: debt_enum_1.FinanceDebtStatusEnum, type: String }),
     __metadata("design:type", String)

@@ -18,3 +18,8 @@ export declare enum SettingsOrganizationStoreNameReasonEnum {
     SAME = "same",
     TAKEN = "taken"
 }
+export declare enum SettingsOrganizationPlanEnum {
+    STARTER = "STARTER",
+    SELLING = "SELLING",
+    SCALING = "SCALING"
+}

@@ -47,6 +47,7 @@ export interface ProcurementQuote {
     destination: {
         country: string;
         source: 'order' | 'market';
+        state?: string;
     };
     groups: ProcurementGroup[];
 }

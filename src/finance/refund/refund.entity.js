@@ -63,6 +63,7 @@ let FinanceRefundEntity = class FinanceRefundEntity extends abstract_entity_1.Ab
     gateway;
     refundedAt;
     error;
+    storeShare;
 };
 exports.FinanceRefundEntity = FinanceRefundEntity;
 __decorate([
@@ -105,6 +106,10 @@ __decorate([
     (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
     __metadata("design:type", String)
 ], FinanceRefundEntity.prototype, "error", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: 0, min: 0, type: Number, validate: { validator: Number.isInteger } }),
+    __metadata("design:type", Number)
+], FinanceRefundEntity.prototype, "storeShare", void 0);
 exports.FinanceRefundEntity = FinanceRefundEntity = __decorate([
     (0, mongoose_1.Schema)(abstract_entity_1.$collection)
 ], FinanceRefundEntity);

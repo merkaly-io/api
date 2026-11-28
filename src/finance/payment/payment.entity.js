@@ -9,7 +9,7 @@ var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.FinancePaymentEntity = exports.FinancePaymentSplitSchema = exports.FinancePaymentSplitEntity = exports.FinancePaymentAttemptSchema = exports.FinancePaymentAttemptEntity = exports.FinancePaymentGatewaySchema = exports.FinancePaymentGatewayEntity = void 0;
+exports.FinancePaymentEntity = exports.FinancePaymentSplitSchema = exports.FinancePaymentSplitEntity = exports.FinancePaymentSplitLineSchema = exports.FinancePaymentSplitLineEntity = exports.FinancePaymentAttemptSchema = exports.FinancePaymentAttemptEntity = exports.FinancePaymentGatewaySchema = exports.FinancePaymentGatewayEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../app.schemas");
@@ -122,16 +122,38 @@ exports.FinancePaymentAttemptEntity = FinancePaymentAttemptEntity = __decorate([
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
 ], FinancePaymentAttemptEntity);
 exports.FinancePaymentAttemptSchema = mongoose_1.SchemaFactory.createForClass(FinancePaymentAttemptEntity);
+let FinancePaymentSplitLineEntity = class FinancePaymentSplitLineEntity {
+    variant;
+    profit;
+};
+exports.FinancePaymentSplitLineEntity = FinancePaymentSplitLineEntity;
+__decorate([
+    (0, mongoose_1.Prop)({ ref: app_schemas_1.AppSchemas.catalog.variants, required: true, type: mongoose_2.Schema.Types.ObjectId }),
+    __metadata("design:type", String)
+], FinancePaymentSplitLineEntity.prototype, "variant", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true, type: Number, validate: { validator: Number.isSafeInteger } }),
+    __metadata("design:type", Number)
+], FinancePaymentSplitLineEntity.prototype, "profit", void 0);
+exports.FinancePaymentSplitLineEntity = FinancePaymentSplitLineEntity = __decorate([
+    (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
+], FinancePaymentSplitLineEntity);
+exports.FinancePaymentSplitLineSchema = mongoose_1.SchemaFactory.createForClass(FinancePaymentSplitLineEntity);
 let FinancePaymentSplitEntity = class FinancePaymentSplitEntity {
-    percentage;
+    amount;
+    lines;
     status;
     error;
 };
 exports.FinancePaymentSplitEntity = FinancePaymentSplitEntity;
 __decorate([
-    (0, mongoose_1.Prop)({ default: 100, max: 100, min: 0, type: Number }),
+    (0, mongoose_1.Prop)({ default: 0, min: 0, type: Number, validate: { validator: Number.isInteger } }),
     __metadata("design:type", Number)
-], FinancePaymentSplitEntity.prototype, "percentage", void 0);
+], FinancePaymentSplitEntity.prototype, "amount", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: () => [], type: [exports.FinancePaymentSplitLineSchema] }),
+    __metadata("design:type", Array)
+], FinancePaymentSplitEntity.prototype, "lines", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
     __metadata("design:type", String)

@@ -35,4 +35,5 @@ export declare class FinanceRefundEntity extends AbstractEntity {
     gateway?: FinanceRefundGatewayEntity | null;
     refundedAt?: Date | null;
     error?: string | null;
+    storeShare: number;
 }

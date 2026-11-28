@@ -16,5 +16,6 @@ var FinanceMovementKindEnum;
     FinanceMovementKindEnum["SUPPLIER_COST"] = "SUPPLIER_COST";
     FinanceMovementKindEnum["WITHDRAWAL"] = "WITHDRAWAL";
     FinanceMovementKindEnum["REFUND_FEE"] = "REFUND_FEE";
+    FinanceMovementKindEnum["REFUND_SHARE"] = "REFUND_SHARE";
 })(FinanceMovementKindEnum || (exports.FinanceMovementKindEnum = FinanceMovementKindEnum = {}));
 //# sourceMappingURL=movement.enum.js.map
