@@ -58,6 +58,14 @@
       ],
       "client": [
         "types/client"
+      ],
+      "provider": [
+        "enums/provider.enum",
+        "types/provider"
+      ],
+      "alert": [
+        "enums/alert.enum",
+        "types/alert"
       ]
     },
     "@/finance": {
