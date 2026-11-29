@@ -30,7 +30,7 @@ export declare const FinanceWithdrawalPixKeySchema: MongoSchema<FinanceWithdrawa
     __v: number;
 }>;
 export declare class FinanceWithdrawalGatewayEntity {
-    provider: string;
+    name: string;
     reference?: string | null;
     status: string;
     receiptUrl?: string | null;

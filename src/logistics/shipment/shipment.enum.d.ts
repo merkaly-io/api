@@ -5,7 +5,7 @@ export declare enum LogisticsShipmentStatusEnum {
     EXCEPTION = "EXCEPTION"
 }
 export declare enum LogisticsShipmentSourceEnum {
-    SUPPLIER = "SUPPLIER",
+    PROVIDER = "PROVIDER",
     MERCHANT = "MERCHANT",
     CARRIER = "CARRIER",
     BUYER = "BUYER"

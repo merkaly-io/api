@@ -7,7 +7,7 @@ export class OrderSaleTransition extends AbstractTransition {
         [sale_enum_1.OrderSaleStatusEnum.TO_ORDER]: [],
         [sale_enum_1.OrderSaleStatusEnum.TO_PAY]: [],
         [sale_enum_1.OrderSaleStatusEnum.ORDERED]: [],
-        [sale_enum_1.OrderSaleStatusEnum.SUPPLIER_CANCELLED]: [],
+        [sale_enum_1.OrderSaleStatusEnum.PROVIDER_CANCELLED]: [],
         [sale_enum_1.OrderSaleStatusEnum.SHIPPED]: [],
         [sale_enum_1.OrderSaleStatusEnum.DELIVERED]: [],
         [sale_enum_1.OrderSaleStatusEnum.CANCELLED]: [],

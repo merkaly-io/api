@@ -16,7 +16,7 @@ const app_schemas_1 = require("../../app.schemas");
 const abstract_entity_1 = require("../../abstract.entity");
 const refund_enum_1 = require("./refund.enum");
 let FinanceRefundGatewayEntity = class FinanceRefundGatewayEntity {
-    provider;
+    name;
     reference;
     status;
     receiptUrl;
@@ -27,7 +27,7 @@ exports.FinanceRefundGatewayEntity = FinanceRefundGatewayEntity;
 __decorate([
     (0, mongoose_1.Prop)({ required: true, trim: true, type: String }),
     __metadata("design:type", String)
-], FinanceRefundGatewayEntity.prototype, "provider", void 0);
+], FinanceRefundGatewayEntity.prototype, "name", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
     __metadata("design:type", String)
@@ -55,7 +55,7 @@ exports.FinanceRefundGatewaySchema = mongoose_1.SchemaFactory.createForClass(Fin
 let FinanceRefundEntity = class FinanceRefundEntity extends abstract_entity_1.AbstractEntity {
     payment;
     purchase;
-    supplierOrderId;
+    providerOrderId;
     amount;
     isPartial;
     origin;
@@ -77,7 +77,7 @@ __decorate([
 __decorate([
     (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
     __metadata("design:type", String)
-], FinanceRefundEntity.prototype, "supplierOrderId", void 0);
+], FinanceRefundEntity.prototype, "providerOrderId", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ min: 0, required: true, type: Number, validate: { validator: Number.isInteger } }),
     __metadata("design:type", Number)

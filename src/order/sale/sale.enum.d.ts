@@ -3,7 +3,7 @@ export declare enum OrderSaleStatusEnum {
     TO_ORDER = "TO_ORDER",
     TO_PAY = "TO_PAY",
     ORDERED = "ORDERED",
-    SUPPLIER_CANCELLED = "SUPPLIER_CANCELLED",
+    PROVIDER_CANCELLED = "PROVIDER_CANCELLED",
     SHIPPED = "SHIPPED",
     DELIVERED = "DELIVERED",
     CANCELLED = "CANCELLED"
@@ -14,7 +14,7 @@ export declare const SALE_CANCELLABLE_STATUSES: readonly OrderSaleStatusEnum[];
 export declare enum OrderSaleCancelByEnum {
     BUYER = "BUYER",
     MERCHANT = "MERCHANT",
-    SUPPLIER = "SUPPLIER"
+    PROVIDER = "PROVIDER"
 }
 export declare const SALE_REFUND_DAYS = 7;
 export declare const SALE_REFUND_MS: number;

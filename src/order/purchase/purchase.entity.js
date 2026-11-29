@@ -9,7 +9,7 @@ var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.OrderPurchaseEntity = exports.OrderPurchaseSupplierOrderSchema = exports.OrderPurchaseSupplierOrderEntity = exports.OrderPurchaseLogisticsSchema = exports.OrderPurchaseLogisticsEntity = exports.OrderPurchaseSupplierOrderPartSchema = exports.OrderPurchaseSupplierOrderPartEntity = exports.OrderPurchaseSupplierOrderItemSchema = exports.OrderPurchaseSupplierOrderItemEntity = exports.OrderPurchaseSupplierErrorSchema = exports.OrderPurchaseSupplierErrorEntity = void 0;
+exports.OrderPurchaseEntity = exports.OrderPurchaseProviderOrderSchema = exports.OrderPurchaseProviderOrderEntity = exports.OrderPurchaseLogisticsSchema = exports.OrderPurchaseLogisticsEntity = exports.OrderPurchaseProviderOrderPartSchema = exports.OrderPurchaseProviderOrderPartEntity = exports.OrderPurchaseProviderOrderItemSchema = exports.OrderPurchaseProviderOrderItemEntity = exports.OrderPurchaseProviderErrorSchema = exports.OrderPurchaseProviderErrorEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../app.schemas");
@@ -20,41 +20,41 @@ const abstract_entity_1 = require("../../abstract.entity");
 const transaction_entity_1 = require("../../transaction.entity");
 const purchase_enum_1 = require("./purchase.enum");
 const isCentsOrNull = (value) => value == null || Number.isInteger(value);
-let OrderPurchaseSupplierErrorEntity = class OrderPurchaseSupplierErrorEntity {
+let OrderPurchaseProviderErrorEntity = class OrderPurchaseProviderErrorEntity {
     code;
     message;
 };
-exports.OrderPurchaseSupplierErrorEntity = OrderPurchaseSupplierErrorEntity;
+exports.OrderPurchaseProviderErrorEntity = OrderPurchaseProviderErrorEntity;
 __decorate([
     (0, mongoose_1.Prop)({ default: null, enum: provider_enum_1.SettingsProviderErrorCodeEnum, type: String }),
     __metadata("design:type", String)
-], OrderPurchaseSupplierErrorEntity.prototype, "code", void 0);
+], OrderPurchaseProviderErrorEntity.prototype, "code", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ required: true, type: String }),
     __metadata("design:type", String)
-], OrderPurchaseSupplierErrorEntity.prototype, "message", void 0);
-exports.OrderPurchaseSupplierErrorEntity = OrderPurchaseSupplierErrorEntity = __decorate([
+], OrderPurchaseProviderErrorEntity.prototype, "message", void 0);
+exports.OrderPurchaseProviderErrorEntity = OrderPurchaseProviderErrorEntity = __decorate([
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
-], OrderPurchaseSupplierErrorEntity);
-exports.OrderPurchaseSupplierErrorSchema = mongoose_1.SchemaFactory.createForClass(OrderPurchaseSupplierErrorEntity);
-let OrderPurchaseSupplierOrderItemEntity = class OrderPurchaseSupplierOrderItemEntity {
+], OrderPurchaseProviderErrorEntity);
+exports.OrderPurchaseProviderErrorSchema = mongoose_1.SchemaFactory.createForClass(OrderPurchaseProviderErrorEntity);
+let OrderPurchaseProviderOrderItemEntity = class OrderPurchaseProviderOrderItemEntity {
     item;
     quantity;
 };
-exports.OrderPurchaseSupplierOrderItemEntity = OrderPurchaseSupplierOrderItemEntity;
+exports.OrderPurchaseProviderOrderItemEntity = OrderPurchaseProviderOrderItemEntity;
 __decorate([
     (0, mongoose_1.Prop)({ required: true, type: mongoose_2.Schema.Types.ObjectId }),
     __metadata("design:type", String)
-], OrderPurchaseSupplierOrderItemEntity.prototype, "item", void 0);
+], OrderPurchaseProviderOrderItemEntity.prototype, "item", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ min: 1, required: true, type: Number }),
     __metadata("design:type", Number)
-], OrderPurchaseSupplierOrderItemEntity.prototype, "quantity", void 0);
-exports.OrderPurchaseSupplierOrderItemEntity = OrderPurchaseSupplierOrderItemEntity = __decorate([
+], OrderPurchaseProviderOrderItemEntity.prototype, "quantity", void 0);
+exports.OrderPurchaseProviderOrderItemEntity = OrderPurchaseProviderOrderItemEntity = __decorate([
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
-], OrderPurchaseSupplierOrderItemEntity);
-exports.OrderPurchaseSupplierOrderItemSchema = mongoose_1.SchemaFactory.createForClass(OrderPurchaseSupplierOrderItemEntity);
-let OrderPurchaseSupplierOrderPartEntity = class OrderPurchaseSupplierOrderPartEntity {
+], OrderPurchaseProviderOrderItemEntity);
+exports.OrderPurchaseProviderOrderItemSchema = mongoose_1.SchemaFactory.createForClass(OrderPurchaseProviderOrderItemEntity);
+let OrderPurchaseProviderOrderPartEntity = class OrderPurchaseProviderOrderPartEntity {
     id;
     status;
     rawStatus;
@@ -64,43 +64,43 @@ let OrderPurchaseSupplierOrderPartEntity = class OrderPurchaseSupplierOrderPartE
     taxCost;
     cancelledAt;
 };
-exports.OrderPurchaseSupplierOrderPartEntity = OrderPurchaseSupplierOrderPartEntity;
+exports.OrderPurchaseProviderOrderPartEntity = OrderPurchaseProviderOrderPartEntity;
 __decorate([
     (0, mongoose_1.Prop)({ required: true, type: String }),
     __metadata("design:type", String)
-], OrderPurchaseSupplierOrderPartEntity.prototype, "id", void 0);
+], OrderPurchaseProviderOrderPartEntity.prototype, "id", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, enum: [...Object.values(purchase_enum_1.OrderPurchaseStatusEnum), null], type: String }),
     __metadata("design:type", String)
-], OrderPurchaseSupplierOrderPartEntity.prototype, "status", void 0);
+], OrderPurchaseProviderOrderPartEntity.prototype, "status", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: String }),
     __metadata("design:type", String)
-], OrderPurchaseSupplierOrderPartEntity.prototype, "rawStatus", void 0);
+], OrderPurchaseProviderOrderPartEntity.prototype, "rawStatus", void 0);
 __decorate([
-    (0, mongoose_1.Prop)({ default: () => [], type: [exports.OrderPurchaseSupplierOrderItemSchema] }),
+    (0, mongoose_1.Prop)({ default: () => [], type: [exports.OrderPurchaseProviderOrderItemSchema] }),
     __metadata("design:type", Array)
-], OrderPurchaseSupplierOrderPartEntity.prototype, "items", void 0);
+], OrderPurchaseProviderOrderPartEntity.prototype, "items", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, min: 0, type: Number, validate: { validator: isCentsOrNull } }),
     __metadata("design:type", Number)
-], OrderPurchaseSupplierOrderPartEntity.prototype, "productCost", void 0);
+], OrderPurchaseProviderOrderPartEntity.prototype, "productCost", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, min: 0, type: Number, validate: { validator: isCentsOrNull } }),
     __metadata("design:type", Number)
-], OrderPurchaseSupplierOrderPartEntity.prototype, "shippingCost", void 0);
+], OrderPurchaseProviderOrderPartEntity.prototype, "shippingCost", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, min: 0, type: Number, validate: { validator: isCentsOrNull } }),
     __metadata("design:type", Number)
-], OrderPurchaseSupplierOrderPartEntity.prototype, "taxCost", void 0);
+], OrderPurchaseProviderOrderPartEntity.prototype, "taxCost", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: Date }),
     __metadata("design:type", Date)
-], OrderPurchaseSupplierOrderPartEntity.prototype, "cancelledAt", void 0);
-exports.OrderPurchaseSupplierOrderPartEntity = OrderPurchaseSupplierOrderPartEntity = __decorate([
+], OrderPurchaseProviderOrderPartEntity.prototype, "cancelledAt", void 0);
+exports.OrderPurchaseProviderOrderPartEntity = OrderPurchaseProviderOrderPartEntity = __decorate([
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
-], OrderPurchaseSupplierOrderPartEntity);
-exports.OrderPurchaseSupplierOrderPartSchema = mongoose_1.SchemaFactory.createForClass(OrderPurchaseSupplierOrderPartEntity);
+], OrderPurchaseProviderOrderPartEntity);
+exports.OrderPurchaseProviderOrderPartSchema = mongoose_1.SchemaFactory.createForClass(OrderPurchaseProviderOrderPartEntity);
 let OrderPurchaseLogisticsEntity = class OrderPurchaseLogisticsEntity {
     sku;
     service;
@@ -118,7 +118,7 @@ exports.OrderPurchaseLogisticsEntity = OrderPurchaseLogisticsEntity = __decorate
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
 ], OrderPurchaseLogisticsEntity);
 exports.OrderPurchaseLogisticsSchema = mongoose_1.SchemaFactory.createForClass(OrderPurchaseLogisticsEntity);
-let OrderPurchaseSupplierOrderEntity = class OrderPurchaseSupplierOrderEntity {
+let OrderPurchaseProviderOrderEntity = class OrderPurchaseProviderOrderEntity {
     provider;
     orderIds = [];
     orders = [];
@@ -130,51 +130,51 @@ let OrderPurchaseSupplierOrderEntity = class OrderPurchaseSupplierOrderEntity {
     error;
     paidAfterCancelAt;
 };
-exports.OrderPurchaseSupplierOrderEntity = OrderPurchaseSupplierOrderEntity;
+exports.OrderPurchaseProviderOrderEntity = OrderPurchaseProviderOrderEntity;
 __decorate([
     (0, mongoose_1.Prop)({ enum: provider_enum_1.SettingsProviderEnum, required: true, type: String }),
     __metadata("design:type", String)
-], OrderPurchaseSupplierOrderEntity.prototype, "provider", void 0);
+], OrderPurchaseProviderOrderEntity.prototype, "provider", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: () => [], type: [String] }),
     __metadata("design:type", Array)
-], OrderPurchaseSupplierOrderEntity.prototype, "orderIds", void 0);
+], OrderPurchaseProviderOrderEntity.prototype, "orderIds", void 0);
 __decorate([
-    (0, mongoose_1.Prop)({ default: () => [], type: [exports.OrderPurchaseSupplierOrderPartSchema] }),
+    (0, mongoose_1.Prop)({ default: () => [], type: [exports.OrderPurchaseProviderOrderPartSchema] }),
     __metadata("design:type", Array)
-], OrderPurchaseSupplierOrderEntity.prototype, "orders", void 0);
+], OrderPurchaseProviderOrderEntity.prototype, "orders", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: String }),
     __metadata("design:type", String)
-], OrderPurchaseSupplierOrderEntity.prototype, "reference", void 0);
+], OrderPurchaseProviderOrderEntity.prototype, "reference", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: String }),
     __metadata("design:type", String)
-], OrderPurchaseSupplierOrderEntity.prototype, "rawStatus", void 0);
+], OrderPurchaseProviderOrderEntity.prototype, "rawStatus", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ required: true, type: Date }),
     __metadata("design:type", Date)
-], OrderPurchaseSupplierOrderEntity.prototype, "placedAt", void 0);
+], OrderPurchaseProviderOrderEntity.prototype, "placedAt", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: Date }),
     __metadata("design:type", Date)
-], OrderPurchaseSupplierOrderEntity.prototype, "syncedAt", void 0);
+], OrderPurchaseProviderOrderEntity.prototype, "syncedAt", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: Date }),
     __metadata("design:type", Date)
-], OrderPurchaseSupplierOrderEntity.prototype, "payExpiryDate", void 0);
+], OrderPurchaseProviderOrderEntity.prototype, "payExpiryDate", void 0);
 __decorate([
-    (0, mongoose_1.Prop)({ default: null, type: exports.OrderPurchaseSupplierErrorSchema }),
-    __metadata("design:type", OrderPurchaseSupplierErrorEntity)
-], OrderPurchaseSupplierOrderEntity.prototype, "error", void 0);
+    (0, mongoose_1.Prop)({ default: null, type: exports.OrderPurchaseProviderErrorSchema }),
+    __metadata("design:type", OrderPurchaseProviderErrorEntity)
+], OrderPurchaseProviderOrderEntity.prototype, "error", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: Date }),
     __metadata("design:type", Date)
-], OrderPurchaseSupplierOrderEntity.prototype, "paidAfterCancelAt", void 0);
-exports.OrderPurchaseSupplierOrderEntity = OrderPurchaseSupplierOrderEntity = __decorate([
+], OrderPurchaseProviderOrderEntity.prototype, "paidAfterCancelAt", void 0);
+exports.OrderPurchaseProviderOrderEntity = OrderPurchaseProviderOrderEntity = __decorate([
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
-], OrderPurchaseSupplierOrderEntity);
-exports.OrderPurchaseSupplierOrderSchema = mongoose_1.SchemaFactory.createForClass(OrderPurchaseSupplierOrderEntity);
+], OrderPurchaseProviderOrderEntity);
+exports.OrderPurchaseProviderOrderSchema = mongoose_1.SchemaFactory.createForClass(OrderPurchaseProviderOrderEntity);
 let OrderPurchaseEntity = class OrderPurchaseEntity extends transaction_entity_1.TransactionEntity {
     vendor;
     sale;
@@ -183,7 +183,7 @@ let OrderPurchaseEntity = class OrderPurchaseEntity extends transaction_entity_1
     taxCost;
     chargedAt;
     logistics = [];
-    supplierOrder;
+    providerOrder;
 };
 exports.OrderPurchaseEntity = OrderPurchaseEntity;
 __decorate([
@@ -232,9 +232,9 @@ __decorate([
     __metadata("design:type", Array)
 ], OrderPurchaseEntity.prototype, "logistics", void 0);
 __decorate([
-    (0, mongoose_1.Prop)({ default: null, type: exports.OrderPurchaseSupplierOrderSchema }),
-    __metadata("design:type", OrderPurchaseSupplierOrderEntity)
-], OrderPurchaseEntity.prototype, "supplierOrder", void 0);
+    (0, mongoose_1.Prop)({ default: null, type: exports.OrderPurchaseProviderOrderSchema }),
+    __metadata("design:type", OrderPurchaseProviderOrderEntity)
+], OrderPurchaseEntity.prototype, "providerOrder", void 0);
 exports.OrderPurchaseEntity = OrderPurchaseEntity = __decorate([
     (0, mongoose_1.Schema)(abstract_entity_1.$collection)
 ], OrderPurchaseEntity);

@@ -20,7 +20,7 @@ export interface ProcurementLine {
     quote?: SettingsProviderQuote;
 }
 export interface ProcurementGroup {
-    supplier: {
+    provider: {
         id: string;
         provider: SettingsProviderEnum;
     };

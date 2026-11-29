@@ -45,10 +45,10 @@ export interface DashboardHomeSale {
     attention: OrderSaleAttentionEnum | null;
 }
 export interface DashboardHomeIntegrations {
-    supplier: SettingsProviderConnectionStatus | null;
+    provider: SettingsProviderConnectionStatus | null;
     payment: SettingsGatewaySubaccountStatus | null;
     balance: SettingsGatewaySubaccountBalance | null;
-    failures: ('supplier' | 'payment' | 'balance')[];
+    failures: ('provider' | 'payment' | 'balance')[];
 }
 export interface DashboardHomeOnboarding {
     products: number;

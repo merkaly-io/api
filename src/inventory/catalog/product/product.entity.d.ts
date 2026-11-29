@@ -1,6 +1,6 @@
 import { Schema as MongoSchema, Types } from 'mongoose';
 import { AssetEntity } from "../../../assets/asset/asset.entity";
-import { CatalogProductSupplierStateEnum } from "./product.supplier.enum";
+import { CatalogProductProviderStateEnum } from "./product.supplier.enum";
 import { AbstractEntity } from "../../../abstract.entity";
 import type { CatalogBrandEntity } from '../brand/brand.entity';
 import type { CatalogCategoryEntity } from '../category/category.entity';
@@ -20,21 +20,21 @@ export declare const CatalogProductPropertySchema: MongoSchema<CatalogProductPro
 } & {
     __v: number;
 }>;
-export declare class CatalogProductSupplierEntity {
+export declare class CatalogProductProviderEntity {
     productId?: string | null;
     handlingDays?: number | null;
     rating?: number | null;
     ratingCount?: number | null;
     soldCount?: number | null;
-    state?: CatalogProductSupplierStateEnum | null;
+    state?: CatalogProductProviderStateEnum | null;
     checkedAt?: Date | null;
     syncedAt?: Date | null;
 }
-export declare const CatalogProductSupplierSchema: MongoSchema<CatalogProductSupplierEntity, import("mongoose").Model<CatalogProductSupplierEntity, any, any, any, import("mongoose").Document<unknown, any, CatalogProductSupplierEntity, any, {}> & CatalogProductSupplierEntity & {
+export declare const CatalogProductProviderSchema: MongoSchema<CatalogProductProviderEntity, import("mongoose").Model<CatalogProductProviderEntity, any, any, any, import("mongoose").Document<unknown, any, CatalogProductProviderEntity, any, {}> & CatalogProductProviderEntity & {
     _id: Types.ObjectId;
 } & {
     __v: number;
-}, any>, {}, {}, {}, {}, import("mongoose").DefaultSchemaOptions, CatalogProductSupplierEntity, import("mongoose").Document<unknown, {}, import("mongoose").FlatRecord<CatalogProductSupplierEntity>, {}, import("mongoose").DefaultSchemaOptions> & import("mongoose").FlatRecord<CatalogProductSupplierEntity> & {
+}, any>, {}, {}, {}, {}, import("mongoose").DefaultSchemaOptions, CatalogProductProviderEntity, import("mongoose").Document<unknown, {}, import("mongoose").FlatRecord<CatalogProductProviderEntity>, {}, import("mongoose").DefaultSchemaOptions> & import("mongoose").FlatRecord<CatalogProductProviderEntity> & {
     _id: Types.ObjectId;
 } & {
     __v: number;
@@ -45,10 +45,10 @@ export declare class CatalogProductEntity extends AbstractEntity {
     description?: string;
     active: boolean;
     vendor?: ContactVendorEntity;
-    supplier?: CatalogProductSupplierEntity | null;
+    provider?: CatalogProductProviderEntity | null;
     properties?: CatalogProductPropertyEntity[];
     defaultVariant: CatalogVariantEntity;
-    readonly supplierPrice: number;
+    readonly providerPrice: number;
     readonly retailPrice: number;
     category?: CatalogCategoryEntity;
     brand?: CatalogBrandEntity;

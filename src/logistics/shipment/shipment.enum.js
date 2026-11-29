@@ -10,7 +10,7 @@ var LogisticsShipmentStatusEnum;
 })(LogisticsShipmentStatusEnum || (exports.LogisticsShipmentStatusEnum = LogisticsShipmentStatusEnum = {}));
 var LogisticsShipmentSourceEnum;
 (function (LogisticsShipmentSourceEnum) {
-    LogisticsShipmentSourceEnum["SUPPLIER"] = "SUPPLIER";
+    LogisticsShipmentSourceEnum["PROVIDER"] = "PROVIDER";
     LogisticsShipmentSourceEnum["MERCHANT"] = "MERCHANT";
     LogisticsShipmentSourceEnum["CARRIER"] = "CARRIER";
     LogisticsShipmentSourceEnum["BUYER"] = "BUYER";

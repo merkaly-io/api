@@ -39,9 +39,9 @@ export interface OrderSaleRefundSummary {
     origin: FinanceRefundOriginEnum;
     purchase: string | null;
     status: FinanceRefundStatusEnum;
-    supplierOrderId: string | null;
+    providerOrderId: string | null;
 }
-export interface OrderSaleSupplierCharges {
+export interface OrderSaleProviderCharges {
     shipping: {
         paid: number;
         charged: number;
@@ -71,7 +71,7 @@ export interface OrderSaleSummary {
     margin: number | null;
     estimate: OrderSaleEstimate;
     variance: number | null;
-    supplierCharges: OrderSaleSupplierCharges | null;
+    providerCharges: OrderSaleProviderCharges | null;
     items: OrderSaleItemSummary[];
     history: OrderSaleHistoryEntry[];
     warnings: string[];

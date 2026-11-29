@@ -9,7 +9,7 @@ var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CatalogProductEntity = exports.CatalogProductSupplierSchema = exports.CatalogProductSupplierEntity = exports.CatalogProductPropertySchema = exports.CatalogProductPropertyEntity = void 0;
+exports.CatalogProductEntity = exports.CatalogProductProviderSchema = exports.CatalogProductProviderEntity = exports.CatalogProductPropertySchema = exports.CatalogProductPropertyEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../../app.schemas");
@@ -38,7 +38,7 @@ exports.CatalogProductPropertyEntity = CatalogProductPropertyEntity = __decorate
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
 ], CatalogProductPropertyEntity);
 exports.CatalogProductPropertySchema = mongoose_1.SchemaFactory.createForClass(CatalogProductPropertyEntity);
-let CatalogProductSupplierEntity = class CatalogProductSupplierEntity {
+let CatalogProductProviderEntity = class CatalogProductProviderEntity {
     productId;
     handlingDays;
     rating;
@@ -48,53 +48,53 @@ let CatalogProductSupplierEntity = class CatalogProductSupplierEntity {
     checkedAt;
     syncedAt;
 };
-exports.CatalogProductSupplierEntity = CatalogProductSupplierEntity;
+exports.CatalogProductProviderEntity = CatalogProductProviderEntity;
 __decorate([
     (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
     __metadata("design:type", String)
-], CatalogProductSupplierEntity.prototype, "productId", void 0);
+], CatalogProductProviderEntity.prototype, "productId", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, min: 0, type: Number }),
     __metadata("design:type", Number)
-], CatalogProductSupplierEntity.prototype, "handlingDays", void 0);
+], CatalogProductProviderEntity.prototype, "handlingDays", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, max: 5, min: 1, type: Number }),
     __metadata("design:type", Number)
-], CatalogProductSupplierEntity.prototype, "rating", void 0);
+], CatalogProductProviderEntity.prototype, "rating", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, min: 0, type: Number }),
     __metadata("design:type", Number)
-], CatalogProductSupplierEntity.prototype, "ratingCount", void 0);
+], CatalogProductProviderEntity.prototype, "ratingCount", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, min: 0, type: Number }),
     __metadata("design:type", Number)
-], CatalogProductSupplierEntity.prototype, "soldCount", void 0);
+], CatalogProductProviderEntity.prototype, "soldCount", void 0);
 __decorate([
-    (0, mongoose_1.Prop)({ default: null, enum: product_supplier_enum_1.CatalogProductSupplierStateEnum, type: String }),
+    (0, mongoose_1.Prop)({ default: null, enum: product_supplier_enum_1.CatalogProductProviderStateEnum, type: String }),
     __metadata("design:type", String)
-], CatalogProductSupplierEntity.prototype, "state", void 0);
+], CatalogProductProviderEntity.prototype, "state", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: Date }),
     __metadata("design:type", Date)
-], CatalogProductSupplierEntity.prototype, "checkedAt", void 0);
+], CatalogProductProviderEntity.prototype, "checkedAt", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: Date }),
     __metadata("design:type", Date)
-], CatalogProductSupplierEntity.prototype, "syncedAt", void 0);
-exports.CatalogProductSupplierEntity = CatalogProductSupplierEntity = __decorate([
+], CatalogProductProviderEntity.prototype, "syncedAt", void 0);
+exports.CatalogProductProviderEntity = CatalogProductProviderEntity = __decorate([
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
-], CatalogProductSupplierEntity);
-exports.CatalogProductSupplierSchema = mongoose_1.SchemaFactory.createForClass(CatalogProductSupplierEntity);
+], CatalogProductProviderEntity);
+exports.CatalogProductProviderSchema = mongoose_1.SchemaFactory.createForClass(CatalogProductProviderEntity);
 let CatalogProductEntity = class CatalogProductEntity extends abstract_entity_1.AbstractEntity {
     sku;
     name;
     description;
     active;
     vendor;
-    supplier;
+    provider;
     properties;
     defaultVariant;
-    supplierPrice;
+    providerPrice;
     retailPrice;
     category;
     brand;
@@ -126,9 +126,9 @@ __decorate([
     __metadata("design:type", Function)
 ], CatalogProductEntity.prototype, "vendor", void 0);
 __decorate([
-    (0, mongoose_1.Prop)({ default: null, type: exports.CatalogProductSupplierSchema }),
-    __metadata("design:type", CatalogProductSupplierEntity)
-], CatalogProductEntity.prototype, "supplier", void 0);
+    (0, mongoose_1.Prop)({ default: null, type: exports.CatalogProductProviderSchema }),
+    __metadata("design:type", CatalogProductProviderEntity)
+], CatalogProductEntity.prototype, "provider", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: [], type: [exports.CatalogProductPropertySchema] }),
     __metadata("design:type", Array)
@@ -148,7 +148,7 @@ __decorate([
         },
     }),
     __metadata("design:type", Number)
-], CatalogProductEntity.prototype, "supplierPrice", void 0);
+], CatalogProductEntity.prototype, "providerPrice", void 0);
 __decorate([
     (0, mongoose_1.Virtual)({
         get: function () {

@@ -16,7 +16,7 @@ export declare const FinanceChargebackHistorySchema: MongoSchema<FinanceChargeba
     __v: number;
 }>;
 export declare class FinanceChargebackGatewayEntity {
-    provider: string;
+    name: string;
     reference?: string | null;
     id?: string | null;
     status: string;

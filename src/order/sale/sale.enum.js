@@ -7,7 +7,7 @@ var OrderSaleStatusEnum;
     OrderSaleStatusEnum["TO_ORDER"] = "TO_ORDER";
     OrderSaleStatusEnum["TO_PAY"] = "TO_PAY";
     OrderSaleStatusEnum["ORDERED"] = "ORDERED";
-    OrderSaleStatusEnum["SUPPLIER_CANCELLED"] = "SUPPLIER_CANCELLED";
+    OrderSaleStatusEnum["PROVIDER_CANCELLED"] = "PROVIDER_CANCELLED";
     OrderSaleStatusEnum["SHIPPED"] = "SHIPPED";
     OrderSaleStatusEnum["DELIVERED"] = "DELIVERED";
     OrderSaleStatusEnum["CANCELLED"] = "CANCELLED";
@@ -17,14 +17,14 @@ exports.SALE_OPEN_STATUSES = [
     OrderSaleStatusEnum.TO_ORDER,
     OrderSaleStatusEnum.TO_PAY,
     OrderSaleStatusEnum.ORDERED,
-    OrderSaleStatusEnum.SUPPLIER_CANCELLED,
+    OrderSaleStatusEnum.PROVIDER_CANCELLED,
     OrderSaleStatusEnum.SHIPPED,
 ];
 exports.SALE_PAID_STATUSES = [
     OrderSaleStatusEnum.TO_ORDER,
     OrderSaleStatusEnum.TO_PAY,
     OrderSaleStatusEnum.ORDERED,
-    OrderSaleStatusEnum.SUPPLIER_CANCELLED,
+    OrderSaleStatusEnum.PROVIDER_CANCELLED,
     OrderSaleStatusEnum.SHIPPED,
     OrderSaleStatusEnum.DELIVERED,
 ];
@@ -33,13 +33,13 @@ exports.SALE_CANCELLABLE_STATUSES = [
     OrderSaleStatusEnum.TO_ORDER,
     OrderSaleStatusEnum.TO_PAY,
     OrderSaleStatusEnum.ORDERED,
-    OrderSaleStatusEnum.SUPPLIER_CANCELLED,
+    OrderSaleStatusEnum.PROVIDER_CANCELLED,
 ];
 var OrderSaleCancelByEnum;
 (function (OrderSaleCancelByEnum) {
     OrderSaleCancelByEnum["BUYER"] = "BUYER";
     OrderSaleCancelByEnum["MERCHANT"] = "MERCHANT";
-    OrderSaleCancelByEnum["SUPPLIER"] = "SUPPLIER";
+    OrderSaleCancelByEnum["PROVIDER"] = "PROVIDER";
 })(OrderSaleCancelByEnum || (exports.OrderSaleCancelByEnum = OrderSaleCancelByEnum = {}));
 exports.SALE_REFUND_DAYS = 7;
 exports.SALE_REFUND_MS = exports.SALE_REFUND_DAYS * 86_400_000;
