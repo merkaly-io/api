@@ -59,8 +59,7 @@ class AppSchemas {
     static get settings() {
         return {
             gateways: 'settings.gateways',
-            gatewaysConfig: 'settings.gateways.config',
-            organization: 'settings',
+            organization: 'settings.organizations',
             providers: 'settings.providers',
         };
     }

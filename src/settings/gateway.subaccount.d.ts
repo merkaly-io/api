@@ -7,10 +7,10 @@ export interface SettingsGatewaySubaccountApproval {
     documentation: SettingsGatewaySubaccountApprovalEnum;
     bankAccountInfo: SettingsGatewaySubaccountApprovalEnum;
 }
-export type SettingsGatewaySubaccountPixAddressKey = 'ACTIVE' | 'PENDING' | null;
-export interface SettingsGatewaySubaccountPixKey {
+export type SettingsGatewayPixStatus = 'ACTIVE' | 'PENDING' | null;
+export interface SettingsGatewayPix {
     type: SettingsGatewayPixKeyTypeEnum;
-    value: string;
+    key: string;
 }
 export interface SettingsGatewaySubaccountStoredHolder {
     type: SettingsGatewaySubaccountTypeEnum;
@@ -27,8 +27,8 @@ export interface SettingsGatewaySubaccount {
     email: string;
     documentLast4: string;
     approval: SettingsGatewaySubaccountApproval | null;
-    pixKey: SettingsGatewaySubaccountPixKey | null;
-    pixAddressKey: SettingsGatewaySubaccountPixAddressKey;
+    pix: SettingsGatewayPix | null;
+    pixStatus: SettingsGatewayPixStatus;
     createdAt: Date;
     syncedAt: Date;
 }
