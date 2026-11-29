@@ -10,6 +10,7 @@ var SettingsProviderErrorCodeEnum;
     SettingsProviderErrorCodeEnum["ACCESS_DENIED"] = "PROVIDER_ACCESS_DENIED";
     SettingsProviderErrorCodeEnum["CONNECTION_EXPIRED"] = "PROVIDER_CONNECTION_EXPIRED";
     SettingsProviderErrorCodeEnum["CONNECTION_REQUIRED"] = "PROVIDER_CONNECTION_REQUIRED";
+    SettingsProviderErrorCodeEnum["NO_DELIVERY"] = "PROVIDER_NO_DELIVERY";
     SettingsProviderErrorCodeEnum["RECIPIENT_DOCUMENT_INVALID"] = "PROVIDER_RECIPIENT_DOCUMENT_INVALID";
     SettingsProviderErrorCodeEnum["REQUEST_REJECTED"] = "PROVIDER_REQUEST_REJECTED";
     SettingsProviderErrorCodeEnum["UNAVAILABLE"] = "PROVIDER_UNAVAILABLE";
