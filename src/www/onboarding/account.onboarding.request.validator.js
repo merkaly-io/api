@@ -52,4 +52,4 @@ __decorate([
     (0, class_transformer_1.Type)(() => identity_request_validator_1.SaveAccountIdentityRequestValidator),
     __metadata("design:type", identity_request_validator_1.SaveAccountIdentityRequestValidator)
 ], CreateOnboardingRequestValidator.prototype, "identity", void 0);
-//# sourceMappingURL=onboarding.request.validator.js.map
+//# sourceMappingURL=account.onboarding.request.validator.js.map
