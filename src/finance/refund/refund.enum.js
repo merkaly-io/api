@@ -11,6 +11,7 @@ var FinanceRefundOriginEnum;
 var FinanceRefundStatusEnum;
 (function (FinanceRefundStatusEnum) {
     FinanceRefundStatusEnum["PENDING"] = "PENDING";
+    FinanceRefundStatusEnum["DENIED"] = "DENIED";
     FinanceRefundStatusEnum["REQUESTED"] = "REQUESTED";
     FinanceRefundStatusEnum["PROCESSING"] = "PROCESSING";
     FinanceRefundStatusEnum["DONE"] = "DONE";

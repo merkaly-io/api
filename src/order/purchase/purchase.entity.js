@@ -9,7 +9,7 @@ var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.OrderPurchaseEntity = exports.OrderPurchaseProviderOrderSchema = exports.OrderPurchaseProviderOrderEntity = exports.OrderPurchaseLogisticsSchema = exports.OrderPurchaseLogisticsEntity = exports.OrderPurchaseProviderOrderPartSchema = exports.OrderPurchaseProviderOrderPartEntity = exports.OrderPurchaseProviderOrderItemSchema = exports.OrderPurchaseProviderOrderItemEntity = exports.OrderPurchaseProviderErrorSchema = exports.OrderPurchaseProviderErrorEntity = void 0;
+exports.OrderPurchaseEntity = exports.OrderPurchaseProviderOrderSchema = exports.OrderPurchaseProviderOrderEntity = exports.OrderPurchaseProviderOrderRequestSchema = exports.OrderPurchaseProviderOrderRequestEntity = exports.OrderPurchaseLogisticsSchema = exports.OrderPurchaseLogisticsEntity = exports.OrderPurchaseProviderOrderPartSchema = exports.OrderPurchaseProviderOrderPartEntity = exports.OrderPurchaseProviderOrderItemSchema = exports.OrderPurchaseProviderOrderItemEntity = exports.OrderPurchaseProviderErrorSchema = exports.OrderPurchaseProviderErrorEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../app.schemas");
@@ -104,6 +104,8 @@ exports.OrderPurchaseProviderOrderPartSchema = mongoose_1.SchemaFactory.createFo
 let OrderPurchaseLogisticsEntity = class OrderPurchaseLogisticsEntity {
     sku;
     service;
+    shipsFrom;
+    platformShipping;
 };
 exports.OrderPurchaseLogisticsEntity = OrderPurchaseLogisticsEntity;
 __decorate([
@@ -114,13 +116,44 @@ __decorate([
     (0, mongoose_1.Prop)({ required: true, type: String }),
     __metadata("design:type", String)
 ], OrderPurchaseLogisticsEntity.prototype, "service", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: null, type: String }),
+    __metadata("design:type", String)
+], OrderPurchaseLogisticsEntity.prototype, "shipsFrom", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: false, type: Boolean }),
+    __metadata("design:type", Boolean)
+], OrderPurchaseLogisticsEntity.prototype, "platformShipping", void 0);
 exports.OrderPurchaseLogisticsEntity = OrderPurchaseLogisticsEntity = __decorate([
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
 ], OrderPurchaseLogisticsEntity);
 exports.OrderPurchaseLogisticsSchema = mongoose_1.SchemaFactory.createForClass(OrderPurchaseLogisticsEntity);
+let OrderPurchaseProviderOrderRequestEntity = class OrderPurchaseProviderOrderRequestEntity {
+    reference;
+    skus = [];
+    orderIds = [];
+};
+exports.OrderPurchaseProviderOrderRequestEntity = OrderPurchaseProviderOrderRequestEntity;
+__decorate([
+    (0, mongoose_1.Prop)({ required: true, type: String }),
+    __metadata("design:type", String)
+], OrderPurchaseProviderOrderRequestEntity.prototype, "reference", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: () => [], type: [String] }),
+    __metadata("design:type", Array)
+], OrderPurchaseProviderOrderRequestEntity.prototype, "skus", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: () => [], type: [String] }),
+    __metadata("design:type", Array)
+], OrderPurchaseProviderOrderRequestEntity.prototype, "orderIds", void 0);
+exports.OrderPurchaseProviderOrderRequestEntity = OrderPurchaseProviderOrderRequestEntity = __decorate([
+    (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
+], OrderPurchaseProviderOrderRequestEntity);
+exports.OrderPurchaseProviderOrderRequestSchema = mongoose_1.SchemaFactory.createForClass(OrderPurchaseProviderOrderRequestEntity);
 let OrderPurchaseProviderOrderEntity = class OrderPurchaseProviderOrderEntity {
     provider;
     orderIds = [];
+    requests = [];
     orders = [];
     reference;
     rawStatus;
@@ -139,6 +172,10 @@ __decorate([
     (0, mongoose_1.Prop)({ default: () => [], type: [String] }),
     __metadata("design:type", Array)
 ], OrderPurchaseProviderOrderEntity.prototype, "orderIds", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: () => [], type: [exports.OrderPurchaseProviderOrderRequestSchema] }),
+    __metadata("design:type", Array)
+], OrderPurchaseProviderOrderEntity.prototype, "requests", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: () => [], type: [exports.OrderPurchaseProviderOrderPartSchema] }),
     __metadata("design:type", Array)
