@@ -1,7 +1,8 @@
 import type { AccountAuthOrganization, AccountAuthOrganizationInvitation, AccountAuthOrganizationMember } from "../../account/auth/auth";
-export interface DashboardClientList {
-    items: AccountAuthOrganization[];
-    total: number;
+import type { MetaPagination } from "../../query.types";
+export type DashboardClientList = AccountAuthOrganization[];
+export interface DashboardClientListMeta {
+    pagination: MetaPagination;
 }
 export interface DashboardClientDetail {
     invitations: AccountAuthOrganizationInvitation[];

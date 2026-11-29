@@ -1,5 +1,6 @@
 import type { FinancePaymentMethodEnum, FinancePaymentStatusEnum } from './payment.enum';
 import type { SettingsGatewayChargeStatusEnum } from "../../settings/gateway.charge.enum";
+import type { MetaPagination } from "../../query.types";
 export type FinancePaymentReportStatus = SettingsGatewayChargeStatusEnum;
 export interface FinancePaymentReportTotal {
     amount: number;
@@ -52,10 +53,8 @@ export interface FinancePaymentReportItem {
     status: FinancePaymentReportStatus;
     syncedAt: Date;
 }
-export interface FinancePaymentReportList {
+export type FinancePaymentReportList = FinancePaymentReportItem[];
+export interface FinancePaymentReportListMeta {
     failures: FinancePaymentReportFailure[];
-    items: FinancePaymentReportItem[];
-    limit: number;
-    page: number;
-    total: number;
+    pagination: MetaPagination;
 }

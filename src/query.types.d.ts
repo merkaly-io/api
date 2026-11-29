@@ -7,6 +7,13 @@ export interface MetaPagination {
     totalItems: number;
     totalPages: number;
 }
+export interface MetaPaginationPage {
+    limit: number;
+    page: number;
+    pages: number;
+    size: number;
+    total: number;
+}
 export interface JoinPath {
     path: string;
     populate?: JoinOption[];
