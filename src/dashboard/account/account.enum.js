@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.DashboardStoreAccountStepEnum = exports.DashboardStoreAccountStatusEnum = exports.DashboardStoreAccountServiceEnum = exports.DashboardStoreAccountKindEnum = void 0;
+exports.DashboardStoreAccountErrorCodeEnum = exports.DashboardStoreAccountStepEnum = exports.DashboardStoreAccountStatusEnum = exports.DashboardStoreAccountServiceEnum = exports.DashboardStoreAccountKindEnum = void 0;
 var DashboardStoreAccountKindEnum;
 (function (DashboardStoreAccountKindEnum) {
     DashboardStoreAccountKindEnum["GATEWAY"] = "GATEWAY";
@@ -28,4 +28,10 @@ var DashboardStoreAccountStepEnum;
     DashboardStoreAccountStepEnum["DOCUMENTS_SUBMISSION"] = "DOCUMENTS_SUBMISSION";
     DashboardStoreAccountStepEnum["DOCUMENTS_REVIEW"] = "DOCUMENTS_REVIEW";
 })(DashboardStoreAccountStepEnum || (exports.DashboardStoreAccountStepEnum = DashboardStoreAccountStepEnum = {}));
+var DashboardStoreAccountErrorCodeEnum;
+(function (DashboardStoreAccountErrorCodeEnum) {
+    DashboardStoreAccountErrorCodeEnum["ACCOUNT_UNUSABLE"] = "ACCOUNT_UNUSABLE";
+    DashboardStoreAccountErrorCodeEnum["CREDENTIALS_MISSING"] = "CREDENTIALS_MISSING";
+    DashboardStoreAccountErrorCodeEnum["ACCOUNT_REJECTED"] = "ACCOUNT_REJECTED";
+})(DashboardStoreAccountErrorCodeEnum || (exports.DashboardStoreAccountErrorCodeEnum = DashboardStoreAccountErrorCodeEnum = {}));
 //# sourceMappingURL=account.enum.js.map

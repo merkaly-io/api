@@ -21,3 +21,8 @@ export declare enum DashboardStoreAccountStepEnum {
     DOCUMENTS_SUBMISSION = "DOCUMENTS_SUBMISSION",
     DOCUMENTS_REVIEW = "DOCUMENTS_REVIEW"
 }
+export declare enum DashboardStoreAccountErrorCodeEnum {
+    ACCOUNT_UNUSABLE = "ACCOUNT_UNUSABLE",
+    CREDENTIALS_MISSING = "CREDENTIALS_MISSING",
+    ACCOUNT_REJECTED = "ACCOUNT_REJECTED"
+}
