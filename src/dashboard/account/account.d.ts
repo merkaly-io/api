@@ -1,4 +1,5 @@
 import type { DashboardStoreAccountKindEnum, DashboardStoreAccountServiceEnum, DashboardStoreAccountStatusEnum, DashboardStoreAccountStepEnum } from './account.enum';
+import type { MetaPagination } from "../../query.types";
 export interface DashboardStoreAccountOnboarding {
     index: number;
     step: DashboardStoreAccountStepEnum;
@@ -22,11 +23,9 @@ export interface DashboardStoreAccountItem extends DashboardStoreAccount {
     orgId: string;
     orgName: string;
 }
-export interface DashboardStoreAccountList {
-    items: DashboardStoreAccountItem[];
-    limit: number;
-    page: number;
-    total: number;
+export type DashboardStoreAccountList = DashboardStoreAccountItem[];
+export interface DashboardStoreAccountListMeta {
+    pagination: MetaPagination;
 }
 export interface DashboardStoreAccountSummaryItem {
     kind: DashboardStoreAccountKindEnum;
