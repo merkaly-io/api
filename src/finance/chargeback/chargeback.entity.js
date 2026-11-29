@@ -33,7 +33,7 @@ exports.FinanceChargebackHistoryEntity = FinanceChargebackHistoryEntity = __deco
 ], FinanceChargebackHistoryEntity);
 exports.FinanceChargebackHistorySchema = mongoose_1.SchemaFactory.createForClass(FinanceChargebackHistoryEntity);
 let FinanceChargebackGatewayEntity = class FinanceChargebackGatewayEntity {
-    provider;
+    name;
     reference;
     id;
     status;
@@ -43,7 +43,7 @@ exports.FinanceChargebackGatewayEntity = FinanceChargebackGatewayEntity;
 __decorate([
     (0, mongoose_1.Prop)({ required: true, trim: true, type: String }),
     __metadata("design:type", String)
-], FinanceChargebackGatewayEntity.prototype, "provider", void 0);
+], FinanceChargebackGatewayEntity.prototype, "name", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
     __metadata("design:type", String)

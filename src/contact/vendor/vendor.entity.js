@@ -16,14 +16,14 @@ const app_schemas_1 = require("../../app.schemas");
 const abstract_entity_1 = require("../../abstract.entity");
 const contact_entity_1 = require("../../contact.entity");
 let ContactVendorEntity = class ContactVendorEntity extends contact_entity_1.ContactEntity {
-    supplier;
+    provider;
     externalId;
 };
 exports.ContactVendorEntity = ContactVendorEntity;
 __decorate([
     (0, mongoose_1.Prop)({ ref: app_schemas_1.AppSchemas.settings.providers, required: true, type: mongoose_2.Schema.Types.ObjectId }),
     __metadata("design:type", Function)
-], ContactVendorEntity.prototype, "supplier", void 0);
+], ContactVendorEntity.prototype, "provider", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ required: true, trim: true, type: String }),
     __metadata("design:type", String)

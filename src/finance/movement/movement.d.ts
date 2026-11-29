@@ -13,12 +13,12 @@ export interface FinanceMovement {
     withdrawal: string | null;
     releaseAt: Date | null;
 }
-export interface FinanceSupplierDue {
+export interface FinanceProviderDue {
     amount: number;
     count: number;
 }
 export interface FinanceBalanceMeta {
-    supplierDue: FinanceSupplierDue;
+    providerDue: FinanceProviderDue;
     nextRelease: Date | null;
 }
 export interface FinanceMovementTotal {

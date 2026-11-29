@@ -19,7 +19,7 @@ const abstract_entity_1 = require("../../abstract.entity");
 const debt_enum_1 = require("../debt/debt.enum");
 const payment_enum_1 = require("./payment.enum");
 let FinancePaymentGatewayEntity = class FinancePaymentGatewayEntity {
-    provider;
+    name;
     reference;
     method;
     status;
@@ -34,7 +34,7 @@ exports.FinancePaymentGatewayEntity = FinancePaymentGatewayEntity;
 __decorate([
     (0, mongoose_1.Prop)({ required: true, trim: true, type: String }),
     __metadata("design:type", String)
-], FinancePaymentGatewayEntity.prototype, "provider", void 0);
+], FinancePaymentGatewayEntity.prototype, "name", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
     __metadata("design:type", String)

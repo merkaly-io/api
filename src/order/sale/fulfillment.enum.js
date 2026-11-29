@@ -13,7 +13,7 @@ var OrderBuyerStageEnum;
 })(OrderBuyerStageEnum || (exports.OrderBuyerStageEnum = OrderBuyerStageEnum = {}));
 exports.BUYER_STAGE_GROUPS = {
     [OrderBuyerStageEnum.AWAITING_PAYMENT]: [sale_enum_1.OrderSaleStatusEnum.AWAITING_PAYMENT],
-    [OrderBuyerStageEnum.RECEIVED]: [sale_enum_1.OrderSaleStatusEnum.TO_ORDER, sale_enum_1.OrderSaleStatusEnum.TO_PAY, sale_enum_1.OrderSaleStatusEnum.SUPPLIER_CANCELLED],
+    [OrderBuyerStageEnum.RECEIVED]: [sale_enum_1.OrderSaleStatusEnum.TO_ORDER, sale_enum_1.OrderSaleStatusEnum.TO_PAY, sale_enum_1.OrderSaleStatusEnum.PROVIDER_CANCELLED],
     [OrderBuyerStageEnum.IN_PREPARATION]: [sale_enum_1.OrderSaleStatusEnum.ORDERED],
     [OrderBuyerStageEnum.SHIPPED]: [sale_enum_1.OrderSaleStatusEnum.SHIPPED],
     [OrderBuyerStageEnum.DELIVERED]: [sale_enum_1.OrderSaleStatusEnum.DELIVERED],
@@ -27,9 +27,9 @@ var OrderBuyerCancellationActionEnum;
 var OrderFulfillmentActionEnum;
 (function (OrderFulfillmentActionEnum) {
     OrderFulfillmentActionEnum["PROCURE"] = "PROCURE";
-    OrderFulfillmentActionEnum["PLACE_SUPPLIER_ORDER"] = "PLACE_SUPPLIER_ORDER";
-    OrderFulfillmentActionEnum["PAY_SUPPLIER_ORDER"] = "PAY_SUPPLIER_ORDER";
-    OrderFulfillmentActionEnum["SYNC_SUPPLIER_ORDER"] = "SYNC_SUPPLIER_ORDER";
+    OrderFulfillmentActionEnum["PLACE_PROVIDER_ORDER"] = "PLACE_PROVIDER_ORDER";
+    OrderFulfillmentActionEnum["PAY_PROVIDER_ORDER"] = "PAY_PROVIDER_ORDER";
+    OrderFulfillmentActionEnum["SYNC_PROVIDER_ORDER"] = "SYNC_PROVIDER_ORDER";
     OrderFulfillmentActionEnum["NONE"] = "NONE";
 })(OrderFulfillmentActionEnum || (exports.OrderFulfillmentActionEnum = OrderFulfillmentActionEnum = {}));
 var OrderSaleCostSourceEnum;
@@ -48,8 +48,8 @@ var OrderSaleHistoryEventEnum;
     OrderSaleHistoryEventEnum["PAYMENT_CHARGED_BACK"] = "PAYMENT_CHARGED_BACK";
     OrderSaleHistoryEventEnum["PURCHASE_CREATED"] = "PURCHASE_CREATED";
     OrderSaleHistoryEventEnum["PURCHASE_CANCELLED"] = "PURCHASE_CANCELLED";
-    OrderSaleHistoryEventEnum["SUPPLIER_ORDER_PLACED"] = "SUPPLIER_ORDER_PLACED";
-    OrderSaleHistoryEventEnum["SUPPLIER_ORDER_SYNCED"] = "SUPPLIER_ORDER_SYNCED";
+    OrderSaleHistoryEventEnum["PROVIDER_ORDER_PLACED"] = "PROVIDER_ORDER_PLACED";
+    OrderSaleHistoryEventEnum["PROVIDER_ORDER_SYNCED"] = "PROVIDER_ORDER_SYNCED";
     OrderSaleHistoryEventEnum["SHIPMENT_SHIPPED"] = "SHIPMENT_SHIPPED";
     OrderSaleHistoryEventEnum["SHIPMENT_DELIVERED"] = "SHIPMENT_DELIVERED";
     OrderSaleHistoryEventEnum["SALE_CANCELLED"] = "SALE_CANCELLED";

@@ -56,7 +56,7 @@ exports.FinanceWithdrawalPixKeyEntity = FinanceWithdrawalPixKeyEntity = __decora
 ], FinanceWithdrawalPixKeyEntity);
 exports.FinanceWithdrawalPixKeySchema = mongoose_1.SchemaFactory.createForClass(FinanceWithdrawalPixKeyEntity);
 let FinanceWithdrawalGatewayEntity = class FinanceWithdrawalGatewayEntity {
-    provider;
+    name;
     reference;
     status;
     receiptUrl;
@@ -65,7 +65,7 @@ exports.FinanceWithdrawalGatewayEntity = FinanceWithdrawalGatewayEntity;
 __decorate([
     (0, mongoose_1.Prop)({ required: true, trim: true, type: String }),
     __metadata("design:type", String)
-], FinanceWithdrawalGatewayEntity.prototype, "provider", void 0);
+], FinanceWithdrawalGatewayEntity.prototype, "name", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
     __metadata("design:type", String)

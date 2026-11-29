@@ -1,13 +1,13 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CatalogProductSupplierStateEnum = void 0;
-var CatalogProductSupplierStateEnum;
-(function (CatalogProductSupplierStateEnum) {
-    CatalogProductSupplierStateEnum["UNAVAILABLE"] = "UNAVAILABLE";
-    CatalogProductSupplierStateEnum["OUT_OF_STOCK"] = "OUT_OF_STOCK";
-    CatalogProductSupplierStateEnum["SYNC_NEEDED"] = "SYNC_NEEDED";
-    CatalogProductSupplierStateEnum["PRICE_CHANGED"] = "PRICE_CHANGED";
-    CatalogProductSupplierStateEnum["OK"] = "OK";
-    CatalogProductSupplierStateEnum["MISSING"] = "MISSING";
-})(CatalogProductSupplierStateEnum || (exports.CatalogProductSupplierStateEnum = CatalogProductSupplierStateEnum = {}));
+exports.CatalogProductProviderStateEnum = void 0;
+var CatalogProductProviderStateEnum;
+(function (CatalogProductProviderStateEnum) {
+    CatalogProductProviderStateEnum["UNAVAILABLE"] = "UNAVAILABLE";
+    CatalogProductProviderStateEnum["OUT_OF_STOCK"] = "OUT_OF_STOCK";
+    CatalogProductProviderStateEnum["SYNC_NEEDED"] = "SYNC_NEEDED";
+    CatalogProductProviderStateEnum["PRICE_CHANGED"] = "PRICE_CHANGED";
+    CatalogProductProviderStateEnum["OK"] = "OK";
+    CatalogProductProviderStateEnum["MISSING"] = "MISSING";
+})(CatalogProductProviderStateEnum || (exports.CatalogProductProviderStateEnum = CatalogProductProviderStateEnum = {}));
 //# sourceMappingURL=product.supplier.enum.js.map

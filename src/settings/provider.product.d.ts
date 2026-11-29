@@ -22,7 +22,7 @@ export interface SettingsProviderProductVariant {
     name: string;
     options: SettingsProviderProductOption[];
     shipsFrom?: SettingsProviderProductOption;
-    supplierPrice: number;
+    providerPrice: number;
     stock: number;
     picture?: string;
 }

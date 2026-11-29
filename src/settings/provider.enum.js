@@ -7,12 +7,12 @@ var SettingsProviderEnum;
 })(SettingsProviderEnum || (exports.SettingsProviderEnum = SettingsProviderEnum = {}));
 var SettingsProviderErrorCodeEnum;
 (function (SettingsProviderErrorCodeEnum) {
-    SettingsProviderErrorCodeEnum["ACCESS_DENIED"] = "SUPPLIER_ACCESS_DENIED";
-    SettingsProviderErrorCodeEnum["CONNECTION_EXPIRED"] = "SUPPLIER_CONNECTION_EXPIRED";
-    SettingsProviderErrorCodeEnum["CONNECTION_REQUIRED"] = "SUPPLIER_CONNECTION_REQUIRED";
-    SettingsProviderErrorCodeEnum["RECIPIENT_DOCUMENT_INVALID"] = "SUPPLIER_RECIPIENT_DOCUMENT_INVALID";
-    SettingsProviderErrorCodeEnum["REQUEST_REJECTED"] = "SUPPLIER_REQUEST_REJECTED";
-    SettingsProviderErrorCodeEnum["UNAVAILABLE"] = "SUPPLIER_UNAVAILABLE";
+    SettingsProviderErrorCodeEnum["ACCESS_DENIED"] = "PROVIDER_ACCESS_DENIED";
+    SettingsProviderErrorCodeEnum["CONNECTION_EXPIRED"] = "PROVIDER_CONNECTION_EXPIRED";
+    SettingsProviderErrorCodeEnum["CONNECTION_REQUIRED"] = "PROVIDER_CONNECTION_REQUIRED";
+    SettingsProviderErrorCodeEnum["RECIPIENT_DOCUMENT_INVALID"] = "PROVIDER_RECIPIENT_DOCUMENT_INVALID";
+    SettingsProviderErrorCodeEnum["REQUEST_REJECTED"] = "PROVIDER_REQUEST_REJECTED";
+    SettingsProviderErrorCodeEnum["UNAVAILABLE"] = "PROVIDER_UNAVAILABLE";
 })(SettingsProviderErrorCodeEnum || (exports.SettingsProviderErrorCodeEnum = SettingsProviderErrorCodeEnum = {}));
 var SettingsProviderReadinessEnum;
 (function (SettingsProviderReadinessEnum) {

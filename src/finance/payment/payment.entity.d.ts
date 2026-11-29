@@ -13,7 +13,7 @@ export interface FinancePaymentPixDetails {
 }
 export type FinancePaymentGatewayDetails = FinancePaymentPixDetails | Record<string, unknown>;
 export declare class FinancePaymentGatewayEntity {
-    provider: string;
+    name: string;
     reference?: string | null;
     method: FinancePaymentMethodEnum;
     status: SettingsGatewayChargeStatusEnum;

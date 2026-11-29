@@ -8,7 +8,7 @@ export interface FinanceRefundPixDetails {
 }
 export type FinanceRefundGatewayDetails = FinanceRefundPixDetails | Record<string, unknown>;
 export declare class FinanceRefundGatewayEntity {
-    provider: string;
+    name: string;
     reference?: string | null;
     status?: string | null;
     receiptUrl?: string | null;
@@ -27,7 +27,7 @@ export declare const FinanceRefundGatewaySchema: MongoSchema<FinanceRefundGatewa
 export declare class FinanceRefundEntity extends AbstractEntity {
     payment: FinancePaymentEntity | string;
     purchase?: OrderPurchaseEntity | string | null;
-    supplierOrderId?: string | null;
+    providerOrderId?: string | null;
     amount: number;
     isPartial: boolean;
     origin: FinanceRefundOriginEnum;

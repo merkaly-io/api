@@ -73,7 +73,7 @@ export interface SettingsOrganizationProfileContract {
 export interface SettingsOrganizationReadinessContract {
     canSell: boolean;
     payments: SettingsGatewaySubaccountReadinessEnum;
-    supplier: SettingsProviderReadinessEnum;
+    provider: SettingsProviderReadinessEnum;
 }
 export interface SettingsOrganizationProfileResponse extends SettingsOrganizationProfileContract {
     readiness: SettingsOrganizationReadinessContract;
