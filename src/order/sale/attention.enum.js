@@ -29,7 +29,6 @@ exports.SALE_ACTIONABLE_ATTENTIONS = [
     OrderSaleAttentionEnum.REFUNDED_OUTSIDE_WITH_PROVIDER_ORDER,
     OrderSaleAttentionEnum.PROVIDER_PAID_AFTER_CANCEL,
     OrderSaleAttentionEnum.PROVIDER_ORDER_FAILED,
-    OrderSaleAttentionEnum.PROVIDER_PAYMENT_PENDING,
     OrderSaleAttentionEnum.SHIPMENT_EXCEPTION,
     OrderSaleAttentionEnum.PROVIDER_CANCELLED,
     OrderSaleAttentionEnum.AUTO_PROCUREMENT_FAILED,
