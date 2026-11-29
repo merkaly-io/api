@@ -40,15 +40,15 @@
     },
     "@/contact": {
       "customer": [
-        "customer/entities/customer.entity",
-        "customer/enums/customer.enum",
-        "customer/validators/customer/request.validator"
+        "entities/customer.entity",
+        "enums/customer.enum",
+        "validators/customer.request.validator"
       ],
       "vendor": [
-        "vendor/entities/vendor.entity"
+        "entities/vendor.entity"
       ],
       "newsletter": [
-        "newsletter/entities/subscription.entity"
+        "entities/newsletter.subscription.entity"
       ]
     },
     "@/dashboard": {

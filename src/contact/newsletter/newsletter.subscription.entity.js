@@ -23,4 +23,4 @@ __decorate([
 exports.ContactNewsletterSubscriptionEntity = ContactNewsletterSubscriptionEntity = __decorate([
     (0, mongoose_1.Schema)(abstract_entity_1.$collection)
 ], ContactNewsletterSubscriptionEntity);
-//# sourceMappingURL=subscription.entity.js.map
+//# sourceMappingURL=newsletter.subscription.entity.js.map
