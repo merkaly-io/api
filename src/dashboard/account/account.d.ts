@@ -15,17 +15,26 @@ export interface DashboardStoreAccount {
     kind: DashboardStoreAccountKindEnum;
     onboarding: DashboardStoreAccountOnboarding | null;
     service: DashboardStoreAccountServiceEnum;
-    since: Date;
+    since: Date | null;
     status: DashboardStoreAccountStatusEnum;
-    updatedAt: Date;
+    updatedAt: Date | null;
 }
 export interface DashboardStoreAccountItem extends DashboardStoreAccount {
     orgId: string;
     orgName: string;
 }
 export type DashboardStoreAccountList = DashboardStoreAccountItem[];
+export interface DashboardStoreAccountFailure {
+    message: string;
+    orgId: string;
+    orgName: string;
+}
 export interface DashboardStoreAccountListMeta {
+    failures: DashboardStoreAccountFailure[];
     pagination: MetaPagination;
+}
+export interface DashboardStoreAccountSummaryMeta {
+    failures: DashboardStoreAccountFailure[];
 }
 export interface DashboardStoreAccountSummaryItem {
     kind: DashboardStoreAccountKindEnum;
