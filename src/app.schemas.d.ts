@@ -39,7 +39,6 @@ export declare abstract class AppSchemas {
     };
     static get settings(): {
         gateways: string;
-        gatewaysConfig: string;
         organization: string;
         providers: string;
     };

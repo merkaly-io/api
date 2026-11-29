@@ -188,13 +188,13 @@
       "types/provider.sync",
       "types/gateway.subaccount",
       "types/gateway.charge",
-      "types/gateway.config",
+      "types/gateway.document",
       "validators/organization.request.validator",
       "validators/provider.product.request.validator",
       "validators/provider.connection.request.validator",
       "validators/gateway.subaccount.request.validator",
       "validators/gateway.charge.request.validator",
-      "validators/gateway.config.request.validator"
+      "validators/gateway.request.validator"
     ],
     "@/auth": {
       "identity": [
