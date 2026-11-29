@@ -103,4 +103,4 @@ __decorate([
     (0, class_validator_1.IsOptional)(),
     __metadata("design:type", String)
 ], UpdateContactCustomerRequestValidator.prototype, "name", void 0);
-//# sourceMappingURL=request.validator.js.map
+//# sourceMappingURL=customer.request.validator.js.map

@@ -11,9 +11,9 @@ var __metadata = (this && this.__metadata) || function (k, v) {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.ContactCustomerEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
+const customer_enum_1 = require("./customer.enum");
 const abstract_entity_1 = require("../../abstract.entity");
 const contact_entity_1 = require("../../contact.entity");
-const customer_enum_1 = require("./customer.enum");
 let ContactCustomerEntity = class ContactCustomerEntity extends contact_entity_1.ContactEntity {
     type = customer_enum_1.ContactCustomerTypeEnum.B2C;
 };
