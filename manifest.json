@@ -203,7 +203,7 @@
     },
     "@/www": {
       "onboarding": [
-        "application/www/validators/onboarding.request.validator"
+        "application/www/account/validators/onboarding.request.validator"
       ]
     }
   }
