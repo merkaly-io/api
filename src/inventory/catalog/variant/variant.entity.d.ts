@@ -51,6 +51,7 @@ export declare class CatalogVariantEntity extends AbstractEntity {
     product: CatalogProductEntity;
     price: CatalogVariantPriceEntity;
     active: boolean;
+    stock?: number | null;
     picture?: AssetEntity;
     assets: AssetEntity[];
     options: CatalogVariantOptionEntity[];

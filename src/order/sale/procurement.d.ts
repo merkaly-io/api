@@ -51,3 +51,16 @@ export interface ProcurementQuote {
     };
     groups: ProcurementGroup[];
 }
+export interface ProcurementQuoteOptions {
+    rejectedLogistics?: ProcurementLogistics[];
+}
+export interface ProcurementLogistics {
+    sku: string;
+    service: string;
+}
+export interface ProcurementRequotedShipping {
+    logistics: ProcurementLogistics[];
+    notes: string;
+    shippingCost: number;
+    taxCost: number;
+}
