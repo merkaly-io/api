@@ -104,6 +104,7 @@ let CatalogVariantEntity = class CatalogVariantEntity extends abstract_entity_1.
     product;
     price;
     active;
+    stock;
     picture;
     assets = [];
     options = [];
@@ -126,6 +127,10 @@ __decorate([
     (0, mongoose_1.Prop)({ default: true }),
     __metadata("design:type", Boolean)
 ], CatalogVariantEntity.prototype, "active", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: null, min: 0, type: Number, validate: { validator: Number.isSafeInteger } }),
+    __metadata("design:type", Number)
+], CatalogVariantEntity.prototype, "stock", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, ref: app_schemas_1.AppSchemas.assets.files, type: mongoose_2.Schema.Types.ObjectId }),
     __metadata("design:type", asset_entity_1.AssetEntity)
