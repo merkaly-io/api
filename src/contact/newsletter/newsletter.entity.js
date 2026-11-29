@@ -9,18 +9,18 @@ var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.ContactNewsletterSubscriptionEntity = void 0;
+exports.ContactNewsletterEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
 const abstract_entity_1 = require("../../abstract.entity");
-let ContactNewsletterSubscriptionEntity = class ContactNewsletterSubscriptionEntity extends abstract_entity_1.AbstractEntity {
+let ContactNewsletterEntity = class ContactNewsletterEntity extends abstract_entity_1.AbstractEntity {
     email;
 };
-exports.ContactNewsletterSubscriptionEntity = ContactNewsletterSubscriptionEntity;
+exports.ContactNewsletterEntity = ContactNewsletterEntity;
 __decorate([
     (0, mongoose_1.Prop)({ lowercase: true, required: true, trim: true, type: String }),
     __metadata("design:type", String)
-], ContactNewsletterSubscriptionEntity.prototype, "email", void 0);
-exports.ContactNewsletterSubscriptionEntity = ContactNewsletterSubscriptionEntity = __decorate([
+], ContactNewsletterEntity.prototype, "email", void 0);
+exports.ContactNewsletterEntity = ContactNewsletterEntity = __decorate([
     (0, mongoose_1.Schema)(abstract_entity_1.$collection)
-], ContactNewsletterSubscriptionEntity);
-//# sourceMappingURL=newsletter.subscription.entity.js.map
+], ContactNewsletterEntity);
+//# sourceMappingURL=newsletter.entity.js.map

@@ -24,4 +24,4 @@ __decorate([
     (0, class_transformer_1.Type)(() => Number),
     __metadata("design:type", Object)
 ], DashboardPeriodRequestValidator.prototype, "days", void 0);
-//# sourceMappingURL=period.request.validator.js.map
+//# sourceMappingURL=dashboard.period.request.validator.js.map
