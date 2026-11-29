@@ -15,7 +15,7 @@ class AppSchemas {
     static get contact() {
         return {
             customers: 'contact.customers',
-            newsletterSubscriptions: 'contact.newsletter.subscriptions',
+            newsletters: 'contact.newsletters',
             vendors: 'contact.vendors',
         };
     }

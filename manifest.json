@@ -48,24 +48,24 @@
         "entities/vendor.entity"
       ],
       "newsletter": [
-        "entities/newsletter.subscription.entity"
+        "entities/newsletter.entity"
       ]
     },
     "@/dashboard": {
       "home": [
-        "types/home",
-        "validators/period.request.validator"
+        "application/admin/types/dashboard.home",
+        "application/admin/validators/dashboard.period.request.validator"
       ],
       "client": [
-        "types/client"
-      ],
-      "alert": [
-        "enums/alert.enum",
-        "types/alert"
+        "application/dashboard/types/client"
       ],
       "account": [
-        "enums/account.enum",
-        "types/account"
+        "application/dashboard/enums/account.enum",
+        "application/dashboard/types/account"
+      ],
+      "alert": [
+        "application/dashboard/enums/alert.enum",
+        "application/dashboard/types/alert"
       ]
     },
     "@/finance": {
