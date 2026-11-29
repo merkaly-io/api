@@ -53,6 +53,8 @@ export declare const OrderPurchaseProviderOrderPartSchema: MongoSchema<OrderPurc
 export declare class OrderPurchaseLogisticsEntity {
     sku: string;
     service: string;
+    shipsFrom?: string | null;
+    platformShipping?: boolean;
 }
 export declare const OrderPurchaseLogisticsSchema: MongoSchema<OrderPurchaseLogisticsEntity, import("mongoose").Model<OrderPurchaseLogisticsEntity, any, any, any, import("mongoose").Document<unknown, any, OrderPurchaseLogisticsEntity, any, {}> & OrderPurchaseLogisticsEntity & {
     _id: import("mongoose").Types.ObjectId;
@@ -63,9 +65,24 @@ export declare const OrderPurchaseLogisticsSchema: MongoSchema<OrderPurchaseLogi
 } & {
     __v: number;
 }>;
+export declare class OrderPurchaseProviderOrderRequestEntity {
+    reference: string;
+    skus: string[];
+    orderIds: string[];
+}
+export declare const OrderPurchaseProviderOrderRequestSchema: MongoSchema<OrderPurchaseProviderOrderRequestEntity, import("mongoose").Model<OrderPurchaseProviderOrderRequestEntity, any, any, any, import("mongoose").Document<unknown, any, OrderPurchaseProviderOrderRequestEntity, any, {}> & OrderPurchaseProviderOrderRequestEntity & {
+    _id: import("mongoose").Types.ObjectId;
+} & {
+    __v: number;
+}, any>, {}, {}, {}, {}, import("mongoose").DefaultSchemaOptions, OrderPurchaseProviderOrderRequestEntity, import("mongoose").Document<unknown, {}, import("mongoose").FlatRecord<OrderPurchaseProviderOrderRequestEntity>, {}, import("mongoose").DefaultSchemaOptions> & import("mongoose").FlatRecord<OrderPurchaseProviderOrderRequestEntity> & {
+    _id: import("mongoose").Types.ObjectId;
+} & {
+    __v: number;
+}>;
 export declare class OrderPurchaseProviderOrderEntity {
     provider: SettingsProviderEnum;
     orderIds: string[];
+    requests?: OrderPurchaseProviderOrderRequestEntity[];
     orders?: OrderPurchaseProviderOrderPartEntity[];
     reference?: string;
     rawStatus?: string;

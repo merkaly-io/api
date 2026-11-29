@@ -57,6 +57,12 @@ export interface ProcurementQuoteOptions {
 export interface ProcurementLogistics {
     sku: string;
     service: string;
+    shipsFrom?: string | null;
+    platformShipping?: boolean;
+}
+export interface ProcurementRequotedSkus {
+    refused: string[];
+    skus: string[];
 }
 export interface ProcurementRequotedShipping {
     logistics: ProcurementLogistics[];

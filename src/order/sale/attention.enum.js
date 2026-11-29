@@ -5,6 +5,7 @@ var OrderSaleAttentionEnum;
 (function (OrderSaleAttentionEnum) {
     OrderSaleAttentionEnum["PAYMENT_AMOUNT_MISMATCH"] = "PAYMENT_AMOUNT_MISMATCH";
     OrderSaleAttentionEnum["PAYMENT_DISPUTED"] = "PAYMENT_DISPUTED";
+    OrderSaleAttentionEnum["REFUND_DENIED"] = "REFUND_DENIED";
     OrderSaleAttentionEnum["REFUND_PENDING"] = "REFUND_PENDING";
     OrderSaleAttentionEnum["CHARGED_BACK_WITH_PROVIDER_ORDER"] = "CHARGED_BACK_WITH_PROVIDER_ORDER";
     OrderSaleAttentionEnum["REFUNDED_OUTSIDE_WITH_PROVIDER_ORDER"] = "REFUNDED_OUTSIDE_WITH_PROVIDER_ORDER";
@@ -22,6 +23,7 @@ var OrderSaleAttentionEnum;
 exports.SALE_ACTIONABLE_ATTENTIONS = [
     OrderSaleAttentionEnum.PAYMENT_AMOUNT_MISMATCH,
     OrderSaleAttentionEnum.PAYMENT_DISPUTED,
+    OrderSaleAttentionEnum.REFUND_DENIED,
     OrderSaleAttentionEnum.REFUND_PENDING,
     OrderSaleAttentionEnum.CHARGED_BACK_WITH_PROVIDER_ORDER,
     OrderSaleAttentionEnum.REFUNDED_OUTSIDE_WITH_PROVIDER_ORDER,
