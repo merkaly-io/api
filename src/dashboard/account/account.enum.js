@@ -9,7 +9,7 @@ var DashboardStoreAccountKindEnum;
 var DashboardStoreAccountServiceEnum;
 (function (DashboardStoreAccountServiceEnum) {
     DashboardStoreAccountServiceEnum["ALIEXPRESS"] = "aliexpress";
-    DashboardStoreAccountServiceEnum["ASAAS"] = "asaas";
+    DashboardStoreAccountServiceEnum["PAYMENTS"] = "payments";
 })(DashboardStoreAccountServiceEnum || (exports.DashboardStoreAccountServiceEnum = DashboardStoreAccountServiceEnum = {}));
 var DashboardStoreAccountStatusEnum;
 (function (DashboardStoreAccountStatusEnum) {
@@ -31,7 +31,6 @@ var DashboardStoreAccountStepEnum;
 var DashboardStoreAccountErrorCodeEnum;
 (function (DashboardStoreAccountErrorCodeEnum) {
     DashboardStoreAccountErrorCodeEnum["ACCOUNT_UNUSABLE"] = "ACCOUNT_UNUSABLE";
-    DashboardStoreAccountErrorCodeEnum["CREDENTIALS_MISSING"] = "CREDENTIALS_MISSING";
     DashboardStoreAccountErrorCodeEnum["ACCOUNT_REJECTED"] = "ACCOUNT_REJECTED";
 })(DashboardStoreAccountErrorCodeEnum || (exports.DashboardStoreAccountErrorCodeEnum = DashboardStoreAccountErrorCodeEnum = {}));
 //# sourceMappingURL=account.enum.js.map

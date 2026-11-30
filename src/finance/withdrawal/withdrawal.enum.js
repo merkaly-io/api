@@ -12,7 +12,6 @@ var FinanceWithdrawalStatusEnum;
 var FinanceWithdrawalKindEnum;
 (function (FinanceWithdrawalKindEnum) {
     FinanceWithdrawalKindEnum["WITHDRAWAL"] = "WITHDRAWAL";
-    FinanceWithdrawalKindEnum["DEBT"] = "DEBT";
 })(FinanceWithdrawalKindEnum || (exports.FinanceWithdrawalKindEnum = FinanceWithdrawalKindEnum = {}));
 exports.FINANCE_WITHDRAWAL_OPEN_STATUSES = [
     FinanceWithdrawalStatusEnum.REQUESTED,

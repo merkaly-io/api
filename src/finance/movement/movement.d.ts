@@ -19,7 +19,6 @@ export interface FinanceProviderDue {
 }
 export interface FinanceBalanceMeta {
     providerDue: FinanceProviderDue;
-    nextRelease: Date | null;
 }
 export interface FinanceMovementTotal {
     amount: number;
@@ -27,8 +26,4 @@ export interface FinanceMovementTotal {
 }
 export interface FinanceMovementsMeta {
     summary: Record<FinanceMovementBucketEnum, FinanceMovementTotal>;
-}
-export interface FinanceMovementRules {
-    holdMs: number;
-    now: Date;
 }

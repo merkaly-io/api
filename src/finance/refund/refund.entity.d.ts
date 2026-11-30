@@ -3,18 +3,25 @@ import { AbstractEntity } from "../../abstract.entity";
 import { FinanceRefundOriginEnum, FinanceRefundStatusEnum } from './refund.enum';
 import { FinancePaymentEntity } from '../payment/payment.entity';
 import type { OrderPurchaseEntity } from "../../order/purchase/purchase.entity";
-export interface FinanceRefundPixDetails {
-    bankReference: string | null;
-}
-export type FinanceRefundGatewayDetails = FinanceRefundPixDetails | Record<string, unknown>;
 export declare class FinanceRefundGatewayEntity {
-    name: string;
     reference?: string | null;
+    refund?: string | null;
     status?: string | null;
-    receiptUrl?: string | null;
-    details?: FinanceRefundGatewayDetails | null;
-    description?: string | null;
+    attempt?: number;
 }
+export declare class FinanceRefundItemEntity {
+    item: string;
+    quantity: number;
+}
+export declare const FinanceRefundItemSchema: MongoSchema<FinanceRefundItemEntity, import("mongoose").Model<FinanceRefundItemEntity, any, any, any, import("mongoose").Document<unknown, any, FinanceRefundItemEntity, any, {}> & FinanceRefundItemEntity & {
+    _id: import("mongoose").Types.ObjectId;
+} & {
+    __v: number;
+}, any>, {}, {}, {}, {}, import("mongoose").DefaultSchemaOptions, FinanceRefundItemEntity, import("mongoose").Document<unknown, {}, import("mongoose").FlatRecord<FinanceRefundItemEntity>, {}, import("mongoose").DefaultSchemaOptions> & import("mongoose").FlatRecord<FinanceRefundItemEntity> & {
+    _id: import("mongoose").Types.ObjectId;
+} & {
+    __v: number;
+}>;
 export declare const FinanceRefundGatewaySchema: MongoSchema<FinanceRefundGatewayEntity, import("mongoose").Model<FinanceRefundGatewayEntity, any, any, any, import("mongoose").Document<unknown, any, FinanceRefundGatewayEntity, any, {}> & FinanceRefundGatewayEntity & {
     _id: import("mongoose").Types.ObjectId;
 } & {
@@ -36,4 +43,5 @@ export declare class FinanceRefundEntity extends AbstractEntity {
     refundedAt?: Date | null;
     error?: string | null;
     storeShare: number;
+    items: FinanceRefundItemEntity[];
 }

@@ -9,7 +9,7 @@ var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.FinanceDebtEntity = exports.FinanceDebtCollectedSchema = exports.FinanceDebtCollectedEntity = exports.FinanceDebtHistorySchema = exports.FinanceDebtHistoryEntity = void 0;
+exports.FinanceDebtEntity = exports.FinanceDebtHistorySchema = exports.FinanceDebtHistoryEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../app.schemas");
@@ -18,7 +18,8 @@ const debt_enum_1 = require("./debt.enum");
 let FinanceDebtHistoryEntity = class FinanceDebtHistoryEntity {
     date;
     status;
-    withdrawal;
+    reduced;
+    source;
 };
 exports.FinanceDebtHistoryEntity = FinanceDebtHistoryEntity;
 __decorate([
@@ -30,25 +31,17 @@ __decorate([
     __metadata("design:type", String)
 ], FinanceDebtHistoryEntity.prototype, "status", void 0);
 __decorate([
-    (0, mongoose_1.Prop)({ default: null, ref: app_schemas_1.AppSchemas.finance.withdrawals, type: mongoose_2.Schema.Types.ObjectId }),
-    __metadata("design:type", Object)
-], FinanceDebtHistoryEntity.prototype, "withdrawal", void 0);
+    (0, mongoose_1.Prop)({ default: 0, type: Number }),
+    __metadata("design:type", Number)
+], FinanceDebtHistoryEntity.prototype, "reduced", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
+    __metadata("design:type", String)
+], FinanceDebtHistoryEntity.prototype, "source", void 0);
 exports.FinanceDebtHistoryEntity = FinanceDebtHistoryEntity = __decorate([
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
 ], FinanceDebtHistoryEntity);
 exports.FinanceDebtHistorySchema = mongoose_1.SchemaFactory.createForClass(FinanceDebtHistoryEntity);
-let FinanceDebtCollectedEntity = class FinanceDebtCollectedEntity {
-    withdrawal;
-};
-exports.FinanceDebtCollectedEntity = FinanceDebtCollectedEntity;
-__decorate([
-    (0, mongoose_1.Prop)({ ref: app_schemas_1.AppSchemas.finance.withdrawals, required: true, type: mongoose_2.Schema.Types.ObjectId }),
-    __metadata("design:type", Object)
-], FinanceDebtCollectedEntity.prototype, "withdrawal", void 0);
-exports.FinanceDebtCollectedEntity = FinanceDebtCollectedEntity = __decorate([
-    (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
-], FinanceDebtCollectedEntity);
-exports.FinanceDebtCollectedSchema = mongoose_1.SchemaFactory.createForClass(FinanceDebtCollectedEntity);
 let FinanceDebtEntity = class FinanceDebtEntity extends abstract_entity_1.AbstractEntity {
     amount;
     reason;
@@ -56,7 +49,6 @@ let FinanceDebtEntity = class FinanceDebtEntity extends abstract_entity_1.Abstra
     refund;
     status;
     history = [];
-    collected;
 };
 exports.FinanceDebtEntity = FinanceDebtEntity;
 __decorate([
@@ -83,10 +75,6 @@ __decorate([
     (0, mongoose_1.Prop)({ default: () => [], type: [exports.FinanceDebtHistorySchema] }),
     __metadata("design:type", Array)
 ], FinanceDebtEntity.prototype, "history", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ default: null, type: exports.FinanceDebtCollectedSchema }),
-    __metadata("design:type", FinanceDebtCollectedEntity)
-], FinanceDebtEntity.prototype, "collected", void 0);
 exports.FinanceDebtEntity = FinanceDebtEntity = __decorate([
     (0, mongoose_1.Schema)(abstract_entity_1.$collection)
 ], FinanceDebtEntity);

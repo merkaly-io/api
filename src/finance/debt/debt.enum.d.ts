@@ -1,8 +1,11 @@
 export declare enum FinanceDebtReasonEnum {
+    RELEASE_UNRECOVERED = "RELEASE_UNRECOVERED",
     REFUND_FEE = "REFUND_FEE",
-    REFUND_SHARE = "REFUND_SHARE"
+    PROVIDER_COST = "PROVIDER_COST",
+    DISPUTE_LOST = "DISPUTE_LOST"
 }
 export declare enum FinanceDebtStatusEnum {
     OPEN = "OPEN",
-    SETTLED = "SETTLED"
+    SETTLED = "SETTLED",
+    CANCELLED = "CANCELLED"
 }

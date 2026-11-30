@@ -19,7 +19,8 @@ exports.FINANCE_PAYMENT_PAID_STATUSES = [
 ];
 var FinancePaymentMethodEnum;
 (function (FinancePaymentMethodEnum) {
-    FinancePaymentMethodEnum["PIX"] = "PIX";
+    FinancePaymentMethodEnum["CARD"] = "CARD";
+    FinancePaymentMethodEnum["BOLETO"] = "BOLETO";
     FinancePaymentMethodEnum["TRANSFER"] = "TRANSFER";
     FinancePaymentMethodEnum["CASH"] = "CASH";
     FinancePaymentMethodEnum["CRYPTO"] = "CRYPTO";
