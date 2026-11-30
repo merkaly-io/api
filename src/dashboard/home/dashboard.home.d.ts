@@ -1,5 +1,5 @@
 import type { OrderSaleAttentionEnum } from "../../order/sale/attention.enum";
-import type { OrderSaleStatusEnum } from "../../order/sale/sale.enum";
+import type { OrderSaleCancelByEnum, OrderSaleStatusEnum } from "../../order/sale/sale.enum";
 import type { OrderSaleAttentionSummary } from "../../order/sale/attention";
 import type { SettingsGatewaySubaccountBalance, SettingsGatewaySubaccountStatus } from "../../settings/gateway.subaccount";
 import type { SettingsProviderConnectionStatus } from "../../settings/provider.connection";
@@ -54,6 +54,7 @@ export interface DashboardHomeSale {
     total: number;
     profit: number | null;
     status: OrderSaleStatusEnum;
+    cancelledBy: OrderSaleCancelByEnum | null;
     attention: OrderSaleAttentionEnum | null;
 }
 export interface DashboardHomeIntegrations {
