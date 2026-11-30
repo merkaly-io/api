@@ -8,6 +8,11 @@ export interface DashboardHomeDay {
     orders: number;
     revenue: number;
     profit: number;
+    paid: DashboardHomeDayPaid;
+}
+export interface DashboardHomeDayPaid {
+    orders: number;
+    profit: number;
 }
 export interface DashboardHomePeriodTotals {
     orders: number;
