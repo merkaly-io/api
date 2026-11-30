@@ -14,21 +14,15 @@ const class_validator_1 = require("class-validator");
 const abstract_validator_1 = require("../../abstract.validator");
 class UpdateUserRequestValidator extends abstract_validator_1.AbstractRequestValidator {
     name;
-    picture;
-    email;
     phone;
     locale;
-    active;
     constructor(user) {
         super();
         if (!user) {
             return;
         }
         this.name = user.name;
-        this.picture = user.picture;
-        this.email = user.email;
         this.phone = user.phone;
-        this.active = user.active;
     }
 }
 exports.UpdateUserRequestValidator = UpdateUserRequestValidator;
@@ -41,18 +35,6 @@ __decorate([
 __decorate([
     (0, class_validator_1.IsString)(),
     (0, class_validator_1.IsOptional)(),
-    (0, class_validator_1.Length)(0, 2048),
-    __metadata("design:type", String)
-], UpdateUserRequestValidator.prototype, "picture", void 0);
-__decorate([
-    (0, class_validator_1.IsEmail)(),
-    (0, class_validator_1.IsOptional)(),
-    (0, class_validator_1.Length)(0, 254),
-    __metadata("design:type", String)
-], UpdateUserRequestValidator.prototype, "email", void 0);
-__decorate([
-    (0, class_validator_1.IsString)(),
-    (0, class_validator_1.IsOptional)(),
     (0, class_validator_1.Length)(0, 20),
     __metadata("design:type", String)
 ], UpdateUserRequestValidator.prototype, "phone", void 0);
@@ -61,9 +43,4 @@ __decorate([
     (0, class_validator_1.IsOptional)(),
     __metadata("design:type", String)
 ], UpdateUserRequestValidator.prototype, "locale", void 0);
-__decorate([
-    (0, class_validator_1.IsBoolean)(),
-    (0, class_validator_1.IsOptional)(),
-    __metadata("design:type", Boolean)
-], UpdateUserRequestValidator.prototype, "active", void 0);
 //# sourceMappingURL=request.validator.js.map

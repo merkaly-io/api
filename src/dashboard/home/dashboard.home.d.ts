@@ -11,6 +11,7 @@ export interface DashboardHomeDay {
 }
 export interface DashboardHomePeriodTotals {
     orders: number;
+    delivered: number;
     revenue: number;
     profit: number;
 }
@@ -21,15 +22,21 @@ export interface DashboardHomeTopProduct {
     units: number;
     revenue: number;
 }
+export interface DashboardHomeInProgress {
+    orders: number;
+    profit: number;
+}
 export interface DashboardHomePeriod {
     days: number;
     from: Date;
     to: Date;
     orders: number;
+    delivered: number;
     revenue: number;
     profit: number;
     margin: number | null;
     withoutCost: number;
+    inProgress: DashboardHomeInProgress;
     series: DashboardHomeDay[];
     previous: DashboardHomePeriodTotals;
     top: DashboardHomeTopProduct[];

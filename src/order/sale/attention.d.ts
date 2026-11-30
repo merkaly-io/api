@@ -9,4 +9,5 @@ export interface OrderSaleAttentionSummary {
 export interface OrderSaleAttentionCutoffs {
     delayedBefore: Date;
     autoOrderBefore: Date;
+    staleClaimBefore: Date;
 }
