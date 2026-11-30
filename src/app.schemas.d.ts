@@ -1,5 +1,6 @@
 export declare abstract class AppSchemas {
     static get account(): {
+        carts: string;
         users: string;
     };
     static get assets(): {
