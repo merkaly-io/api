@@ -22,6 +22,10 @@
       "domain/catalog/enums/relation.status.enum"
     ],
     "@/account": {
+      "cart": [
+        "types/cart",
+        "validators/cart/request.validator"
+      ],
       "user": [
         "entities/user.entity",
         "validators/user/request.validator"

@@ -4,6 +4,7 @@ exports.AppSchemas = void 0;
 class AppSchemas {
     static get account() {
         return {
+            carts: 'account.carts',
             users: 'account.users',
         };
     }
