@@ -1,6 +1,5 @@
 import { Schema as MongoSchema } from 'mongoose';
 import { AccountUserEntity } from "../../account/user/user.entity";
-import { SettingsGatewayPixKeyTypeEnum } from "../../settings/gateway.subaccount.enum";
 import { AbstractEntity } from "../../abstract.entity";
 import { FinanceWithdrawalKindEnum, FinanceWithdrawalStatusEnum } from './withdrawal.enum';
 export declare class FinanceWithdrawalHistoryEntity {
@@ -16,24 +15,9 @@ export declare const FinanceWithdrawalHistorySchema: MongoSchema<FinanceWithdraw
 } & {
     __v: number;
 }>;
-export declare class FinanceWithdrawalPixKeyEntity {
-    type?: SettingsGatewayPixKeyTypeEnum | null;
-    masked?: string | null;
-}
-export declare const FinanceWithdrawalPixKeySchema: MongoSchema<FinanceWithdrawalPixKeyEntity, import("mongoose").Model<FinanceWithdrawalPixKeyEntity, any, any, any, import("mongoose").Document<unknown, any, FinanceWithdrawalPixKeyEntity, any, {}> & FinanceWithdrawalPixKeyEntity & {
-    _id: import("mongoose").Types.ObjectId;
-} & {
-    __v: number;
-}, any>, {}, {}, {}, {}, import("mongoose").DefaultSchemaOptions, FinanceWithdrawalPixKeyEntity, import("mongoose").Document<unknown, {}, import("mongoose").FlatRecord<FinanceWithdrawalPixKeyEntity>, {}, import("mongoose").DefaultSchemaOptions> & import("mongoose").FlatRecord<FinanceWithdrawalPixKeyEntity> & {
-    _id: import("mongoose").Types.ObjectId;
-} & {
-    __v: number;
-}>;
 export declare class FinanceWithdrawalGatewayEntity {
-    name: string;
     reference?: string | null;
     status: string;
-    receiptUrl?: string | null;
 }
 export declare const FinanceWithdrawalGatewaySchema: MongoSchema<FinanceWithdrawalGatewayEntity, import("mongoose").Model<FinanceWithdrawalGatewayEntity, any, any, any, import("mongoose").Document<unknown, any, FinanceWithdrawalGatewayEntity, any, {}> & FinanceWithdrawalGatewayEntity & {
     _id: import("mongoose").Types.ObjectId;
@@ -53,6 +37,6 @@ export declare class FinanceWithdrawalEntity extends AbstractEntity {
     history: FinanceWithdrawalHistoryEntity[];
     error?: string | null;
     requestedBy?: AccountUserEntity | string | null;
-    pixKey?: FinanceWithdrawalPixKeyEntity | null;
+    arrivesAt?: Date | null;
     gateway: FinanceWithdrawalGatewayEntity;
 }

@@ -31,6 +31,7 @@ class AppSchemas {
             debts: 'finance.debts',
             payments: 'finance.payments',
             refunds: 'finance.refunds',
+            releases: 'finance.releases',
             subscriptions: 'finance.subscriptions',
             taxes: 'finance.taxes',
             withdrawals: 'finance.withdrawals',

@@ -19,6 +19,7 @@ export declare abstract class AppSchemas {
         debts: string;
         payments: string;
         refunds: string;
+        releases: string;
         subscriptions: string;
         taxes: string;
         withdrawals: string;

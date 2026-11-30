@@ -102,8 +102,6 @@ export interface OrderBuyerPricing {
     taxes: number;
     total: number;
     units: number;
-    fee: number | null;
-    buyerTotal: number;
 }
 export interface OrderBuyerCancellation {
     action: OrderBuyerCancellationActionEnum | null;

@@ -6,7 +6,6 @@ export declare enum FinanceWithdrawalStatusEnum {
     CANCELLED = "CANCELLED"
 }
 export declare enum FinanceWithdrawalKindEnum {
-    WITHDRAWAL = "WITHDRAWAL",
-    DEBT = "DEBT"
+    WITHDRAWAL = "WITHDRAWAL"
 }
 export declare const FINANCE_WITHDRAWAL_OPEN_STATUSES: readonly FinanceWithdrawalStatusEnum[];

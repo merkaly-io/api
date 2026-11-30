@@ -19,7 +19,6 @@ export interface FinancePaymentReportStore {
     orgName: string;
     paidAmount: number;
     paidCount: number;
-    splitProblemCount: number;
 }
 export interface FinancePaymentReportSummary {
     attempts: Partial<Record<FinancePaymentReportStatus, number>> & {
@@ -29,7 +28,6 @@ export interface FinancePaymentReportSummary {
     from: Date;
     methods: Partial<Record<FinancePaymentMethodEnum, FinancePaymentReportTotal>>;
     paid: FinancePaymentReportTotal;
-    splitProblemCount: number;
     storeCount: number;
     stores: FinancePaymentReportStore[];
     to: Date;
@@ -44,12 +42,9 @@ export interface FinancePaymentReportItem {
     paid: boolean;
     paymentId: string;
     paymentStatus: FinancePaymentStatusEnum;
-    provider: string;
-    rawStatus: string;
     reference: string | null;
     saleId: string | null;
     saleNumber: string | null;
-    splitProblem: string | null;
     status: FinancePaymentReportStatus;
     syncedAt: Date;
 }

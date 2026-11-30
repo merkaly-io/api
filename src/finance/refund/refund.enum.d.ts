@@ -7,7 +7,6 @@ export declare enum FinanceRefundOriginEnum {
 export declare enum FinanceRefundStatusEnum {
     PENDING = "PENDING",
     DENIED = "DENIED",
-    REQUESTED = "REQUESTED",
     PROCESSING = "PROCESSING",
     DONE = "DONE",
     MANUAL = "MANUAL"

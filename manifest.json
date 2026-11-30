@@ -73,6 +73,10 @@
       ]
     },
     "@/finance": {
+      "release": [
+        "entities/release.entity",
+        "enums/release.enum"
+      ],
       "chargeback": [
         "entities/chargeback.entity",
         "enums/chargeback.enum"
@@ -179,7 +183,6 @@
       "enums/organization.key.enum",
       "enums/organization.enum",
       "enums/provider.enum",
-      "enums/gateway.enum",
       "enums/gateway.subaccount.enum",
       "enums/gateway.charge.enum",
       "types/organization",
@@ -196,7 +199,7 @@
       "validators/organization.request.validator",
       "validators/provider.product.request.validator",
       "validators/provider.connection.request.validator",
-      "validators/gateway.subaccount.request.validator",
+      "application/admin/validators/settings.gateway.account.request.validator",
       "validators/gateway.charge.request.validator",
       "validators/gateway.request.validator"
     ],

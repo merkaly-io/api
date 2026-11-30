@@ -11,7 +11,8 @@ export declare enum FinancePaymentStatusEnum {
 }
 export declare const FINANCE_PAYMENT_PAID_STATUSES: readonly FinancePaymentStatusEnum[];
 export declare enum FinancePaymentMethodEnum {
-    PIX = "PIX",
+    CARD = "CARD",
+    BOLETO = "BOLETO",
     TRANSFER = "TRANSFER",
     CASH = "CASH",
     CRYPTO = "CRYPTO"

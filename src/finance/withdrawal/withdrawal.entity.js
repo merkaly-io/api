@@ -9,11 +9,10 @@ var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.FinanceWithdrawalEntity = exports.FinanceWithdrawalGatewaySchema = exports.FinanceWithdrawalGatewayEntity = exports.FinanceWithdrawalPixKeySchema = exports.FinanceWithdrawalPixKeyEntity = exports.FinanceWithdrawalHistorySchema = exports.FinanceWithdrawalHistoryEntity = void 0;
+exports.FinanceWithdrawalEntity = exports.FinanceWithdrawalGatewaySchema = exports.FinanceWithdrawalGatewayEntity = exports.FinanceWithdrawalHistorySchema = exports.FinanceWithdrawalHistoryEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../app.schemas");
-const gateway_subaccount_enum_1 = require("../../settings/gateway.subaccount.enum");
 const abstract_entity_1 = require("../../abstract.entity");
 const withdrawal_enum_1 = require("./withdrawal.enum");
 const cents = { validate: { validator: Number.isInteger } };
@@ -34,38 +33,11 @@ exports.FinanceWithdrawalHistoryEntity = FinanceWithdrawalHistoryEntity = __deco
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
 ], FinanceWithdrawalHistoryEntity);
 exports.FinanceWithdrawalHistorySchema = mongoose_1.SchemaFactory.createForClass(FinanceWithdrawalHistoryEntity);
-let FinanceWithdrawalPixKeyEntity = class FinanceWithdrawalPixKeyEntity {
-    type;
-    masked;
-};
-exports.FinanceWithdrawalPixKeyEntity = FinanceWithdrawalPixKeyEntity;
-__decorate([
-    (0, mongoose_1.Prop)({
-        default: null,
-        enum: [...Object.values(gateway_subaccount_enum_1.SettingsGatewayPixKeyTypeEnum), null],
-        type: String,
-    }),
-    __metadata("design:type", String)
-], FinanceWithdrawalPixKeyEntity.prototype, "type", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
-    __metadata("design:type", String)
-], FinanceWithdrawalPixKeyEntity.prototype, "masked", void 0);
-exports.FinanceWithdrawalPixKeyEntity = FinanceWithdrawalPixKeyEntity = __decorate([
-    (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
-], FinanceWithdrawalPixKeyEntity);
-exports.FinanceWithdrawalPixKeySchema = mongoose_1.SchemaFactory.createForClass(FinanceWithdrawalPixKeyEntity);
 let FinanceWithdrawalGatewayEntity = class FinanceWithdrawalGatewayEntity {
-    name;
     reference;
     status;
-    receiptUrl;
 };
 exports.FinanceWithdrawalGatewayEntity = FinanceWithdrawalGatewayEntity;
-__decorate([
-    (0, mongoose_1.Prop)({ required: true, trim: true, type: String }),
-    __metadata("design:type", String)
-], FinanceWithdrawalGatewayEntity.prototype, "name", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
     __metadata("design:type", String)
@@ -74,10 +46,6 @@ __decorate([
     (0, mongoose_1.Prop)({ required: true, trim: true, type: String }),
     __metadata("design:type", String)
 ], FinanceWithdrawalGatewayEntity.prototype, "status", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
-    __metadata("design:type", String)
-], FinanceWithdrawalGatewayEntity.prototype, "receiptUrl", void 0);
 exports.FinanceWithdrawalGatewayEntity = FinanceWithdrawalGatewayEntity = __decorate([
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
 ], FinanceWithdrawalGatewayEntity);
@@ -91,7 +59,7 @@ let FinanceWithdrawalEntity = class FinanceWithdrawalEntity extends abstract_ent
     history = [];
     error;
     requestedBy;
-    pixKey;
+    arrivesAt;
     gateway;
 };
 exports.FinanceWithdrawalEntity = FinanceWithdrawalEntity;
@@ -132,9 +100,9 @@ __decorate([
     __metadata("design:type", Object)
 ], FinanceWithdrawalEntity.prototype, "requestedBy", void 0);
 __decorate([
-    (0, mongoose_1.Prop)({ default: null, type: exports.FinanceWithdrawalPixKeySchema }),
-    __metadata("design:type", FinanceWithdrawalPixKeyEntity)
-], FinanceWithdrawalEntity.prototype, "pixKey", void 0);
+    (0, mongoose_1.Prop)({ default: null, type: mongoose_2.Schema.Types.Date }),
+    __metadata("design:type", Date)
+], FinanceWithdrawalEntity.prototype, "arrivesAt", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ required: true, type: exports.FinanceWithdrawalGatewaySchema }),
     __metadata("design:type", FinanceWithdrawalGatewayEntity)

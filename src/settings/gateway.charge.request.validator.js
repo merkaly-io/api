@@ -11,14 +11,14 @@ var __metadata = (this && this.__metadata) || function (k, v) {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.CreateSettingsGatewayChargeRequestValidator = void 0;
 const class_validator_1 = require("class-validator");
-const payment_enum_1 = require("../finance/payment/payment.enum");
 const abstract_validator_1 = require("../abstract.validator");
+const gateway_charge_1 = require("./gateway.charge");
 class CreateSettingsGatewayChargeRequestValidator extends abstract_validator_1.AbstractRequestValidator {
     method;
 }
 exports.CreateSettingsGatewayChargeRequestValidator = CreateSettingsGatewayChargeRequestValidator;
 __decorate([
-    (0, class_validator_1.IsIn)([payment_enum_1.FinancePaymentMethodEnum.PIX]),
+    (0, class_validator_1.IsIn)(gateway_charge_1.SETTINGS_GATEWAY_STORE_METHODS),
     __metadata("design:type", String)
 ], CreateSettingsGatewayChargeRequestValidator.prototype, "method", void 0);
 //# sourceMappingURL=gateway.charge.request.validator.js.map

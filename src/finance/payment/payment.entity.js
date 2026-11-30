@@ -19,11 +19,12 @@ const abstract_entity_1 = require("../../abstract.entity");
 const debt_enum_1 = require("../debt/debt.enum");
 const payment_enum_1 = require("./payment.enum");
 let FinancePaymentGatewayEntity = class FinancePaymentGatewayEntity {
-    name;
     reference;
     method;
     status;
-    providerStatus;
+    fee;
+    availableAt;
+    paidAt;
     attempt;
     amount;
     details;
@@ -31,10 +32,6 @@ let FinancePaymentGatewayEntity = class FinancePaymentGatewayEntity {
     syncedAt;
 };
 exports.FinancePaymentGatewayEntity = FinancePaymentGatewayEntity;
-__decorate([
-    (0, mongoose_1.Prop)({ required: true, trim: true, type: String }),
-    __metadata("design:type", String)
-], FinancePaymentGatewayEntity.prototype, "name", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
     __metadata("design:type", String)
@@ -48,9 +45,17 @@ __decorate([
     __metadata("design:type", String)
 ], FinancePaymentGatewayEntity.prototype, "status", void 0);
 __decorate([
-    (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
-    __metadata("design:type", String)
-], FinancePaymentGatewayEntity.prototype, "providerStatus", void 0);
+    (0, mongoose_1.Prop)({ default: null, type: Number }),
+    __metadata("design:type", Number)
+], FinancePaymentGatewayEntity.prototype, "fee", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: null, type: mongoose_2.Schema.Types.Date }),
+    __metadata("design:type", Date)
+], FinancePaymentGatewayEntity.prototype, "availableAt", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: null, type: mongoose_2.Schema.Types.Date }),
+    __metadata("design:type", Date)
+], FinancePaymentGatewayEntity.prototype, "paidAt", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: 1, min: 1, type: Number }),
     __metadata("design:type", Number)
@@ -79,7 +84,6 @@ let FinancePaymentAttemptEntity = class FinancePaymentAttemptEntity {
     reference;
     method;
     status;
-    providerStatus;
     amount;
     expiresAt;
     createdAt;
@@ -98,10 +102,6 @@ __decorate([
     (0, mongoose_1.Prop)({ enum: gateway_charge_enum_1.SettingsGatewayChargeStatusEnum, required: true, type: String }),
     __metadata("design:type", String)
 ], FinancePaymentAttemptEntity.prototype, "status", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
-    __metadata("design:type", String)
-], FinancePaymentAttemptEntity.prototype, "providerStatus", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ required: true, type: Number, validate: { validator: Number.isInteger } }),
     __metadata("design:type", Number)
@@ -142,8 +142,6 @@ exports.FinancePaymentSplitLineSchema = mongoose_1.SchemaFactory.createForClass(
 let FinancePaymentSplitEntity = class FinancePaymentSplitEntity {
     amount;
     lines;
-    status;
-    error;
 };
 exports.FinancePaymentSplitEntity = FinancePaymentSplitEntity;
 __decorate([
@@ -154,14 +152,6 @@ __decorate([
     (0, mongoose_1.Prop)({ default: () => [], type: [exports.FinancePaymentSplitLineSchema] }),
     __metadata("design:type", Array)
 ], FinancePaymentSplitEntity.prototype, "lines", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
-    __metadata("design:type", String)
-], FinancePaymentSplitEntity.prototype, "status", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
-    __metadata("design:type", String)
-], FinancePaymentSplitEntity.prototype, "error", void 0);
 exports.FinancePaymentSplitEntity = FinancePaymentSplitEntity = __decorate([
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
 ], FinancePaymentSplitEntity);
@@ -169,7 +159,6 @@ exports.FinancePaymentSplitSchema = mongoose_1.SchemaFactory.createForClass(Fina
 let FinancePaymentEntity = class FinancePaymentEntity extends abstract_entity_1.AbstractEntity {
     order;
     amount;
-    fee;
     method;
     gateway;
     attempts;
@@ -189,10 +178,6 @@ __decorate([
     (0, mongoose_1.Prop)({ required: true, type: Number, default: 0, validate: { validator: Number.isInteger } }),
     __metadata("design:type", Number)
 ], FinancePaymentEntity.prototype, "amount", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ default: 0, min: 0, type: Number, validate: { validator: Number.isInteger } }),
-    __metadata("design:type", Number)
-], FinancePaymentEntity.prototype, "fee", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, enum: [...Object.values(payment_enum_1.FinancePaymentMethodEnum), null], type: String }),
     __metadata("design:type", String)

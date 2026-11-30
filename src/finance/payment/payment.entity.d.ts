@@ -7,17 +7,18 @@ import { ITransitionable } from "../../transitionable.types";
 import { FinancePaymentMethodEnum, FinancePaymentStatusEnum } from './payment.enum';
 import type { FinanceDebtEntity } from '../debt/debt.entity';
 import type { FinanceRefundEntity } from '../refund/refund.entity';
-export interface FinancePaymentPixDetails {
-    qrCode: string | null;
-    qrImage: string | null;
+export interface FinancePaymentVoucherDetails {
+    url: string;
+    code: string;
 }
-export type FinancePaymentGatewayDetails = FinancePaymentPixDetails | Record<string, unknown>;
+export type FinancePaymentGatewayDetails = FinancePaymentVoucherDetails;
 export declare class FinancePaymentGatewayEntity {
-    name: string;
     reference?: string | null;
     method: FinancePaymentMethodEnum;
     status: SettingsGatewayChargeStatusEnum;
-    providerStatus?: string | null;
+    fee?: number | null;
+    availableAt?: Date | null;
+    paidAt?: Date | null;
     attempt: number;
     amount: number;
     details?: FinancePaymentGatewayDetails | null;
@@ -37,7 +38,6 @@ export declare class FinancePaymentAttemptEntity {
     reference?: string | null;
     method: FinancePaymentMethodEnum;
     status: SettingsGatewayChargeStatusEnum;
-    providerStatus?: string | null;
     amount: number;
     expiresAt?: Date | null;
     createdAt: Date;
@@ -68,8 +68,6 @@ export declare const FinancePaymentSplitLineSchema: MongoSchema<FinancePaymentSp
 export declare class FinancePaymentSplitEntity {
     amount: number;
     lines: FinancePaymentSplitLineEntity[];
-    status?: string | null;
-    error?: string | null;
 }
 export declare const FinancePaymentSplitSchema: MongoSchema<FinancePaymentSplitEntity, import("mongoose").Model<FinancePaymentSplitEntity, any, any, any, import("mongoose").Document<unknown, any, FinancePaymentSplitEntity, any, {}> & FinancePaymentSplitEntity & {
     _id: import("mongoose").Types.ObjectId;
@@ -83,7 +81,6 @@ export declare const FinancePaymentSplitSchema: MongoSchema<FinancePaymentSplitE
 export declare class FinancePaymentEntity extends AbstractEntity implements ITransitionable<FinancePaymentStatusEnum> {
     order: OrderSaleEntity;
     amount: number;
-    fee: number;
     method?: FinancePaymentMethodEnum | null;
     gateway?: FinancePaymentGatewayEntity | null;
     attempts: FinancePaymentAttemptEntity[];

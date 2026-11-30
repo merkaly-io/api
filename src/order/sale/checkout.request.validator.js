@@ -12,7 +12,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.CreateCheckoutRequestValidator = exports.CheckoutItemRequestValidator = void 0;
 const class_transformer_1 = require("class-transformer");
 const class_validator_1 = require("class-validator");
-const payment_enum_1 = require("../../finance/payment/payment.enum");
+const gateway_charge_1 = require("../../settings/gateway.charge");
 const abstract_validator_1 = require("../../abstract.validator");
 const delivery_request_validator_1 = require("./delivery.request.validator");
 class CheckoutItemRequestValidator extends abstract_validator_1.AbstractRequestValidator {
@@ -70,7 +70,7 @@ __decorate([
     __metadata("design:type", Number)
 ], CreateCheckoutRequestValidator.prototype, "quotedTotal", void 0);
 __decorate([
-    (0, class_validator_1.IsIn)([payment_enum_1.FinancePaymentMethodEnum.PIX]),
+    (0, class_validator_1.IsIn)(gateway_charge_1.SETTINGS_GATEWAY_STORE_METHODS),
     (0, class_validator_1.IsOptional)(),
     __metadata("design:type", String)
 ], CreateCheckoutRequestValidator.prototype, "method", void 0);

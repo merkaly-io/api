@@ -4,7 +4,7 @@ export declare enum DashboardStoreAccountKindEnum {
 }
 export declare enum DashboardStoreAccountServiceEnum {
     ALIEXPRESS = "aliexpress",
-    ASAAS = "asaas"
+    PAYMENTS = "payments"
 }
 export declare enum DashboardStoreAccountStatusEnum {
     NOT_CONNECTED = "NOT_CONNECTED",
@@ -23,6 +23,5 @@ export declare enum DashboardStoreAccountStepEnum {
 }
 export declare enum DashboardStoreAccountErrorCodeEnum {
     ACCOUNT_UNUSABLE = "ACCOUNT_UNUSABLE",
-    CREDENTIALS_MISSING = "CREDENTIALS_MISSING",
     ACCOUNT_REJECTED = "ACCOUNT_REJECTED"
 }
