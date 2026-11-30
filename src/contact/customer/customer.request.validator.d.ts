@@ -15,4 +15,5 @@ export declare class CreateContactCustomerRequestValidator extends AbstractReque
 }
 export declare class UpdateContactCustomerRequestValidator extends CreateContactCustomerRequestValidator {
     name: string;
+    type: ContactCustomerTypeEnum;
 }

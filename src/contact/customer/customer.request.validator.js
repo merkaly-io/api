@@ -97,6 +97,7 @@ __decorate([
     __metadata("design:type", Boolean)
 ], CreateContactCustomerRequestValidator.prototype, "active", void 0);
 class UpdateContactCustomerRequestValidator extends CreateContactCustomerRequestValidator {
+    type = undefined;
 }
 exports.UpdateContactCustomerRequestValidator = UpdateContactCustomerRequestValidator;
 __decorate([
