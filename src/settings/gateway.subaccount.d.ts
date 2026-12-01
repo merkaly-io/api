@@ -1,8 +1,9 @@
-import type { SettingsGatewayAccountStatusEnum, SettingsGatewayRequirementDueEnum, SettingsGatewaySubaccountReadinessEnum } from './gateway.subaccount.enum';
+import type { SettingsGatewayAccountStatusEnum, SettingsGatewayHolderTypeEnum, SettingsGatewayRequirementDueEnum, SettingsGatewaySubaccountReadinessEnum } from './gateway.subaccount.enum';
 import type { FinanceBalanceMeta } from "../finance/movement/movement";
 export interface SettingsGatewaySubaccountRequirement {
     field: string;
     due: SettingsGatewayRequirementDueEnum;
+    failed?: true;
 }
 export interface SettingsGatewaySubaccountBank {
     last4: string;
@@ -15,6 +16,7 @@ export interface SettingsGatewaySubaccount {
     id: string;
     email: string;
     status: SettingsGatewayAccountStatusEnum;
+    holderType: SettingsGatewayHolderTypeEnum | null;
     canReceive: boolean;
     canWithdraw: boolean;
     requirements: SettingsGatewaySubaccountRequirement[];
@@ -30,6 +32,7 @@ export interface SettingsGatewaySubaccountSummary {
     accountId: string;
     email: string;
     status: SettingsGatewayAccountStatusEnum;
+    holderType: SettingsGatewayHolderTypeEnum | null;
     requirements: SettingsGatewaySubaccountRequirement[];
     bank: SettingsGatewaySubaccountBank | null;
     createdAt: Date;
@@ -48,6 +51,9 @@ export interface SettingsGatewaySubaccountStatus {
 export interface SettingsGatewaySubaccountSession {
     token: string;
     expiresAt: Date;
+}
+export interface SettingsGatewaySubaccountVerification {
+    token: string;
 }
 export interface SettingsGatewaySubaccountReadiness {
     canSell: boolean;

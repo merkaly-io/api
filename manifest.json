@@ -200,7 +200,8 @@
       "validators/provider.product.request.validator",
       "validators/provider.connection.request.validator",
       "validators/gateway.charge.request.validator",
-      "validators/gateway.request.validator"
+      "validators/gateway.request.validator",
+      "application/admin/validators/settings.gateway.account.request.validator"
     ],
     "@/auth": {
       "identity": [
