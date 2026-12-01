@@ -7,6 +7,13 @@ export interface SettingsProviderConnectionStatus {
     expiresAt: Date | null;
     expired: boolean;
     reconnectBy: Date | null;
+    catalog: boolean;
+    catalogFallback: boolean;
+}
+export interface SettingsProviderCatalogConnection {
+    connection: SettingsProviderConnectionStatus | null;
+    orgId: string | null;
+    orgName: string | null;
 }
 export interface SettingsProviderConnectionActivity {
     importedAt: Date | null;

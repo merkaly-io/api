@@ -40,6 +40,7 @@ var OrderSaleCancelByEnum;
     OrderSaleCancelByEnum["BUYER"] = "BUYER";
     OrderSaleCancelByEnum["MERCHANT"] = "MERCHANT";
     OrderSaleCancelByEnum["PROVIDER"] = "PROVIDER";
+    OrderSaleCancelByEnum["EXPIRY"] = "EXPIRY";
 })(OrderSaleCancelByEnum || (exports.OrderSaleCancelByEnum = OrderSaleCancelByEnum = {}));
 exports.SALE_REFUND_DAYS = 7;
 exports.SALE_REFUND_MS = exports.SALE_REFUND_DAYS * 86_400_000;
@@ -54,6 +55,7 @@ var OrderSaleSourceEnum;
 var OrderCheckoutErrorCodeEnum;
 (function (OrderCheckoutErrorCodeEnum) {
     OrderCheckoutErrorCodeEnum["TOTAL_CHANGED"] = "CHECKOUT_TOTAL_CHANGED";
+    OrderCheckoutErrorCodeEnum["ITEMS_UNAVAILABLE"] = "ORDER_ITEMS_UNAVAILABLE";
 })(OrderCheckoutErrorCodeEnum || (exports.OrderCheckoutErrorCodeEnum = OrderCheckoutErrorCodeEnum = {}));
 exports.ORDER_SALE_NUMBER_PREFIX = 'SLS';
 //# sourceMappingURL=sale.enum.js.map
