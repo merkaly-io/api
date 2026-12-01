@@ -121,6 +121,8 @@ let OrderSaleDeliveryLineEntity = class OrderSaleDeliveryLineEntity {
     amount;
     taxes;
     method;
+    speed;
+    logisticsService;
     deliveryDays;
 };
 exports.OrderSaleDeliveryLineEntity = OrderSaleDeliveryLineEntity;
@@ -144,6 +146,14 @@ __decorate([
     (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
     __metadata("design:type", String)
 ], OrderSaleDeliveryLineEntity.prototype, "method", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: null, enum: [...Object.values(sale_enum_1.OrderSaleShippingSpeedEnum), null], type: String }),
+    __metadata("design:type", String)
+], OrderSaleDeliveryLineEntity.prototype, "speed", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
+    __metadata("design:type", String)
+], OrderSaleDeliveryLineEntity.prototype, "logisticsService", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: exports.OrderSaleDeliveryDaysSchema }),
     __metadata("design:type", OrderSaleDeliveryDaysEntity)
@@ -193,6 +203,7 @@ let OrderSaleEntity = class OrderSaleEntity extends transaction_entity_1.Transac
     customer;
     items = [];
     delivery;
+    shippingOptionUnavailableAt;
     cancelledAt;
     cancelledBy;
     source;
@@ -220,6 +231,10 @@ __decorate([
     (0, mongoose_1.Prop)({ default: null, type: exports.OrderSaleDeliverySchema }),
     __metadata("design:type", OrderSaleDeliveryEntity)
 ], OrderSaleEntity.prototype, "delivery", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: null, type: Date }),
+    __metadata("design:type", Date)
+], OrderSaleEntity.prototype, "shippingOptionUnavailableAt", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: Date }),
     __metadata("design:type", Date)

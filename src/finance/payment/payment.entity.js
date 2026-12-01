@@ -168,6 +168,7 @@ let FinancePaymentEntity = class FinancePaymentEntity extends abstract_entity_1.
     number;
     refunds;
     refundFeeDebts;
+    providerCostDebts;
 };
 exports.FinancePaymentEntity = FinancePaymentEntity;
 __decorate([
@@ -216,6 +217,17 @@ __decorate([
     }),
     __metadata("design:type", Array)
 ], FinancePaymentEntity.prototype, "refundFeeDebts", void 0);
+__decorate([
+    (0, mongoose_1.Virtual)({
+        options: {
+            foreignField: 'payment',
+            localField: '_id',
+            match: { deletedAt: null, reason: debt_enum_1.FinanceDebtReasonEnum.PROVIDER_COST },
+            ref: app_schemas_1.AppSchemas.finance.debts,
+        },
+    }),
+    __metadata("design:type", Array)
+], FinancePaymentEntity.prototype, "providerCostDebts", void 0);
 exports.FinancePaymentEntity = FinancePaymentEntity = __decorate([
     (0, mongoose_1.Schema)(abstract_entity_1.$collection)
 ], FinancePaymentEntity);

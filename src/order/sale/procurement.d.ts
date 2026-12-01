@@ -18,6 +18,7 @@ export interface ProcurementLine {
     shippingCost?: number;
     taxCost?: number;
     quote?: SettingsProviderQuote;
+    shippingChanged?: boolean;
 }
 export interface ProcurementGroup {
     provider: {

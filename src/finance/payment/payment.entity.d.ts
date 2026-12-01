@@ -90,4 +90,5 @@ export declare class FinancePaymentEntity extends AbstractEntity implements ITra
     readonly number: string;
     readonly refunds?: FinanceRefundEntity[];
     readonly refundFeeDebts?: FinanceDebtEntity[];
+    readonly providerCostDebts?: FinanceDebtEntity[];
 }
