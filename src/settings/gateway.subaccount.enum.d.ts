@@ -4,6 +4,16 @@ export declare enum SettingsGatewayAccountStatusEnum {
     RESTRICTED = "RESTRICTED",
     REJECTED = "REJECTED"
 }
+export declare enum SettingsGatewayHolderTypeEnum {
+    INDIVIDUAL = "INDIVIDUAL",
+    COMPANY = "COMPANY"
+}
+export declare enum SettingsGatewayFilePurposeEnum {
+    IDENTITY_FRONT = "IDENTITY_FRONT",
+    IDENTITY_BACK = "IDENTITY_BACK",
+    ADDRESS_PROOF = "ADDRESS_PROOF",
+    COMPANY_REGISTRATION = "COMPANY_REGISTRATION"
+}
 export declare enum SettingsGatewayRequirementDueEnum {
     NOW = "NOW",
     LATER = "LATER",

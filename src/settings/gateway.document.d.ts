@@ -1,6 +1,6 @@
 import type { SettingsGatewayStoreMethod } from './gateway.charge';
 import type { SettingsGatewaySubaccount, SettingsGatewaySubaccountStoredHolder } from './gateway.subaccount';
-export type SettingsGatewayExternal = Pick<SettingsGatewaySubaccount, 'bank' | 'canReceive' | 'canWithdraw' | 'createdAt' | 'id' | 'requirements' | 'status' | 'syncedAt'>;
+export type SettingsGatewayExternal = Pick<SettingsGatewaySubaccount, 'bank' | 'canReceive' | 'canWithdraw' | 'createdAt' | 'holderType' | 'id' | 'requirements' | 'status' | 'syncedAt'>;
 export interface SettingsGatewayDocument {
     methods: SettingsGatewayStoreMethod[];
     holder: SettingsGatewaySubaccountStoredHolder | null;
