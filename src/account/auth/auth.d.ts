@@ -26,7 +26,6 @@ export interface AccountAuthProfile {
 export interface AccountIdentityProfile {
     birthDate: string;
     cpf: string;
-    name: string;
 }
 export interface AccountAuthMembership {
     id: string;
