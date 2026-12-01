@@ -14,7 +14,8 @@ export declare const SALE_CANCELLABLE_STATUSES: readonly OrderSaleStatusEnum[];
 export declare enum OrderSaleCancelByEnum {
     BUYER = "BUYER",
     MERCHANT = "MERCHANT",
-    PROVIDER = "PROVIDER"
+    PROVIDER = "PROVIDER",
+    EXPIRY = "EXPIRY"
 }
 export declare const SALE_REFUND_DAYS = 7;
 export declare const SALE_REFUND_MS: number;
@@ -26,6 +27,7 @@ export declare enum OrderSaleSourceEnum {
     IMPORT = "IMPORT"
 }
 export declare enum OrderCheckoutErrorCodeEnum {
-    TOTAL_CHANGED = "CHECKOUT_TOTAL_CHANGED"
+    TOTAL_CHANGED = "CHECKOUT_TOTAL_CHANGED",
+    ITEMS_UNAVAILABLE = "ORDER_ITEMS_UNAVAILABLE"
 }
 export declare const ORDER_SALE_NUMBER_PREFIX = "SLS";

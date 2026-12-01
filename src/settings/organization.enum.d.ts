@@ -23,3 +23,6 @@ export declare enum SettingsOrganizationPlanEnum {
     SELLING = "SELLING",
     SCALING = "SCALING"
 }
+export declare enum SettingsOrganizationSellingErrorCodeEnum {
+    NOT_SELLING = "STORE_NOT_SELLING"
+}

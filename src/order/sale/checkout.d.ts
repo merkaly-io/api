@@ -30,3 +30,8 @@ export interface CheckoutQuote {
     taxes: number;
     total: number;
 }
+export interface OrderSaleChargeQuote {
+    changed: boolean;
+    total: number;
+    previousTotal: number;
+}
