@@ -199,7 +199,6 @@
       "validators/organization.request.validator",
       "validators/provider.product.request.validator",
       "validators/provider.connection.request.validator",
-      "application/admin/validators/settings.gateway.account.request.validator",
       "validators/gateway.charge.request.validator",
       "validators/gateway.request.validator"
     ],

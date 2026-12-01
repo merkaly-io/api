@@ -1,7 +1,8 @@
 export declare enum FinanceMovementBucketEnum {
     AVAILABLE = "AVAILABLE",
     RETAINED = "RETAINED",
-    PROVIDER = "PROVIDER"
+    PROVIDER = "PROVIDER",
+    DEBTS = "DEBTS"
 }
 export declare enum FinanceMovementKindEnum {
     SALE_RETAINED = "SALE_RETAINED",

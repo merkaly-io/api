@@ -1,5 +1,4 @@
 import { Schema as MongoSchema } from 'mongoose';
-import { AccountUserEntity } from "../../account/user/user.entity";
 import { AbstractEntity } from "../../abstract.entity";
 import { FinanceWithdrawalKindEnum, FinanceWithdrawalStatusEnum } from './withdrawal.enum';
 export declare class FinanceWithdrawalHistoryEntity {
@@ -36,7 +35,6 @@ export declare class FinanceWithdrawalEntity extends AbstractEntity {
     kind: FinanceWithdrawalKindEnum;
     history: FinanceWithdrawalHistoryEntity[];
     error?: string | null;
-    requestedBy?: AccountUserEntity | string | null;
     arrivesAt?: Date | null;
     gateway: FinanceWithdrawalGatewayEntity;
 }

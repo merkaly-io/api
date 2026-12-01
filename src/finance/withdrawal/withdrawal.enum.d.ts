@@ -1,7 +1,7 @@
 export declare enum FinanceWithdrawalStatusEnum {
-    REQUESTED = "REQUESTED",
-    PROCESSING = "PROCESSING",
-    DONE = "DONE",
+    PENDING = "PENDING",
+    IN_TRANSIT = "IN_TRANSIT",
+    PAID = "PAID",
     FAILED = "FAILED",
     CANCELLED = "CANCELLED"
 }
