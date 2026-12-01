@@ -1,11 +1,15 @@
+import type { OrderSaleShippingSpeedEnum } from './sale.enum';
 export interface CheckoutQuoteDays {
     max?: number;
     min?: number;
 }
+export type CheckoutQuoteShippingSpeed = OrderSaleShippingSpeedEnum;
 export interface CheckoutQuoteShipping {
     available: boolean;
     amount: number;
     method?: string;
+    option?: string;
+    speed?: CheckoutQuoteShippingSpeed;
     deliveryDays?: CheckoutQuoteDays;
     handlingDays?: number;
     transitDays?: CheckoutQuoteDays;
@@ -20,6 +24,18 @@ export interface CheckoutQuoteItem {
     shipping: CheckoutQuoteShipping;
     taxes: number;
 }
+export interface CheckoutQuoteShippingOption {
+    id: string;
+    amount: number;
+    deliveryDays?: CheckoutQuoteDays;
+    speed: CheckoutQuoteShippingSpeed;
+}
+export interface CheckoutQuoteShippingChoice {
+    id: string;
+    options: CheckoutQuoteShippingOption[];
+    selected: string;
+    variants: string[];
+}
 export interface CheckoutQuote {
     currency: string;
     available: boolean;
@@ -27,6 +43,7 @@ export interface CheckoutQuote {
     items: CheckoutQuoteItem[];
     subtotal: number;
     shipping: number;
+    shippingChoices: CheckoutQuoteShippingChoice[];
     taxes: number;
     total: number;
 }

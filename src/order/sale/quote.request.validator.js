@@ -33,6 +33,7 @@ __decorate([
 class CheckoutQuoteRequestValidator extends abstract_validator_1.AbstractRequestValidator {
     items = [];
     destination = new CheckoutQuoteDestinationRequestValidator();
+    shippingOptions;
 }
 exports.CheckoutQuoteRequestValidator = CheckoutQuoteRequestValidator;
 __decorate([
@@ -49,4 +50,12 @@ __decorate([
     (0, class_validator_1.ValidateNested)(),
     __metadata("design:type", Object)
 ], CheckoutQuoteRequestValidator.prototype, "destination", void 0);
+__decorate([
+    (0, class_validator_1.IsArray)(),
+    (0, class_validator_1.ArrayMaxSize)(50),
+    (0, class_validator_1.IsString)({ each: true }),
+    (0, class_validator_1.Length)(1, 64, { each: true }),
+    (0, class_validator_1.IsOptional)(),
+    __metadata("design:type", Array)
+], CheckoutQuoteRequestValidator.prototype, "shippingOptions", void 0);
 //# sourceMappingURL=quote.request.validator.js.map

@@ -26,8 +26,14 @@ export declare enum OrderSaleSourceEnum {
     ADMIN = "ADMIN",
     IMPORT = "IMPORT"
 }
+export declare enum OrderSaleShippingSpeedEnum {
+    ECONOMY = "economy",
+    STANDARD = "standard",
+    EXPRESS = "express"
+}
 export declare enum OrderCheckoutErrorCodeEnum {
     TOTAL_CHANGED = "CHECKOUT_TOTAL_CHANGED",
+    SHIPPING_OPTION_UNAVAILABLE = "CHECKOUT_SHIPPING_OPTION_UNAVAILABLE",
     ITEMS_UNAVAILABLE = "ORDER_ITEMS_UNAVAILABLE"
 }
 export declare const ORDER_SALE_NUMBER_PREFIX = "SLS";

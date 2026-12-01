@@ -2,7 +2,7 @@ import { Schema as MongoSchema } from 'mongoose';
 import { ContactCustomerEntity } from "../../contact/customer/customer.entity";
 import { ItemEntity } from "../item/item.entity";
 import { TransactionEntity } from "../../transaction.entity";
-import { OrderSaleCancelByEnum, OrderSaleSourceEnum, OrderSaleStatusEnum } from './sale.enum';
+import { OrderSaleCancelByEnum, OrderSaleShippingSpeedEnum, OrderSaleSourceEnum, OrderSaleStatusEnum } from './sale.enum';
 import type { OrderPurchaseEntity } from '../purchase/purchase.entity';
 export declare class OrderSaleDeliveryRecipientEntity {
     name: string;
@@ -57,6 +57,8 @@ export declare class OrderSaleDeliveryLineEntity {
     amount: number;
     taxes?: number;
     method?: string;
+    speed?: OrderSaleShippingSpeedEnum;
+    logisticsService?: string;
     deliveryDays?: OrderSaleDeliveryDaysEntity;
 }
 export declare const OrderSaleDeliveryLineSchema: MongoSchema<OrderSaleDeliveryLineEntity, import("mongoose").Model<OrderSaleDeliveryLineEntity, any, any, any, import("mongoose").Document<unknown, any, OrderSaleDeliveryLineEntity, any, {}> & OrderSaleDeliveryLineEntity & {
@@ -89,6 +91,7 @@ export declare class OrderSaleEntity extends TransactionEntity<OrderSaleStatusEn
     customer: ContactCustomerEntity;
     items: ItemEntity[];
     delivery?: OrderSaleDeliveryEntity;
+    shippingOptionUnavailableAt?: Date | null;
     cancelledAt?: Date | null;
     cancelledBy?: OrderSaleCancelByEnum | null;
     source: OrderSaleSourceEnum;

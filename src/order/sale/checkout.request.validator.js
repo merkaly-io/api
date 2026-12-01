@@ -41,6 +41,7 @@ class CreateCheckoutRequestValidator extends abstract_validator_1.AbstractReques
     notes;
     quotedTotal;
     method;
+    shippingOptions;
 }
 exports.CreateCheckoutRequestValidator = CreateCheckoutRequestValidator;
 __decorate([
@@ -74,4 +75,12 @@ __decorate([
     (0, class_validator_1.IsOptional)(),
     __metadata("design:type", String)
 ], CreateCheckoutRequestValidator.prototype, "method", void 0);
+__decorate([
+    (0, class_validator_1.IsArray)(),
+    (0, class_validator_1.ArrayMaxSize)(50),
+    (0, class_validator_1.IsString)({ each: true }),
+    (0, class_validator_1.Length)(1, 64, { each: true }),
+    (0, class_validator_1.IsOptional)(),
+    __metadata("design:type", Array)
+], CreateCheckoutRequestValidator.prototype, "shippingOptions", void 0);
 //# sourceMappingURL=checkout.request.validator.js.map

@@ -7,4 +7,5 @@ export declare class CheckoutQuoteDestinationRequestValidator extends AbstractRe
 export declare class CheckoutQuoteRequestValidator extends AbstractRequestValidator {
     items: CheckoutItemRequestValidator[];
     destination: CheckoutQuoteDestinationRequestValidator;
+    shippingOptions?: string[];
 }
