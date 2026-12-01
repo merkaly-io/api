@@ -12,7 +12,6 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.FinanceWithdrawalEntity = exports.FinanceWithdrawalGatewaySchema = exports.FinanceWithdrawalGatewayEntity = exports.FinanceWithdrawalHistorySchema = exports.FinanceWithdrawalHistoryEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
-const app_schemas_1 = require("../../app.schemas");
 const abstract_entity_1 = require("../../abstract.entity");
 const withdrawal_enum_1 = require("./withdrawal.enum");
 const cents = { validate: { validator: Number.isInteger } };
@@ -58,7 +57,6 @@ let FinanceWithdrawalEntity = class FinanceWithdrawalEntity extends abstract_ent
     kind;
     history = [];
     error;
-    requestedBy;
     arrivesAt;
     gateway;
 };
@@ -95,10 +93,6 @@ __decorate([
     (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
     __metadata("design:type", String)
 ], FinanceWithdrawalEntity.prototype, "error", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ default: null, ref: app_schemas_1.AppSchemas.account.users, type: String }),
-    __metadata("design:type", Object)
-], FinanceWithdrawalEntity.prototype, "requestedBy", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: mongoose_2.Schema.Types.Date }),
     __metadata("design:type", Date)

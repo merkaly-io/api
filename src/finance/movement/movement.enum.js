@@ -6,6 +6,7 @@ var FinanceMovementBucketEnum;
     FinanceMovementBucketEnum["AVAILABLE"] = "AVAILABLE";
     FinanceMovementBucketEnum["RETAINED"] = "RETAINED";
     FinanceMovementBucketEnum["PROVIDER"] = "PROVIDER";
+    FinanceMovementBucketEnum["DEBTS"] = "DEBTS";
 })(FinanceMovementBucketEnum || (exports.FinanceMovementBucketEnum = FinanceMovementBucketEnum = {}));
 var FinanceMovementKindEnum;
 (function (FinanceMovementKindEnum) {

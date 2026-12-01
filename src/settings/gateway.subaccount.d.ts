@@ -54,25 +54,14 @@ export interface SettingsGatewaySubaccountReadiness {
     payments: SettingsGatewaySubaccountReadinessEnum;
 }
 export interface SettingsGatewaySubaccountBalance {
-    balance: number;
-    pending: null;
-    withdrawable: number;
-    withdrawableBeforeDebts: number;
+    released: number;
+    transferred: number;
+    inTransit: number;
+    inAccount: number;
     retained: number;
     debts: number;
-    reservedForRefunds: number;
 }
 export interface SettingsGatewaySubaccountBalanceRead {
     balance: SettingsGatewaySubaccountBalance;
     meta: FinanceBalanceMeta;
-}
-export interface SettingsGatewaySubaccountTransfer {
-    id: string;
-    amount: number;
-    fee: number;
-    netAmount: number;
-    status: string;
-    failReason: string | null;
-    arrivesAt: Date | null;
-    createdAt: Date | null;
 }
