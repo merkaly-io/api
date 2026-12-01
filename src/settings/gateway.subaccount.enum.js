@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.SettingsGatewaySubaccountReadinessEnum = exports.SettingsGatewaySubaccountTypeEnum = exports.SettingsGatewayRequirementDueEnum = exports.SettingsGatewayAccountStatusEnum = void 0;
+exports.SettingsGatewaySubaccountReadinessEnum = exports.SettingsGatewayRequirementDueEnum = exports.SettingsGatewayAccountStatusEnum = void 0;
 var SettingsGatewayAccountStatusEnum;
 (function (SettingsGatewayAccountStatusEnum) {
     SettingsGatewayAccountStatusEnum["PENDING"] = "PENDING";
@@ -14,11 +14,6 @@ var SettingsGatewayRequirementDueEnum;
     SettingsGatewayRequirementDueEnum["LATER"] = "LATER";
     SettingsGatewayRequirementDueEnum["OVERDUE"] = "OVERDUE";
 })(SettingsGatewayRequirementDueEnum || (exports.SettingsGatewayRequirementDueEnum = SettingsGatewayRequirementDueEnum = {}));
-var SettingsGatewaySubaccountTypeEnum;
-(function (SettingsGatewaySubaccountTypeEnum) {
-    SettingsGatewaySubaccountTypeEnum["INDIVIDUAL"] = "INDIVIDUAL";
-    SettingsGatewaySubaccountTypeEnum["COMPANY"] = "COMPANY";
-})(SettingsGatewaySubaccountTypeEnum || (exports.SettingsGatewaySubaccountTypeEnum = SettingsGatewaySubaccountTypeEnum = {}));
 var SettingsGatewaySubaccountReadinessEnum;
 (function (SettingsGatewaySubaccountReadinessEnum) {
     SettingsGatewaySubaccountReadinessEnum["NOT_CONNECTED"] = "NOT_CONNECTED";

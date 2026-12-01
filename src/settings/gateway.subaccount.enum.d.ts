@@ -9,10 +9,6 @@ export declare enum SettingsGatewayRequirementDueEnum {
     LATER = "LATER",
     OVERDUE = "OVERDUE"
 }
-export declare enum SettingsGatewaySubaccountTypeEnum {
-    INDIVIDUAL = "INDIVIDUAL",
-    COMPANY = "COMPANY"
-}
 export declare enum SettingsGatewaySubaccountReadinessEnum {
     NOT_CONNECTED = "NOT_CONNECTED",
     PENDING_DOCUMENTS = "PENDING_DOCUMENTS",

@@ -1,4 +1,4 @@
-import type { SettingsGatewayAccountStatusEnum, SettingsGatewayRequirementDueEnum, SettingsGatewaySubaccountReadinessEnum, SettingsGatewaySubaccountTypeEnum } from './gateway.subaccount.enum';
+import type { SettingsGatewayAccountStatusEnum, SettingsGatewayRequirementDueEnum, SettingsGatewaySubaccountReadinessEnum } from './gateway.subaccount.enum';
 import type { FinanceBalanceMeta } from "../finance/movement/movement";
 export interface SettingsGatewaySubaccountRequirement {
     field: string;
@@ -9,17 +9,11 @@ export interface SettingsGatewaySubaccountBank {
     bankName: string;
 }
 export interface SettingsGatewaySubaccountStoredHolder {
-    type: SettingsGatewaySubaccountTypeEnum;
-    name: string;
     email: string;
-    documentLast4: string;
 }
 export interface SettingsGatewaySubaccount {
     id: string;
-    type: SettingsGatewaySubaccountTypeEnum;
-    name: string;
     email: string;
-    documentLast4: string;
     status: SettingsGatewayAccountStatusEnum;
     canReceive: boolean;
     canWithdraw: boolean;
@@ -34,9 +28,6 @@ export interface SettingsGatewaySubaccountState {
 }
 export interface SettingsGatewaySubaccountSummary {
     accountId: string;
-    accountType: SettingsGatewaySubaccountTypeEnum;
-    document: string;
-    name: string;
     email: string;
     status: SettingsGatewayAccountStatusEnum;
     requirements: SettingsGatewaySubaccountRequirement[];
@@ -54,10 +45,9 @@ export interface SettingsGatewaySubaccountStatus {
     warnings: string[];
     accountError: string | null;
 }
-export interface SettingsGatewaySubaccountHolder {
-    name: string;
-    document: string;
-    birthDate?: string;
+export interface SettingsGatewaySubaccountSession {
+    token: string;
+    expiresAt: Date;
 }
 export interface SettingsGatewaySubaccountReadiness {
     canSell: boolean;
@@ -86,4 +76,3 @@ export interface SettingsGatewaySubaccountTransfer {
     arrivesAt: Date | null;
     createdAt: Date | null;
 }
-export declare const SETTINGS_GATEWAY_ACCOUNT_DOCUMENT_KINDS: readonly ["IDENTITY_FRONT", "IDENTITY_BACK", "ADDRESS_PROOF", "COMPANY_REGISTRATION"];
