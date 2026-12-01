@@ -5,7 +5,7 @@ export declare const SETTINGS_GATEWAY_FILE_MAX_SIZE: number;
 export declare class AdminGatewayAccountAddressValidator {
     postalCode: string;
     street: string;
-    number: string;
+    number?: string;
     complement?: string;
     district: string;
     city: string;
