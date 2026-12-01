@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.ORDER_SALE_NUMBER_PREFIX = exports.OrderCheckoutErrorCodeEnum = exports.OrderSaleSourceEnum = exports.WITHDRAWAL_HOLD_MS = exports.WITHDRAWAL_HOLD_DAYS = exports.SALE_REFUND_MS = exports.SALE_REFUND_DAYS = exports.OrderSaleCancelByEnum = exports.SALE_CANCELLABLE_STATUSES = exports.SALE_PAID_STATUSES = exports.SALE_OPEN_STATUSES = exports.OrderSaleStatusEnum = void 0;
+exports.ORDER_SALE_NUMBER_PREFIX = exports.OrderCheckoutErrorCodeEnum = exports.OrderSaleShippingSpeedEnum = exports.OrderSaleSourceEnum = exports.WITHDRAWAL_HOLD_MS = exports.WITHDRAWAL_HOLD_DAYS = exports.SALE_REFUND_MS = exports.SALE_REFUND_DAYS = exports.OrderSaleCancelByEnum = exports.SALE_CANCELLABLE_STATUSES = exports.SALE_PAID_STATUSES = exports.SALE_OPEN_STATUSES = exports.OrderSaleStatusEnum = void 0;
 var OrderSaleStatusEnum;
 (function (OrderSaleStatusEnum) {
     OrderSaleStatusEnum["AWAITING_PAYMENT"] = "AWAITING_PAYMENT";
@@ -52,9 +52,16 @@ var OrderSaleSourceEnum;
     OrderSaleSourceEnum["ADMIN"] = "ADMIN";
     OrderSaleSourceEnum["IMPORT"] = "IMPORT";
 })(OrderSaleSourceEnum || (exports.OrderSaleSourceEnum = OrderSaleSourceEnum = {}));
+var OrderSaleShippingSpeedEnum;
+(function (OrderSaleShippingSpeedEnum) {
+    OrderSaleShippingSpeedEnum["ECONOMY"] = "economy";
+    OrderSaleShippingSpeedEnum["STANDARD"] = "standard";
+    OrderSaleShippingSpeedEnum["EXPRESS"] = "express";
+})(OrderSaleShippingSpeedEnum || (exports.OrderSaleShippingSpeedEnum = OrderSaleShippingSpeedEnum = {}));
 var OrderCheckoutErrorCodeEnum;
 (function (OrderCheckoutErrorCodeEnum) {
     OrderCheckoutErrorCodeEnum["TOTAL_CHANGED"] = "CHECKOUT_TOTAL_CHANGED";
+    OrderCheckoutErrorCodeEnum["SHIPPING_OPTION_UNAVAILABLE"] = "CHECKOUT_SHIPPING_OPTION_UNAVAILABLE";
     OrderCheckoutErrorCodeEnum["ITEMS_UNAVAILABLE"] = "ORDER_ITEMS_UNAVAILABLE";
 })(OrderCheckoutErrorCodeEnum || (exports.OrderCheckoutErrorCodeEnum = OrderCheckoutErrorCodeEnum = {}));
 exports.ORDER_SALE_NUMBER_PREFIX = 'SLS';

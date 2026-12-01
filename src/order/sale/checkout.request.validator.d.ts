@@ -12,4 +12,5 @@ export declare class CreateCheckoutRequestValidator extends AbstractRequestValid
     notes?: string;
     quotedTotal: number;
     method?: SettingsGatewayStoreMethod;
+    shippingOptions?: string[];
 }

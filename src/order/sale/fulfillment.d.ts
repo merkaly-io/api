@@ -2,7 +2,7 @@ import type { FinancePaymentStatusEnum } from "../../finance/payment/payment.enu
 import type { FinanceRefundOriginEnum, FinanceRefundStatusEnum } from "../../finance/refund/refund.enum";
 import type { LogisticsShipmentEntity } from "../../logistics/shipment/shipment.entity";
 import type { LogisticsBuyerShipment } from "../../logistics/shipment/shipment";
-import type { OrderBuyerCancellationActionEnum, OrderBuyerStageEnum, OrderFulfillmentActionEnum, OrderSaleCostSourceEnum, OrderSaleHistoryEventEnum } from "./fulfillment.enum";
+import type { OrderBuyerCancellationActionEnum, OrderBuyerStageEnum, OrderFulfillmentActionEnum, OrderSaleHistoryEventEnum } from "./fulfillment.enum";
 import type { OrderPurchaseStatusEnum } from "../purchase/purchase.enum";
 import type { OrderSaleCancelByEnum, OrderSaleStatusEnum } from "./sale.enum";
 import type { OrderSaleReceipt } from "./receipt";
@@ -61,17 +61,12 @@ export interface OrderSaleSummary {
         taxes: number;
         total: number;
     };
-    costs: OrderSaleCosts & {
-        source: OrderSaleCostSourceEnum;
-    };
     profit: number;
     refunded: number;
     refundFees: number;
+    providerCost: number;
     refunds: OrderSaleRefundSummary[];
     margin: number | null;
-    estimate: OrderSaleEstimate;
-    variance: number | null;
-    providerCharges: OrderSaleProviderCharges | null;
     items: OrderSaleItemSummary[];
     history: OrderSaleHistoryEntry[];
     warnings: string[];
