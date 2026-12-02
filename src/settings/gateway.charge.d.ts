@@ -1,6 +1,6 @@
 import { FinancePaymentMethodEnum } from "../finance/payment/payment.enum";
 import type { SettingsGatewayChargeStatusEnum } from './gateway.charge.enum';
-export declare const SETTINGS_GATEWAY_STORE_METHODS: readonly [FinancePaymentMethodEnum.CARD, FinancePaymentMethodEnum.BOLETO];
+export declare const SETTINGS_GATEWAY_STORE_METHODS: readonly [FinancePaymentMethodEnum.CARD, FinancePaymentMethodEnum.BOLETO, FinancePaymentMethodEnum.PIX];
 export type SettingsGatewayStoreMethod = (typeof SETTINGS_GATEWAY_STORE_METHODS)[number];
 export interface SettingsGatewayStoreConfig {
     methods: SettingsGatewayStoreMethod[];
