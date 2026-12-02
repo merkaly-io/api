@@ -61,7 +61,8 @@
         "application/admin/validators/dashboard.period.request.validator"
       ],
       "client": [
-        "application/dashboard/types/client"
+        "application/dashboard/types/client",
+        "application/dashboard/types/client.order"
       ],
       "account": [
         "application/dashboard/enums/account.enum",
