@@ -6,7 +6,6 @@ declare class ProductMetadataRequestValidator extends AbstractRequestValidator {
     name: string;
     description?: string;
     category?: string;
-    brand?: string;
     constructor(product?: CatalogProductEntity);
 }
 declare class UpdateProductVariantRequestValidator extends UpdateVariantRequestValidator {

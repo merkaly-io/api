@@ -1,7 +1,6 @@
-import type { ContentAnnouncementBlock, ContentBannerBlock, ContentBrandsBlock, ContentCollectionsBlock, ContentFeaturesBlock, ContentFooterBlock, ContentHeroBlock, ContentNewsletterBlock, ContentProductsBlock } from "./blocks.types";
+import type { ContentAnnouncementBlock, ContentBannerBlock, ContentCollectionsBlock, ContentFeaturesBlock, ContentFooterBlock, ContentHeroBlock, ContentNewsletterBlock, ContentProductsBlock } from "./blocks.types";
 export interface ContentHomePage {
     announcement?: ContentAnnouncementBlock;
-    brands?: ContentBrandsBlock;
     collections?: ContentCollectionsBlock;
     features?: ContentFeaturesBlock;
     footer?: ContentFooterBlock;

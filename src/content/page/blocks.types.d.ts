@@ -30,10 +30,6 @@ export interface ContentFeaturesBlock {
     enabled?: boolean;
     items?: ContentFeatureItem[];
 }
-export interface ContentBrandsBlock {
-    brands?: string[];
-    enabled?: boolean;
-}
 export interface ContentAnnouncementBlock {
     enabled?: boolean;
     messages?: string[];

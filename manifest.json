@@ -110,10 +110,6 @@
     },
     "@/inventory": {
       "catalog": {
-        "brand": [
-          "domain/catalog/entities/brand.entity",
-          "domain/catalog/validators/brand/request.validator"
-        ],
         "category": [
           "domain/catalog/entities/category.entity",
           "domain/catalog/validators/category/request.validator"

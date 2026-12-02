@@ -18,7 +18,6 @@ class ProductMetadataRequestValidator extends abstract_validator_1.AbstractReque
     name;
     description;
     category;
-    brand;
     constructor(product) {
         super();
         if (!product)
@@ -26,7 +25,6 @@ class ProductMetadataRequestValidator extends abstract_validator_1.AbstractReque
         this.name = product.name;
         this.description = product.description;
         this.category = (product.category?._id || product.category);
-        this.brand = (product.brand?._id || product.brand);
     }
 }
 __decorate([
@@ -46,11 +44,6 @@ __decorate([
     (0, class_validator_1.IsOptional)(),
     __metadata("design:type", String)
 ], ProductMetadataRequestValidator.prototype, "category", void 0);
-__decorate([
-    (0, class_validator_1.IsMongoId)(),
-    (0, class_validator_1.IsOptional)(),
-    __metadata("design:type", String)
-], ProductMetadataRequestValidator.prototype, "brand", void 0);
 class UpdateProductVariantRequestValidator extends request_validator_1.UpdateVariantRequestValidator {
     _id;
     constructor(variant) {
