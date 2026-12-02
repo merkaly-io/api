@@ -8,6 +8,7 @@ export class OrderPurchaseTransition extends AbstractTransition {
         [purchase_enum_1.OrderPurchaseStatusEnum.AWAITING_PAYMENT]: [],
         [purchase_enum_1.OrderPurchaseStatusEnum.PAID]: [],
         [purchase_enum_1.OrderPurchaseStatusEnum.SHIPPED]: [],
+        [purchase_enum_1.OrderPurchaseStatusEnum.DELIVERED]: [],
         [purchase_enum_1.OrderPurchaseStatusEnum.FAILED]: [],
         [purchase_enum_1.OrderPurchaseStatusEnum.CANCELLED]: [],
     };
