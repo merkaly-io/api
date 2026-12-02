@@ -90,6 +90,7 @@
         "enums/payment.enum",
         "transitions/payment.transition",
         "types/cash",
+        "types/overview",
         "types/report",
         "validators/payment/report.request.validator"
       ],
