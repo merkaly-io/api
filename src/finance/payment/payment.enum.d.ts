@@ -13,6 +13,7 @@ export declare const FINANCE_PAYMENT_PAID_STATUSES: readonly FinancePaymentStatu
 export declare enum FinancePaymentMethodEnum {
     CARD = "CARD",
     BOLETO = "BOLETO",
+    PIX = "PIX",
     TRANSFER = "TRANSFER",
     CASH = "CASH",
     CRYPTO = "CRYPTO"
