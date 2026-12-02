@@ -1,4 +1,3 @@
-import type { CatalogBrandEntity } from "../../inventory/catalog/brand/brand.entity";
 import type { CatalogCategoryEntity } from "../../inventory/catalog/category/category.entity";
 import type { CatalogProductEntity } from "../../inventory/catalog/product/product.entity";
 import type { ContentPageEnum } from "./page.enum";
@@ -13,7 +12,6 @@ export interface ContentStorePageValues {
 }
 export type ContentStoreHomeProductsKey = 'newArrivals' | 'offers' | 'trending';
 export interface ContentStoreHomePageMeta {
-    brands?: CatalogBrandEntity[];
     collections?: CatalogCategoryEntity[];
     products: Record<ContentStoreHomeProductsKey, CatalogProductEntity[]>;
 }

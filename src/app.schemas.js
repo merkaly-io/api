@@ -39,7 +39,6 @@ class AppSchemas {
     }
     static get catalog() {
         return {
-            brands: 'catalog.brands',
             categories: 'catalog.categories',
             products: 'catalog.products',
             variants: 'catalog.variants',

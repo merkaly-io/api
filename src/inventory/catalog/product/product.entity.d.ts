@@ -2,7 +2,6 @@ import { Schema as MongoSchema, Types } from 'mongoose';
 import { AssetEntity } from "../../../assets/asset/asset.entity";
 import { CatalogProductProviderStateEnum } from "./product.supplier.enum";
 import { AbstractEntity } from "../../../abstract.entity";
-import type { CatalogBrandEntity } from '../brand/brand.entity';
 import type { CatalogCategoryEntity } from '../category/category.entity';
 import type { CatalogVariantEntity } from '../variant/variant.entity';
 import type { ContactVendorEntity } from "../../../contact/vendor/vendor.entity";
@@ -51,7 +50,6 @@ export declare class CatalogProductEntity extends AbstractEntity {
     readonly providerPrice: number;
     readonly retailPrice: number;
     category?: CatalogCategoryEntity;
-    brand?: CatalogBrandEntity;
     posterId?: string | null;
     readonly picture: AssetEntity;
     readonly assets: AssetEntity[];

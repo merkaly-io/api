@@ -25,7 +25,6 @@ export declare abstract class AppSchemas {
         withdrawals: string;
     };
     static get catalog(): {
-        brands: string;
         categories: string;
         products: string;
         variants: string;

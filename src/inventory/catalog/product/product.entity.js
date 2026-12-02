@@ -97,7 +97,6 @@ let CatalogProductEntity = class CatalogProductEntity extends abstract_entity_1.
     providerPrice;
     retailPrice;
     category;
-    brand;
     posterId;
     picture;
     assets;
@@ -165,14 +164,6 @@ __decorate([
     }),
     __metadata("design:type", Function)
 ], CatalogProductEntity.prototype, "category", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({
-        default: null,
-        ref: app_schemas_1.AppSchemas.catalog.brands,
-        type: mongoose_2.Schema.Types.ObjectId,
-    }),
-    __metadata("design:type", Function)
-], CatalogProductEntity.prototype, "brand", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: mongoose_2.Schema.Types.ObjectId }),
     __metadata("design:type", String)
