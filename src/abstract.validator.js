@@ -46,6 +46,7 @@ __decorate([
 ], ReadValidator.prototype, "join", void 0);
 __decorate([
     (0, class_validator_1.IsOptional)(),
+    AllowedBy('select', selectViolation),
     __metadata("design:type", String)
 ], ReadValidator.prototype, "select", void 0);
 class SearchValidator extends ReadValidator {
@@ -169,6 +170,14 @@ function sortViolation(value, rules) {
         return undefined;
     const field = Object.keys(value).find((key) => !(rules.sort ?? rules.filters ?? []).includes(key));
     return field ? `sort.${field} is not sortable` : undefined;
+}
+function selectViolation(value, rules) {
+    if (value === undefined || value === null || value === '')
+        return undefined;
+    if (!(0, class_validator_1.isString)(value))
+        return 'select must be a string';
+    const field = value.split(/\s+/).find((path) => path && !(rules.select ?? []).includes(path));
+    return field ? `select.${field} is not selectable` : undefined;
 }
 function joinViolation(value, rules, prefix = '') {
     if (value === undefined || value === null)

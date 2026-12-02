@@ -9,6 +9,7 @@ export declare abstract class AbstractRequestValidator {
 }
 export interface ReadRules {
     join: readonly string[];
+    select?: readonly string[];
 }
 export declare class ReadValidator extends AbstractRequestValidator {
     static readonly rules: ReadRules;
