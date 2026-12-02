@@ -23,9 +23,13 @@ export interface SettingsProviderConnectionActivity {
 export interface SettingsProviderConnectionAuthorization {
     expiresAt: Date;
     state: string;
+    url?: string | null;
 }
 export interface SettingsProviderConnectionRequest {
     provider: SettingsProviderEnum;
+}
+export interface SettingsProviderConnectionReadRequest extends SettingsProviderConnectionRequest {
+    redirectUri?: string;
 }
 export interface SettingsProviderConnectionCreateRequest extends SettingsProviderConnectionRequest {
     code: string;

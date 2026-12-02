@@ -29,8 +29,13 @@ export interface SettingsProviderOrderRequest {
     recipient: SettingsProviderOrderRecipient;
     address: SettingsProviderOrderAddress;
 }
+export interface SettingsProviderOrderPlacedRequest {
+    reference: string;
+    skus: string[];
+    orderIds: string[];
+}
 export interface SettingsProviderOrderPlacement {
-    externalOrderIds: string[];
+    requests: SettingsProviderOrderPlacedRequest[];
     status: OrderPurchaseStatusEnum;
     warning?: string;
 }
@@ -55,7 +60,6 @@ export interface SettingsProviderOrderParcel extends LogisticsParcelInput {
 }
 export interface SettingsProviderOrderSnapshot {
     status?: OrderPurchaseStatusEnum;
-    received: boolean;
     rawStatus: string;
     orders: SettingsProviderOrderPart[];
     parcels: SettingsProviderOrderParcel[];

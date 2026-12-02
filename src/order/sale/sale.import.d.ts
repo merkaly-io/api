@@ -18,7 +18,6 @@ export interface SaleImportPreview {
     store?: string;
     placedAt: Date;
     status?: OrderPurchaseStatusEnum;
-    received: boolean;
     rawStatus: string;
     trackingNumbers: string[];
     currency: string;
