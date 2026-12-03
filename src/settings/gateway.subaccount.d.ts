@@ -24,9 +24,14 @@ export interface SettingsGatewaySubaccount {
     createdAt: Date;
     syncedAt: Date;
 }
+export interface SettingsGatewaySubaccountDisconnection {
+    account: string;
+    at: Date;
+}
 export interface SettingsGatewaySubaccountState {
     account: SettingsGatewaySubaccount | null;
     error: string | null;
+    disconnection?: SettingsGatewaySubaccountDisconnection | null;
 }
 export interface SettingsGatewaySubaccountSummary {
     accountId: string;
@@ -47,6 +52,7 @@ export interface SettingsGatewaySubaccountStatus {
     kycAction: boolean;
     warnings: string[];
     accountError: string | null;
+    disconnection: SettingsGatewaySubaccountDisconnection | null;
 }
 export interface SettingsGatewaySubaccountSession {
     token: string;

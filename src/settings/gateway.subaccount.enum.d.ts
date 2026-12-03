@@ -21,6 +21,7 @@ export declare enum SettingsGatewayRequirementDueEnum {
 }
 export declare enum SettingsGatewaySubaccountReadinessEnum {
     NOT_CONNECTED = "NOT_CONNECTED",
+    DISCONNECTED = "DISCONNECTED",
     PENDING_DOCUMENTS = "PENDING_DOCUMENTS",
     IN_REVIEW = "IN_REVIEW",
     REJECTED = "REJECTED",

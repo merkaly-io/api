@@ -29,6 +29,7 @@ var SettingsGatewayRequirementDueEnum;
 var SettingsGatewaySubaccountReadinessEnum;
 (function (SettingsGatewaySubaccountReadinessEnum) {
     SettingsGatewaySubaccountReadinessEnum["NOT_CONNECTED"] = "NOT_CONNECTED";
+    SettingsGatewaySubaccountReadinessEnum["DISCONNECTED"] = "DISCONNECTED";
     SettingsGatewaySubaccountReadinessEnum["PENDING_DOCUMENTS"] = "PENDING_DOCUMENTS";
     SettingsGatewaySubaccountReadinessEnum["IN_REVIEW"] = "IN_REVIEW";
     SettingsGatewaySubaccountReadinessEnum["REJECTED"] = "REJECTED";
