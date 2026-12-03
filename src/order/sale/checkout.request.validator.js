@@ -72,7 +72,6 @@ __decorate([
 ], CreateCheckoutRequestValidator.prototype, "quotedTotal", void 0);
 __decorate([
     (0, class_validator_1.IsIn)(gateway_charge_1.SETTINGS_GATEWAY_STORE_METHODS),
-    (0, class_validator_1.IsOptional)(),
     __metadata("design:type", String)
 ], CreateCheckoutRequestValidator.prototype, "method", void 0);
 __decorate([
