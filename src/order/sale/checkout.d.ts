@@ -52,6 +52,7 @@ export interface CheckoutQuote {
     shipping: number;
     shippingChoices: CheckoutQuoteShippingChoice[];
     taxes: number;
+    serviceFee: number;
     total: number;
 }
 export interface OrderSaleChargeQuote {

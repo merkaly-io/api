@@ -59,6 +59,9 @@ class AppSchemas {
     }
     static get settings() {
         return {
+            billing: 'settings.billing',
+            billingInvoices: 'settings.billing.invoices',
+            billingUsage: 'settings.billing.usage',
             gateways: 'settings.gateways',
             organization: 'settings.organizations',
             providers: 'settings.providers',

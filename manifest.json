@@ -71,6 +71,10 @@
       "alert": [
         "application/dashboard/enums/alert.enum",
         "application/dashboard/types/alert"
+      ],
+      "finance": [
+        "application/dashboard/types/store",
+        "application/dashboard/types/finance.revenue"
       ]
     },
     "@/finance": {
@@ -199,7 +203,11 @@
       "validators/provider.connection.request.validator",
       "validators/gateway.charge.request.validator",
       "validators/gateway.request.validator",
-      "application/admin/validators/settings.gateway.account.request.validator"
+      "application/admin/validators/settings.gateway.account.request.validator",
+      "enums/billing.enum",
+      "types/gateway",
+      "types/billing",
+      "application/admin/validators/settings.billing.request.validator"
     ],
     "@/auth": {
       "identity": [

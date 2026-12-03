@@ -59,6 +59,7 @@ export interface OrderSaleSummary {
         subtotal: number;
         shipping: number;
         taxes: number;
+        serviceFee: number;
         total: number;
     };
     profit: number;
@@ -95,6 +96,7 @@ export interface OrderBuyerPricing {
     shipping: number;
     subtotal: number;
     taxes: number;
+    serviceFee: number;
     total: number;
     units: number;
 }

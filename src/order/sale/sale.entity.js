@@ -207,6 +207,7 @@ let OrderSaleEntity = class OrderSaleEntity extends transaction_entity_1.Transac
     cancelledAt;
     cancelledBy;
     source;
+    serviceFee;
     purchases;
     cost;
     profit;
@@ -247,6 +248,10 @@ __decorate([
     (0, mongoose_1.Prop)({ enum: sale_enum_1.OrderSaleSourceEnum, required: true, type: String }),
     __metadata("design:type", String)
 ], OrderSaleEntity.prototype, "source", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: 0, min: 0, type: Number, validate: { validator: isCents } }),
+    __metadata("design:type", Number)
+], OrderSaleEntity.prototype, "serviceFee", void 0);
 __decorate([
     (0, mongoose_1.Virtual)({
         options: {

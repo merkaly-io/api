@@ -39,6 +39,9 @@ export declare abstract class AppSchemas {
         sales: string;
     };
     static get settings(): {
+        billing: string;
+        billingInvoices: string;
+        billingUsage: string;
         gateways: string;
         organization: string;
         providers: string;
