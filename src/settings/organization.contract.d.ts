@@ -1,5 +1,6 @@
 import { SettingsOrganizationSocialEnum, SettingsOrganizationStoreNameReasonEnum } from "./organization.enum";
 import { SettingsOrganizationKeyEnum } from "./organization.key.enum";
+import type { SettingsBillingPlanReadiness } from './billing';
 import type { SettingsGatewaySubaccountReadinessEnum } from "./gateway.subaccount.enum";
 import type { SettingsProviderReadinessEnum } from "./provider.enum";
 export interface SettingsOrganizationLocationContract {
@@ -74,6 +75,7 @@ export interface SettingsOrganizationReadinessContract {
     canSell: boolean;
     payments: SettingsGatewaySubaccountReadinessEnum;
     provider: SettingsProviderReadinessEnum;
+    plan: SettingsBillingPlanReadiness;
 }
 export interface SettingsOrganizationProfileResponse extends SettingsOrganizationProfileContract {
     readiness: SettingsOrganizationReadinessContract;

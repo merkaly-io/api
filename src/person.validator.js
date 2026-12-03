@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.BIRTHDAY_MAX_AGE = exports.BIRTHDAY_MIN_AGE = void 0;
+exports.BIRTHDAY_MIN_AGE = void 0;
 exports.isCpf = isCpf;
 exports.IsCpf = IsCpf;
 exports.isBirthday = isBirthday;
@@ -21,7 +21,6 @@ function IsCpf() {
     });
 }
 exports.BIRTHDAY_MIN_AGE = 16;
-exports.BIRTHDAY_MAX_AGE = 120;
 function isBirthday(value, today = new Date()) {
     const [, y, m, d] = (typeof value === 'string' && value.match(/^(\d{4})-(\d{2})-(\d{2})$/)) || [];
     if (!y)
@@ -36,13 +35,13 @@ function isBirthday(value, today = new Date()) {
     const birthdayPassed = today.getUTCMonth() > month - 1 ||
         (today.getUTCMonth() === month - 1 && today.getUTCDate() >= day);
     const age = today.getUTCFullYear() - year - (birthdayPassed ? 0 : 1);
-    return age >= exports.BIRTHDAY_MIN_AGE && age <= exports.BIRTHDAY_MAX_AGE;
+    return age >= exports.BIRTHDAY_MIN_AGE;
 }
 function IsBirthday() {
     return (0, class_validator_1.ValidateBy)({
         name: 'isBirthday',
         validator: {
-            defaultMessage: () => `$property must be a real date (YYYY-MM-DD) of someone aged ${exports.BIRTHDAY_MIN_AGE} to ${exports.BIRTHDAY_MAX_AGE}`,
+            defaultMessage: () => `$property must be a real date (YYYY-MM-DD) of someone aged ${exports.BIRTHDAY_MIN_AGE} or older`,
             validate: (value) => isBirthday(value),
         },
     });

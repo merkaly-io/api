@@ -45,8 +45,9 @@ __decorate([
             const delivery = this.delivery;
             const shipping = Number(delivery?.shippingPrice) || 0;
             const taxes = Number(delivery?.taxes) || 0;
-            const total = subtotal + shipping + taxes;
-            return { shipping, subtotal, taxes, total, units };
+            const serviceFee = Number(this.serviceFee) || 0;
+            const total = subtotal + shipping + taxes + serviceFee;
+            return { serviceFee, shipping, subtotal, taxes, total, units };
         },
     }),
     __metadata("design:type", Object)
