@@ -96,6 +96,7 @@ export declare class OrderSaleEntity extends TransactionEntity<OrderSaleStatusEn
     cancelledBy?: OrderSaleCancelByEnum | null;
     source: OrderSaleSourceEnum;
     serviceFee?: number;
+    processingFee?: number;
     readonly purchases: OrderPurchaseEntity[];
     readonly cost: number | null;
     readonly profit: number | null;

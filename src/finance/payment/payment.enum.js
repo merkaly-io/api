@@ -22,8 +22,5 @@ var FinancePaymentMethodEnum;
     FinancePaymentMethodEnum["CARD"] = "CARD";
     FinancePaymentMethodEnum["BOLETO"] = "BOLETO";
     FinancePaymentMethodEnum["PIX"] = "PIX";
-    FinancePaymentMethodEnum["TRANSFER"] = "TRANSFER";
-    FinancePaymentMethodEnum["CASH"] = "CASH";
-    FinancePaymentMethodEnum["CRYPTO"] = "CRYPTO";
 })(FinancePaymentMethodEnum || (exports.FinancePaymentMethodEnum = FinancePaymentMethodEnum = {}));
 //# sourceMappingURL=payment.enum.js.map
