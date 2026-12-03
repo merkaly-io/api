@@ -24,11 +24,18 @@ export interface CheckoutQuoteItem {
     shipping: CheckoutQuoteShipping;
     taxes: number;
 }
+export interface CheckoutQuoteShippingOptionItem {
+    variant: string;
+    shipping: CheckoutQuoteShipping;
+    taxes: number;
+}
 export interface CheckoutQuoteShippingOption {
     id: string;
     amount: number;
     deliveryDays?: CheckoutQuoteDays;
+    items: CheckoutQuoteShippingOptionItem[];
     speed: CheckoutQuoteShippingSpeed;
+    taxes: number;
 }
 export interface CheckoutQuoteShippingChoice {
     id: string;
