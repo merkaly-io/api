@@ -12,6 +12,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.CheckoutQuoteRequestValidator = exports.CheckoutQuoteDestinationRequestValidator = void 0;
 const class_transformer_1 = require("class-transformer");
 const class_validator_1 = require("class-validator");
+const gateway_charge_1 = require("../../settings/gateway.charge");
 const abstract_validator_1 = require("../../abstract.validator");
 const checkout_request_validator_1 = require("./checkout.request.validator");
 class CheckoutQuoteDestinationRequestValidator extends abstract_validator_1.AbstractRequestValidator {
@@ -34,6 +35,7 @@ class CheckoutQuoteRequestValidator extends abstract_validator_1.AbstractRequest
     items = [];
     destination = new CheckoutQuoteDestinationRequestValidator();
     shippingOptions;
+    method;
 }
 exports.CheckoutQuoteRequestValidator = CheckoutQuoteRequestValidator;
 __decorate([
@@ -58,4 +60,9 @@ __decorate([
     (0, class_validator_1.IsOptional)(),
     __metadata("design:type", Array)
 ], CheckoutQuoteRequestValidator.prototype, "shippingOptions", void 0);
+__decorate([
+    (0, class_validator_1.IsIn)(gateway_charge_1.SETTINGS_GATEWAY_STORE_METHODS),
+    (0, class_validator_1.IsOptional)(),
+    __metadata("design:type", String)
+], CheckoutQuoteRequestValidator.prototype, "method", void 0);
 //# sourceMappingURL=quote.request.validator.js.map

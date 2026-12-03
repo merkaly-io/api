@@ -1,4 +1,5 @@
 import type { OrderSaleShippingSpeedEnum } from './sale.enum';
+import type { SettingsGatewayStoreMethod } from '../../settings/gateway.charge';
 export interface CheckoutQuoteDays {
     max?: number;
     min?: number;
@@ -43,6 +44,16 @@ export interface CheckoutQuoteShippingChoice {
     selected: string;
     variants: string[];
 }
+export interface CheckoutQuoteFeeRate {
+    basisPoints: number;
+    fixed: number;
+}
+export interface CheckoutQuotePayment {
+    method: SettingsGatewayStoreMethod;
+    fee: number;
+    feeRate: CheckoutQuoteFeeRate;
+    total: number;
+}
 export interface CheckoutQuote {
     currency: string;
     available: boolean;
@@ -52,8 +63,10 @@ export interface CheckoutQuote {
     shipping: number;
     shippingChoices: CheckoutQuoteShippingChoice[];
     taxes: number;
-    serviceFee: number;
+    method: SettingsGatewayStoreMethod | null;
+    fee: number;
     total: number;
+    payments: CheckoutQuotePayment[];
 }
 export interface OrderSaleChargeQuote {
     changed: boolean;

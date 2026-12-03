@@ -17,6 +17,7 @@ export declare class TransactionEntity<S extends string> extends AbstractEntity 
     readonly number: string;
     readonly pricing: {
         serviceFee: number;
+        processingFee: number;
         shipping: number;
         subtotal: number;
         taxes: number;
