@@ -54,10 +54,6 @@ export interface SettingsGatewaySubaccountStatus {
     accountError: string | null;
     disconnection: SettingsGatewaySubaccountDisconnection | null;
 }
-export interface SettingsGatewaySubaccountSession {
-    token: string;
-    expiresAt: Date;
-}
 export interface SettingsGatewaySubaccountVerification {
     token: string;
 }
