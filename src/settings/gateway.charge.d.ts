@@ -4,6 +4,7 @@ export declare const SETTINGS_GATEWAY_STORE_METHODS: readonly [FinancePaymentMet
 export type SettingsGatewayStoreMethod = (typeof SETTINGS_GATEWAY_STORE_METHODS)[number];
 export interface SettingsGatewayStoreConfig {
     methods: SettingsGatewayStoreMethod[];
+    account: string | null;
 }
 export interface SettingsGatewayChargeConfirmation {
     token: string;
