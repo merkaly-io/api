@@ -1,6 +1,5 @@
 import type { SettingsProviderEnum } from './provider.enum';
 export interface SettingsProviderConnectionStatus {
-    appKey: string | null;
     connected: boolean;
     connectedAt: Date | null;
     email: string | null;
