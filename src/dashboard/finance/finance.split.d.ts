@@ -1,4 +1,5 @@
 import type { DashboardTenantStoreFailure } from './store';
+import type { SettingsOrganizationModeEnum } from "../../settings/organization.enum";
 export interface DashboardFinanceSplitMerchant {
     pending: number;
     released: number;
@@ -15,6 +16,7 @@ export interface DashboardFinanceSplitTotals {
 export interface DashboardFinanceSplitOrganization {
     id: string;
     name: string;
+    mode: SettingsOrganizationModeEnum;
 }
 export interface DashboardFinanceSplitStore {
     organization: DashboardFinanceSplitOrganization;
@@ -29,6 +31,7 @@ export interface DashboardFinanceSplitStore {
 }
 export interface DashboardFinanceSplitReport {
     month: string;
+    mode: SettingsOrganizationModeEnum;
     from: Date;
     to: Date;
     totals: DashboardFinanceSplitTotals;

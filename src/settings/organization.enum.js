@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.SettingsOrganizationSellingErrorCodeEnum = exports.SettingsOrganizationPlanEnum = exports.SettingsOrganizationStoreNameReasonEnum = exports.SettingsOrganizationSocialEnum = exports.SettingsOrganizationBrandingAssetEnum = void 0;
+exports.SettingsOrganizationModeEnum = exports.SettingsOrganizationSellingErrorCodeEnum = exports.SettingsOrganizationPlanEnum = exports.SettingsOrganizationStoreNameReasonEnum = exports.SettingsOrganizationSocialEnum = exports.SettingsOrganizationBrandingAssetEnum = void 0;
 var SettingsOrganizationBrandingAssetEnum;
 (function (SettingsOrganizationBrandingAssetEnum) {
     SettingsOrganizationBrandingAssetEnum["FAVICON"] = "favicon";
@@ -34,4 +34,9 @@ var SettingsOrganizationSellingErrorCodeEnum;
 (function (SettingsOrganizationSellingErrorCodeEnum) {
     SettingsOrganizationSellingErrorCodeEnum["NOT_SELLING"] = "STORE_NOT_SELLING";
 })(SettingsOrganizationSellingErrorCodeEnum || (exports.SettingsOrganizationSellingErrorCodeEnum = SettingsOrganizationSellingErrorCodeEnum = {}));
+var SettingsOrganizationModeEnum;
+(function (SettingsOrganizationModeEnum) {
+    SettingsOrganizationModeEnum["TEST"] = "test";
+    SettingsOrganizationModeEnum["LIVE"] = "live";
+})(SettingsOrganizationModeEnum || (exports.SettingsOrganizationModeEnum = SettingsOrganizationModeEnum = {}));
 //# sourceMappingURL=organization.enum.js.map

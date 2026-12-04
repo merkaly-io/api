@@ -62,7 +62,8 @@
       ],
       "client": [
         "application/dashboard/types/client",
-        "application/dashboard/types/client.order"
+        "application/dashboard/types/client.order",
+        "application/dashboard/validators/account.clients.request.validator"
       ],
       "account": [
         "application/dashboard/enums/account.enum",
@@ -76,7 +77,8 @@
         "application/dashboard/types/store",
         "application/dashboard/types/finance.revenue",
         "application/dashboard/types/finance.split",
-        "application/dashboard/validators/finance.split.request.validator"
+        "application/dashboard/validators/finance.split.request.validator",
+        "application/dashboard/validators/finance.report.request.validator"
       ]
     },
     "@/finance": {
