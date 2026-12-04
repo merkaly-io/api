@@ -5,6 +5,7 @@ export type SettingsGatewayStoreMethod = (typeof SETTINGS_GATEWAY_STORE_METHODS)
 export interface SettingsGatewayStoreConfig {
     methods: SettingsGatewayStoreMethod[];
     account: string | null;
+    publishableKey: string | null;
 }
 export interface SettingsGatewayChargeConfirmation {
     token: string;

@@ -1,6 +1,6 @@
 import { AbstractRequestValidator } from "../../abstract.validator";
 import { CheckoutItemRequestValidator } from './checkout.request.validator';
-import type { SettingsGatewayStoreMethod } from '../../settings/gateway.charge';
+import type { SettingsGatewayStoreMethod } from "../../settings/gateway.charge";
 export declare class CheckoutQuoteDestinationRequestValidator extends AbstractRequestValidator {
     zipCode: string;
     country: string;

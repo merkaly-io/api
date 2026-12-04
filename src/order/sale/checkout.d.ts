@@ -1,5 +1,5 @@
 import type { OrderSaleShippingSpeedEnum } from './sale.enum';
-import type { SettingsGatewayCharge, SettingsGatewayStoreMethod } from '../../settings/gateway.charge';
+import type { SettingsGatewayCharge, SettingsGatewayStoreMethod } from "../../settings/gateway.charge";
 export interface CheckoutQuoteDays {
     max?: number;
     min?: number;
