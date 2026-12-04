@@ -26,3 +26,7 @@ export declare enum SettingsOrganizationPlanEnum {
 export declare enum SettingsOrganizationSellingErrorCodeEnum {
     NOT_SELLING = "STORE_NOT_SELLING"
 }
+export declare enum SettingsOrganizationModeEnum {
+    TEST = "test",
+    LIVE = "live"
+}

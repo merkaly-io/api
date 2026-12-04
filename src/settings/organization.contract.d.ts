@@ -1,4 +1,4 @@
-import { SettingsOrganizationSocialEnum, SettingsOrganizationStoreNameReasonEnum } from "./organization.enum";
+import { SettingsOrganizationModeEnum, SettingsOrganizationSocialEnum, SettingsOrganizationStoreNameReasonEnum } from "./organization.enum";
 import { SettingsOrganizationKeyEnum } from "./organization.key.enum";
 import type { SettingsBillingPlanReadiness } from './billing';
 import type { SettingsGatewaySubaccountReadinessEnum } from "./gateway.subaccount.enum";
@@ -54,6 +54,7 @@ export interface SettingsOrganizationStoreContract {
     domain: string;
     host: string;
     url: string;
+    mode: SettingsOrganizationModeEnum;
 }
 export interface SettingsOrganizationStorePayload {
     name: string;
