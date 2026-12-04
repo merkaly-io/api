@@ -74,7 +74,9 @@
       ],
       "finance": [
         "application/dashboard/types/store",
-        "application/dashboard/types/finance.revenue"
+        "application/dashboard/types/finance.revenue",
+        "application/dashboard/types/finance.split",
+        "application/dashboard/validators/finance.split.request.validator"
       ]
     },
     "@/finance": {
