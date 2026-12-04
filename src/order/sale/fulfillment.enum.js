@@ -9,6 +9,7 @@ var OrderBuyerStageEnum;
     OrderBuyerStageEnum["IN_PREPARATION"] = "IN_PREPARATION";
     OrderBuyerStageEnum["SHIPPED"] = "SHIPPED";
     OrderBuyerStageEnum["DELIVERED"] = "DELIVERED";
+    OrderBuyerStageEnum["COMPLETED"] = "COMPLETED";
     OrderBuyerStageEnum["CANCELLED"] = "CANCELLED";
 })(OrderBuyerStageEnum || (exports.OrderBuyerStageEnum = OrderBuyerStageEnum = {}));
 exports.BUYER_STAGE_GROUPS = {
@@ -17,6 +18,7 @@ exports.BUYER_STAGE_GROUPS = {
     [OrderBuyerStageEnum.IN_PREPARATION]: [sale_enum_1.OrderSaleStatusEnum.ORDERED],
     [OrderBuyerStageEnum.SHIPPED]: [sale_enum_1.OrderSaleStatusEnum.SHIPPED],
     [OrderBuyerStageEnum.DELIVERED]: [sale_enum_1.OrderSaleStatusEnum.DELIVERED],
+    [OrderBuyerStageEnum.COMPLETED]: [sale_enum_1.OrderSaleStatusEnum.COMPLETED],
     [OrderBuyerStageEnum.CANCELLED]: [sale_enum_1.OrderSaleStatusEnum.CANCELLED],
 };
 var OrderBuyerCancellationActionEnum;

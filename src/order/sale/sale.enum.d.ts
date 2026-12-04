@@ -6,10 +6,12 @@ export declare enum OrderSaleStatusEnum {
     PROVIDER_CANCELLED = "PROVIDER_CANCELLED",
     SHIPPED = "SHIPPED",
     DELIVERED = "DELIVERED",
+    COMPLETED = "COMPLETED",
     CANCELLED = "CANCELLED"
 }
 export declare const SALE_OPEN_STATUSES: readonly OrderSaleStatusEnum[];
 export declare const SALE_PAID_STATUSES: readonly OrderSaleStatusEnum[];
+export declare const SALE_DELIVERED_STATUSES: readonly OrderSaleStatusEnum[];
 export declare const SALE_CANCELLABLE_STATUSES: readonly OrderSaleStatusEnum[];
 export declare enum OrderSaleCancelByEnum {
     BUYER = "BUYER",
