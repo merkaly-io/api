@@ -26,7 +26,7 @@ interface DashboardAlertBase<C extends DashboardAlertCodeEnum, D> {
     severity: DashboardAlertSeverityEnum;
 }
 type DashboardAlertOf<C extends DashboardAlertCodeEnum, D> = C extends DashboardAlertCodeEnum ? DashboardAlertBase<C, D> : never;
-type AccountCode = DashboardAlertCodeEnum.PROVIDER_ACCOUNT_BLOCKED | DashboardAlertCodeEnum.PROVIDER_ACCOUNT_EXPIRED | DashboardAlertCodeEnum.PROVIDER_ACCOUNT_PENDING | DashboardAlertCodeEnum.PAYMENT_ACCOUNT_BLOCKED | DashboardAlertCodeEnum.PAYMENT_ACCOUNT_PENDING;
+type AccountCode = DashboardAlertCodeEnum.PAYMENT_ACCOUNT_BLOCKED | DashboardAlertCodeEnum.PAYMENT_ACCOUNT_PENDING;
 type PaymentCode = DashboardAlertCodeEnum.PAYMENT_DISPUTED | DashboardAlertCodeEnum.REFUND_PENDING;
 export type DashboardAlert = DashboardAlertOf<AccountCode, DashboardAlertAccountData> | DashboardAlertOf<PaymentCode, DashboardAlertPaymentData> | DashboardAlertBase<DashboardAlertCodeEnum.PAYMENT_SPLIT_NOT_APPLIED, DashboardAlertSplitData> | DashboardAlertBase<DashboardAlertCodeEnum.STORE_DEBT, DashboardAlertDebtData>;
 export interface DashboardAlertList {

@@ -13,20 +13,14 @@ exports.SettingsProviderEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
 const abstract_entity_1 = require("../abstract.entity");
 const provider_enum_1 = require("./provider.enum");
-const provider_account_entity_1 = require("./provider.account.entity");
 let SettingsProviderEntity = class SettingsProviderEntity extends abstract_entity_1.AbstractEntity {
     provider;
-    account;
 };
 exports.SettingsProviderEntity = SettingsProviderEntity;
 __decorate([
     (0, mongoose_1.Prop)({ enum: provider_enum_1.SettingsProviderEnum, required: true, type: String }),
     __metadata("design:type", String)
 ], SettingsProviderEntity.prototype, "provider", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ default: null, type: provider_account_entity_1.SettingsProviderAccountSchema }),
-    __metadata("design:type", provider_account_entity_1.SettingsProviderAccountEntity)
-], SettingsProviderEntity.prototype, "account", void 0);
 exports.SettingsProviderEntity = SettingsProviderEntity = __decorate([
     (0, mongoose_1.Schema)(abstract_entity_1.$collection)
 ], SettingsProviderEntity);

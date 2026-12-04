@@ -33,6 +33,7 @@ export interface SettingsProviderOrderPlacedRequest {
     reference: string;
     skus: string[];
     orderIds: string[];
+    account: string | null;
 }
 export interface SettingsProviderOrderPlacement {
     requests: SettingsProviderOrderPlacedRequest[];
@@ -74,6 +75,7 @@ export interface SettingsProviderOrderImportLine {
     shipping: number;
 }
 export interface SettingsProviderOrderImport extends SettingsProviderOrderSnapshot {
+    account: string;
     externalOrderId: string;
     currency: string;
     lines: SettingsProviderOrderImportLine[];
