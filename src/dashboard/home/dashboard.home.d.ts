@@ -2,7 +2,6 @@ import type { OrderSaleAttentionEnum } from "../../order/sale/attention.enum";
 import type { OrderSaleCancelByEnum, OrderSaleStatusEnum } from "../../order/sale/sale.enum";
 import type { OrderSaleAttentionSummary } from "../../order/sale/attention";
 import type { SettingsGatewaySubaccountBalance, SettingsGatewaySubaccountStatus } from "../../settings/gateway.subaccount";
-import type { SettingsProviderConnectionStatus } from "../../settings/provider.connection";
 export interface DashboardHomeDay {
     date: string;
     orders: number;
@@ -58,10 +57,9 @@ export interface DashboardHomeSale {
     attention: OrderSaleAttentionEnum | null;
 }
 export interface DashboardHomeIntegrations {
-    provider: SettingsProviderConnectionStatus | null;
     payment: SettingsGatewaySubaccountStatus | null;
     balance: SettingsGatewaySubaccountBalance | null;
-    failures: ('provider' | 'payment' | 'balance')[];
+    failures: ('payment' | 'balance')[];
 }
 export interface DashboardHomeOnboarding {
     products: number;

@@ -132,6 +132,7 @@ let OrderPurchaseProviderOrderRequestEntity = class OrderPurchaseProviderOrderRe
     reference;
     skus = [];
     orderIds = [];
+    account;
 };
 exports.OrderPurchaseProviderOrderRequestEntity = OrderPurchaseProviderOrderRequestEntity;
 __decorate([
@@ -146,6 +147,10 @@ __decorate([
     (0, mongoose_1.Prop)({ default: () => [], type: [String] }),
     __metadata("design:type", Array)
 ], OrderPurchaseProviderOrderRequestEntity.prototype, "orderIds", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: null, type: String }),
+    __metadata("design:type", String)
+], OrderPurchaseProviderOrderRequestEntity.prototype, "account", void 0);
 exports.OrderPurchaseProviderOrderRequestEntity = OrderPurchaseProviderOrderRequestEntity = __decorate([
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
 ], OrderPurchaseProviderOrderRequestEntity);
@@ -155,6 +160,7 @@ let OrderPurchaseProviderOrderEntity = class OrderPurchaseProviderOrderEntity {
     orderIds = [];
     requests = [];
     orders = [];
+    account;
     reference;
     rawStatus;
     placedAt;
@@ -180,6 +186,10 @@ __decorate([
     (0, mongoose_1.Prop)({ default: () => [], type: [exports.OrderPurchaseProviderOrderPartSchema] }),
     __metadata("design:type", Array)
 ], OrderPurchaseProviderOrderEntity.prototype, "orders", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: null, type: String }),
+    __metadata("design:type", String)
+], OrderPurchaseProviderOrderEntity.prototype, "account", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: String }),
     __metadata("design:type", String)

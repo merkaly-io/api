@@ -4,11 +4,9 @@ exports.DashboardStoreAccountErrorCodeEnum = exports.DashboardStoreAccountStepEn
 var DashboardStoreAccountKindEnum;
 (function (DashboardStoreAccountKindEnum) {
     DashboardStoreAccountKindEnum["GATEWAY"] = "GATEWAY";
-    DashboardStoreAccountKindEnum["PROVIDER"] = "PROVIDER";
 })(DashboardStoreAccountKindEnum || (exports.DashboardStoreAccountKindEnum = DashboardStoreAccountKindEnum = {}));
 var DashboardStoreAccountServiceEnum;
 (function (DashboardStoreAccountServiceEnum) {
-    DashboardStoreAccountServiceEnum["ALIEXPRESS"] = "aliexpress";
     DashboardStoreAccountServiceEnum["PAYMENTS"] = "payments";
 })(DashboardStoreAccountServiceEnum || (exports.DashboardStoreAccountServiceEnum = DashboardStoreAccountServiceEnum = {}));
 var DashboardStoreAccountStatusEnum;

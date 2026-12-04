@@ -1,9 +1,7 @@
 export declare enum DashboardStoreAccountKindEnum {
-    GATEWAY = "GATEWAY",
-    PROVIDER = "PROVIDER"
+    GATEWAY = "GATEWAY"
 }
 export declare enum DashboardStoreAccountServiceEnum {
-    ALIEXPRESS = "aliexpress",
     PAYMENTS = "payments"
 }
 export declare enum DashboardStoreAccountStatusEnum {

@@ -69,6 +69,7 @@ export declare class OrderPurchaseProviderOrderRequestEntity {
     reference: string;
     skus: string[];
     orderIds: string[];
+    account?: string | null;
 }
 export declare const OrderPurchaseProviderOrderRequestSchema: MongoSchema<OrderPurchaseProviderOrderRequestEntity, import("mongoose").Model<OrderPurchaseProviderOrderRequestEntity, any, any, any, import("mongoose").Document<unknown, any, OrderPurchaseProviderOrderRequestEntity, any, {}> & OrderPurchaseProviderOrderRequestEntity & {
     _id: import("mongoose").Types.ObjectId;
@@ -84,6 +85,7 @@ export declare class OrderPurchaseProviderOrderEntity {
     orderIds: string[];
     requests?: OrderPurchaseProviderOrderRequestEntity[];
     orders?: OrderPurchaseProviderOrderPartEntity[];
+    account?: string | null;
     reference?: string;
     rawStatus?: string;
     placedAt: Date;
