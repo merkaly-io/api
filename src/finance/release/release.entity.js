@@ -95,7 +95,6 @@ let FinanceReleaseEntity = class FinanceReleaseEntity extends abstract_entity_1.
     reference;
     sale;
     payment;
-    shipment;
     items = [];
     amount;
     commission;
@@ -123,10 +122,6 @@ __decorate([
     (0, mongoose_1.Prop)({ ref: app_schemas_1.AppSchemas.finance.payments, required: true, type: mongoose_2.Schema.Types.ObjectId }),
     __metadata("design:type", Object)
 ], FinanceReleaseEntity.prototype, "payment", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ ref: app_schemas_1.AppSchemas.logistics.shipments, required: true, type: mongoose_2.Schema.Types.ObjectId }),
-    __metadata("design:type", Object)
-], FinanceReleaseEntity.prototype, "shipment", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: () => [], type: [exports.FinanceReleaseItemSchema] }),
     __metadata("design:type", Array)

@@ -2,7 +2,6 @@ import { Schema as MongoSchema } from 'mongoose';
 import { AbstractEntity } from "../../abstract.entity";
 import { FinanceReleaseStatusEnum } from './release.enum';
 import type { FinancePaymentEntity } from '../payment/payment.entity';
-import type { LogisticsShipmentEntity } from "../../logistics/shipment/shipment.entity";
 import type { OrderSaleEntity } from "../../order/sale/sale.entity";
 export declare class FinanceReleaseItemEntity {
     item: string;
@@ -52,7 +51,6 @@ export declare class FinanceReleaseEntity extends AbstractEntity {
     reference: string;
     sale: OrderSaleEntity | string;
     payment: FinancePaymentEntity | string;
-    shipment: LogisticsShipmentEntity | string;
     items: FinanceReleaseItemEntity[];
     amount: number;
     commission: number;
