@@ -1,4 +1,5 @@
 import type { SettingsOrganizationSocialContract } from "./organization.contract";
+import type { SettingsOrganizationModeEnum } from "./organization.enum";
 export interface SettingsOrganizationSelectOption {
     text: string;
     value: string;
@@ -21,6 +22,7 @@ export interface SettingsOrganizationStoreCompany extends SettingsOrganizationSt
     checkout: {
         available: boolean;
     };
+    mode: SettingsOrganizationModeEnum;
 }
 export interface SettingsOrganizationStoreReadiness {
     products: number;
