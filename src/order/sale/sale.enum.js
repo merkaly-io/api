@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.ORDER_SALE_NUMBER_PREFIX = exports.OrderCheckoutErrorCodeEnum = exports.OrderSaleShippingSpeedEnum = exports.OrderSaleSourceEnum = exports.WITHDRAWAL_HOLD_MS = exports.WITHDRAWAL_HOLD_DAYS = exports.SALE_REFUND_MS = exports.SALE_REFUND_DAYS = exports.OrderSaleCancelByEnum = exports.SALE_CANCELLABLE_STATUSES = exports.SALE_PAID_STATUSES = exports.SALE_OPEN_STATUSES = exports.OrderSaleStatusEnum = void 0;
+exports.ORDER_SALE_NUMBER_PREFIX = exports.OrderCheckoutErrorCodeEnum = exports.OrderSaleShippingSpeedEnum = exports.OrderSaleSourceEnum = exports.WITHDRAWAL_HOLD_MS = exports.WITHDRAWAL_HOLD_DAYS = exports.SALE_REFUND_MS = exports.SALE_REFUND_DAYS = exports.OrderSaleCancelByEnum = exports.SALE_CANCELLABLE_STATUSES = exports.SALE_DELIVERED_STATUSES = exports.SALE_PAID_STATUSES = exports.SALE_OPEN_STATUSES = exports.OrderSaleStatusEnum = void 0;
 var OrderSaleStatusEnum;
 (function (OrderSaleStatusEnum) {
     OrderSaleStatusEnum["AWAITING_PAYMENT"] = "AWAITING_PAYMENT";
@@ -10,6 +10,7 @@ var OrderSaleStatusEnum;
     OrderSaleStatusEnum["PROVIDER_CANCELLED"] = "PROVIDER_CANCELLED";
     OrderSaleStatusEnum["SHIPPED"] = "SHIPPED";
     OrderSaleStatusEnum["DELIVERED"] = "DELIVERED";
+    OrderSaleStatusEnum["COMPLETED"] = "COMPLETED";
     OrderSaleStatusEnum["CANCELLED"] = "CANCELLED";
 })(OrderSaleStatusEnum || (exports.OrderSaleStatusEnum = OrderSaleStatusEnum = {}));
 exports.SALE_OPEN_STATUSES = [
@@ -27,6 +28,11 @@ exports.SALE_PAID_STATUSES = [
     OrderSaleStatusEnum.PROVIDER_CANCELLED,
     OrderSaleStatusEnum.SHIPPED,
     OrderSaleStatusEnum.DELIVERED,
+    OrderSaleStatusEnum.COMPLETED,
+];
+exports.SALE_DELIVERED_STATUSES = [
+    OrderSaleStatusEnum.DELIVERED,
+    OrderSaleStatusEnum.COMPLETED,
 ];
 exports.SALE_CANCELLABLE_STATUSES = [
     OrderSaleStatusEnum.AWAITING_PAYMENT,

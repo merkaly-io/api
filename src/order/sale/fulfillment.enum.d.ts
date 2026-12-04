@@ -5,6 +5,7 @@ export declare enum OrderBuyerStageEnum {
     IN_PREPARATION = "IN_PREPARATION",
     SHIPPED = "SHIPPED",
     DELIVERED = "DELIVERED",
+    COMPLETED = "COMPLETED",
     CANCELLED = "CANCELLED"
 }
 export declare const BUYER_STAGE_GROUPS: Readonly<Record<OrderBuyerStageEnum, readonly Status[]>>;

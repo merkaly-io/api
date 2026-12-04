@@ -11,3 +11,4 @@ export declare enum FinanceRefundStatusEnum {
     DONE = "DONE",
     MANUAL = "MANUAL"
 }
+export declare const FINANCE_REFUND_OPEN_STATUSES: readonly FinanceRefundStatusEnum[];
