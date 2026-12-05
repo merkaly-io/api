@@ -85,7 +85,6 @@ export declare class OrderPurchaseProviderOrderEntity {
     orderIds: string[];
     requests?: OrderPurchaseProviderOrderRequestEntity[];
     orders?: OrderPurchaseProviderOrderPartEntity[];
-    account?: string | null;
     reference?: string;
     rawStatus?: string;
     placedAt: Date;

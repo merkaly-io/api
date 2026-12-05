@@ -56,7 +56,6 @@ var OrderSaleSourceEnum;
 (function (OrderSaleSourceEnum) {
     OrderSaleSourceEnum["CHECKOUT"] = "CHECKOUT";
     OrderSaleSourceEnum["ADMIN"] = "ADMIN";
-    OrderSaleSourceEnum["IMPORT"] = "IMPORT";
 })(OrderSaleSourceEnum || (exports.OrderSaleSourceEnum = OrderSaleSourceEnum = {}));
 var OrderSaleShippingSpeedEnum;
 (function (OrderSaleShippingSpeedEnum) {

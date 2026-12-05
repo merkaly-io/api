@@ -25,8 +25,7 @@ export declare const WITHDRAWAL_HOLD_DAYS = 7;
 export declare const WITHDRAWAL_HOLD_MS: number;
 export declare enum OrderSaleSourceEnum {
     CHECKOUT = "CHECKOUT",
-    ADMIN = "ADMIN",
-    IMPORT = "IMPORT"
+    ADMIN = "ADMIN"
 }
 export declare enum OrderSaleShippingSpeedEnum {
     ECONOMY = "economy",

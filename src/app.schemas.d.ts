@@ -1,8 +1,6 @@
 export declare abstract class AppSchemas {
     static get platform(): {
         providerAccounts: string;
-        providerOrders: string;
-        providerWaiting: string;
     };
     static get account(): {
         carts: string;

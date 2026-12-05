@@ -160,7 +160,6 @@ let OrderPurchaseProviderOrderEntity = class OrderPurchaseProviderOrderEntity {
     orderIds = [];
     requests = [];
     orders = [];
-    account;
     reference;
     rawStatus;
     placedAt;
@@ -186,10 +185,6 @@ __decorate([
     (0, mongoose_1.Prop)({ default: () => [], type: [exports.OrderPurchaseProviderOrderPartSchema] }),
     __metadata("design:type", Array)
 ], OrderPurchaseProviderOrderEntity.prototype, "orders", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ default: null, type: String }),
-    __metadata("design:type", String)
-], OrderPurchaseProviderOrderEntity.prototype, "account", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: String }),
     __metadata("design:type", String)
