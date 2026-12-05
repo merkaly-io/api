@@ -66,20 +66,3 @@ export interface SettingsProviderOrderSnapshot {
     parcels: SettingsProviderOrderParcel[];
     payExpiryDate?: Date | null;
 }
-export interface SettingsProviderOrderImportLine {
-    externalProductId: string;
-    externalVariantId: string;
-    name: string;
-    quantity: number;
-    paid: number;
-    shipping: number;
-}
-export interface SettingsProviderOrderImport extends SettingsProviderOrderSnapshot {
-    account: string;
-    externalOrderId: string;
-    currency: string;
-    lines: SettingsProviderOrderImportLine[];
-    placedAt: Date;
-    store?: string;
-    total: number;
-}

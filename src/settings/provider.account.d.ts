@@ -1,4 +1,21 @@
 import type { SettingsProviderAccountStatusEnum, SettingsProviderEnum } from './provider.enum';
+export interface SettingsProviderPoolAccount {
+    _id: string;
+    provider: SettingsProviderEnum;
+    sellerId: string;
+    email?: string | null;
+    label?: string | null;
+    status: SettingsProviderAccountStatusEnum;
+    blockedAt?: Date | null;
+    blockedReason?: string | null;
+    accessToken?: string;
+    refreshToken?: string | null;
+    expiresAt: Date;
+    refreshExpiresAt?: Date | null;
+    connectedAt: Date;
+    createdAt: Date;
+    updatedAt?: Date | null;
+}
 export interface SettingsProviderAccount {
     _id: string;
     provider: SettingsProviderEnum;
@@ -37,16 +54,4 @@ export interface SettingsProviderAccountUpdateRequest {
     account: string;
     status?: SettingsProviderAccountStatusEnum;
     label?: string | null;
-}
-export interface SettingsProviderOrderEntry {
-    provider: SettingsProviderEnum;
-    account: string;
-    order: string;
-    organization: string;
-    purchase: string;
-    reference: string | null;
-}
-export interface SettingsProviderOrderOwner {
-    organization: string;
-    purchase: string;
 }

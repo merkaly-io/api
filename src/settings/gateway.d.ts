@@ -1,7 +1,6 @@
 export type SettingsGatewayMethod = 'CARD' | 'BOLETO' | 'PIX';
 export type SettingsGatewayMetadata = Record<string, string>;
-export type SettingsGatewayMode = 'test' | 'live';
-export type SettingsGatewayErrorCode = 'VALIDATION' | 'IDEMPOTENCY_CONFLICT' | 'REFUSED' | 'CHARGE_NOT_FOUND' | 'REFUND_NOT_FOUND' | 'RELEASE_NOT_FOUND' | 'DISPUTE_NOT_FOUND' | 'ACCOUNT_NOT_FOUND' | 'PAYOUT_NOT_FOUND' | 'CUSTOMER_NOT_FOUND' | 'SUBSCRIPTION_NOT_FOUND' | 'INVOICE_NOT_FOUND' | 'METHOD_UNAVAILABLE' | 'PAYER_TAX_ID_INVALID' | 'ACCOUNT_NOT_READY' | 'INSUFFICIENT_BALANCE' | 'MODE_REQUIRED' | 'MODE_NOT_CONFIGURED' | 'NOT_CONFIGURED' | 'RATE_LIMITED' | 'PROVIDER_UNAVAILABLE';
+export type SettingsGatewayErrorCode = 'VALIDATION' | 'IDEMPOTENCY_CONFLICT' | 'REFUSED' | 'CHARGE_NOT_FOUND' | 'REFUND_NOT_FOUND' | 'RELEASE_NOT_FOUND' | 'DISPUTE_NOT_FOUND' | 'ACCOUNT_NOT_FOUND' | 'PAYOUT_NOT_FOUND' | 'CUSTOMER_NOT_FOUND' | 'SUBSCRIPTION_NOT_FOUND' | 'INVOICE_NOT_FOUND' | 'METHOD_UNAVAILABLE' | 'PAYER_TAX_ID_INVALID' | 'ACCOUNT_NOT_READY' | 'INSUFFICIENT_BALANCE' | 'NOT_CONFIGURED' | 'RATE_LIMITED' | 'PROVIDER_UNAVAILABLE';
 export interface SettingsGatewayAddress {
     postalCode: string;
     street: string;
@@ -34,6 +33,10 @@ export interface SettingsGatewayChargeRequest {
 export interface SettingsGatewayChargeAmountUpdate {
     charge: string;
     amount: number;
+}
+export interface SettingsGatewayChargeMetadataUpdate {
+    charge: string;
+    metadata: SettingsGatewayMetadata;
 }
 export interface SettingsGatewayChargeSearchRequest {
     metadata: SettingsGatewayMetadata;
@@ -257,29 +260,28 @@ export interface SettingsGatewayPayout {
 }
 export interface SettingsGatewayBalanceRequest {
     account?: string;
-    mode?: SettingsGatewayMode;
 }
 export interface SettingsGatewayBalance {
     available: number;
     pending: number;
 }
-export interface SettingsGatewayEventMode {
-    mode: SettingsGatewayMode;
+export interface SettingsGatewayEnvironment {
+    livemode: boolean;
 }
-export interface SettingsGatewayChargeEvent extends SettingsGatewayEventMode {
+export interface SettingsGatewayChargeEvent {
     charge: string;
     metadata: SettingsGatewayMetadata;
     amount: number;
     fee: number | null;
     availableAt: Date | string | null;
 }
-export interface SettingsGatewayRefundEvent extends SettingsGatewayEventMode {
+export interface SettingsGatewayRefundEvent {
     refund: string;
     metadata: SettingsGatewayMetadata;
     charge: string;
     amount: number;
 }
-export interface SettingsGatewayDisputeEvent extends SettingsGatewayEventMode {
+export interface SettingsGatewayDisputeEvent {
     dispute: string;
     charge: string;
     metadata: SettingsGatewayMetadata;
@@ -287,17 +289,17 @@ export interface SettingsGatewayDisputeEvent extends SettingsGatewayEventMode {
     status: SettingsGatewayDisputeStatus;
     respondBy: Date | null;
 }
-export interface SettingsGatewayAccountEvent extends SettingsGatewayEventMode {
+export interface SettingsGatewayAccountEvent {
     account: string;
     metadata: SettingsGatewayMetadata;
     status: SettingsGatewayAccountStatus;
     canReceive: boolean;
     canWithdraw: boolean;
 }
-export interface SettingsGatewayAccountRemovedEvent extends SettingsGatewayEventMode {
+export interface SettingsGatewayAccountRemovedEvent {
     account: string;
 }
-export interface SettingsGatewayPayoutEvent extends SettingsGatewayEventMode {
+export interface SettingsGatewayPayoutEvent {
     payout: string;
     account: string;
     metadata: SettingsGatewayMetadata;
@@ -398,13 +400,13 @@ export interface SettingsGatewayInvoice {
     paidAt: Date | string | null;
     url: string | null;
 }
-export interface SettingsGatewayCardEvent extends SettingsGatewayEventMode {
+export interface SettingsGatewayCardEvent {
     account: string;
     metadata: SettingsGatewayMetadata;
     setupIntent: string;
     card: SettingsGatewayCard;
 }
-export interface SettingsGatewaySubscriptionEvent extends SettingsGatewayEventMode {
+export interface SettingsGatewaySubscriptionEvent {
     subscription: string;
     account: string;
     metadata: SettingsGatewayMetadata;
@@ -414,7 +416,7 @@ export interface SettingsGatewaySubscriptionEvent extends SettingsGatewayEventMo
     currentPeriodEnd: Date | string | null;
     cancelledAt: Date | string | null;
 }
-export interface SettingsGatewayInvoiceEvent extends SettingsGatewayEventMode {
+export interface SettingsGatewayInvoiceEvent {
     invoice: string;
     account: string;
     subscription: string | null;

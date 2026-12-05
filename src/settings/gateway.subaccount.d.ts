@@ -56,7 +56,6 @@ export interface SettingsGatewaySubaccountStatus {
 }
 export interface SettingsGatewaySubaccountVerification {
     token: string;
-    publishableKey: string | null;
 }
 export interface SettingsGatewaySubaccountReadiness {
     canSell: boolean;

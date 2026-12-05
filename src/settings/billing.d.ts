@@ -35,7 +35,6 @@ export interface SettingsBillingOverview {
 }
 export interface SettingsBillingSetupIntent {
     token: string;
-    publishableKey: string | null;
 }
 export interface SettingsBillingInvoice {
     id: string;

@@ -5,8 +5,6 @@ class AppSchemas {
     static get platform() {
         return {
             providerAccounts: 'providers.accounts',
-            providerOrders: 'providers.orders',
-            providerWaiting: 'providers.waiting',
         };
     }
     static get account() {
