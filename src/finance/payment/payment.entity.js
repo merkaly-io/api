@@ -13,9 +13,9 @@ exports.FinancePaymentEntity = exports.FinancePaymentSplitSchema = exports.Finan
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../app.schemas");
+const abstract_entity_1 = require("../../abstract.entity");
 const sale_entity_1 = require("../../order/sale/sale.entity");
 const gateway_charge_enum_1 = require("../../settings/gateway.charge.enum");
-const abstract_entity_1 = require("../../abstract.entity");
 const debt_enum_1 = require("../debt/debt.enum");
 const payment_enum_1 = require("./payment.enum");
 let FinancePaymentGatewayEntity = class FinancePaymentGatewayEntity {

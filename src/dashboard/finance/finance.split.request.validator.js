@@ -11,8 +11,8 @@ var __metadata = (this && this.__metadata) || function (k, v) {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.DashboardFinanceSplitRequestValidator = void 0;
 const class_validator_1 = require("class-validator");
-const organization_enum_1 = require("../../settings/organization.enum");
 const abstract_validator_1 = require("../../abstract.validator");
+const organization_enum_1 = require("../../settings/organization.enum");
 class DashboardFinanceSplitRequestValidator extends abstract_validator_1.AbstractRequestValidator {
     month;
     mode = organization_enum_1.SettingsOrganizationModeEnum.LIVE;

@@ -1,6 +1,6 @@
+import type { MetaPagination } from "../../query.types";
 import type { AccountAuthOrganization, AccountAuthOrganizationInvitation, AccountAuthOrganizationMember } from "../../account/auth/auth";
 import type { SettingsOrganizationModeEnum } from "../../settings/organization.enum";
-import type { MetaPagination } from "../../query.types";
 export interface DashboardClient extends AccountAuthOrganization {
     mode: SettingsOrganizationModeEnum;
 }

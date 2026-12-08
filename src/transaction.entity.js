@@ -12,9 +12,9 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.TransactionEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
 const app_schemas_1 = require("./app.schemas");
+const abstract_entity_1 = require("./abstract.entity");
 const user_entity_1 = require("./account/user/user.entity");
 const payment_entity_1 = require("./finance/payment/payment.entity");
-const abstract_entity_1 = require("./abstract.entity");
 const EDITABLE_STATUSES = new Set(['AWAITING_PAYMENT', 'TO_PLACE']);
 class TransactionEntity extends abstract_entity_1.AbstractEntity {
     user;

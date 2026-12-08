@@ -12,8 +12,8 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.SettingsOrganizationEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
-const organization_key_enum_1 = require("./organization.key.enum");
 const abstract_entity_1 = require("../abstract.entity");
+const organization_key_enum_1 = require("./organization.key.enum");
 let SettingsOrganizationEntity = class SettingsOrganizationEntity extends abstract_entity_1.AbstractEntity {
     value;
 };

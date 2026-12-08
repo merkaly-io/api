@@ -12,8 +12,8 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.DashboardUpdateClientRequestValidator = exports.DashboardClientParamsRequestValidator = exports.DashboardSearchClientsRequestValidator = void 0;
 const class_transformer_1 = require("class-transformer");
 const class_validator_1 = require("class-validator");
-const organization_enum_1 = require("../../settings/organization.enum");
 const abstract_validator_1 = require("../../abstract.validator");
+const organization_enum_1 = require("../../settings/organization.enum");
 class DashboardSearchClientsRequestValidator extends abstract_validator_1.AbstractRequestValidator {
     page;
     limit;

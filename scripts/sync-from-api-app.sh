@@ -54,7 +54,7 @@ function publicPathBase(publicPath) {
   }
 
   if (publicPath.startsWith('@/')) {
-    return publicPath.replace(/^@\//, 'domain/');
+    return publicPath.replace(/^@\//, 'tenant/');
   }
 
   throw new Error(`Unsupported public path: ${publicPath}`);
@@ -64,7 +64,7 @@ function resolveSourcePath(sourceBase, sourcePath) {
   const normalized = normalizeSourcePath(sourcePath);
 
   if (
-    normalized.startsWith('domain/') ||
+    normalized.startsWith('tenant/') ||
     normalized.startsWith('infrastructure/') ||
     normalized.startsWith('application/') // validators of one app (e.g. application/www/validators)
   ) {
@@ -183,7 +183,7 @@ function isAbstractTransitionSource(sourcePath) {
 }
 
 function isTransitionSource(sourcePath) {
-  return /^domain\/.+\/transitions\/[^/]+\.transition\.ts$/.test(sourcePath);
+  return /^tenant\/.+\/transitions\/[^/]+\.transition\.ts$/.test(sourcePath);
 }
 
 function findMatchingBraceIndex(content, openIndex) {

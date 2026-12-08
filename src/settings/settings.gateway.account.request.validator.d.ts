@@ -1,5 +1,5 @@
-import { SettingsGatewayFilePurposeEnum, SettingsGatewayHolderTypeEnum } from "./gateway.subaccount.enum";
 import { AbstractRequestValidator } from "../abstract.validator";
+import { SettingsGatewayFilePurposeEnum, SettingsGatewayHolderTypeEnum } from "./gateway.subaccount.enum";
 export declare const SETTINGS_GATEWAY_FILE_TYPES: string[];
 export declare const SETTINGS_GATEWAY_FILE_MAX_SIZE: number;
 export declare class AdminGatewayAccountAddressValidator {

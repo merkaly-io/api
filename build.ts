@@ -202,7 +202,7 @@ function collectManifestModules(
 function normalizeManifestSourcePath(sourceBase: string, sourcePath: string): string {
   const normalized = sourcePath.replace(/^src\//, '').replace(/\.ts$/, '');
 
-  if (normalized.startsWith('domain/') || normalized.startsWith('infrastructure/')) {
+  if (normalized.startsWith('tenant/') || normalized.startsWith('infrastructure/')) {
     return `src/${normalized}`;
   }
 
@@ -221,7 +221,7 @@ function publicPathBase(publicPath: string): string {
   }
 
   if (publicPath.startsWith('@/')) {
-    return publicPath.replace(/^@\//, 'domain/');
+    return publicPath.replace(/^@\//, 'tenant/');
   }
 
   throw new Error(`Unsupported public path: ${publicPath}`);
