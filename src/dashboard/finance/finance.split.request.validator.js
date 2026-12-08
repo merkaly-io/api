@@ -12,10 +12,10 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.DashboardFinanceSplitRequestValidator = void 0;
 const class_validator_1 = require("class-validator");
 const abstract_validator_1 = require("../../abstract.validator");
-const organization_enum_1 = require("../../settings/organization.enum");
+const tenant_enum_1 = require("../../settings/tenant.enum");
 class DashboardFinanceSplitRequestValidator extends abstract_validator_1.AbstractRequestValidator {
     month;
-    mode = organization_enum_1.SettingsOrganizationModeEnum.LIVE;
+    mode = tenant_enum_1.SettingsOrganizationModeEnum.LIVE;
 }
 exports.DashboardFinanceSplitRequestValidator = DashboardFinanceSplitRequestValidator;
 __decorate([
@@ -24,7 +24,7 @@ __decorate([
     __metadata("design:type", String)
 ], DashboardFinanceSplitRequestValidator.prototype, "month", void 0);
 __decorate([
-    (0, class_validator_1.IsEnum)(organization_enum_1.SettingsOrganizationModeEnum),
+    (0, class_validator_1.IsEnum)(tenant_enum_1.SettingsOrganizationModeEnum),
     (0, class_validator_1.IsOptional)(),
     __metadata("design:type", String)
 ], DashboardFinanceSplitRequestValidator.prototype, "mode", void 0);

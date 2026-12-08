@@ -1,5 +1,5 @@
 import type { SettingsGatewayCard, SettingsGatewayInvoiceStatus, SettingsGatewaySubscriptionStatus } from './gateway';
-import type { SettingsBillingPlanEnum } from './billing.enum';
+import type { SettingsBillingPlanEnum } from "./tenant.enum";
 export type SettingsBillingCard = SettingsGatewayCard;
 export interface SettingsBillingSubscription {
     id: string;

@@ -11,13 +11,13 @@ var __metadata = (this && this.__metadata) || function (k, v) {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.DashboardFinanceCashRequestValidator = void 0;
 const class_validator_1 = require("class-validator");
-const organization_enum_1 = require("../../settings/organization.enum");
+const tenant_enum_1 = require("../../settings/tenant.enum");
 class DashboardFinanceCashRequestValidator {
-    mode = organization_enum_1.SettingsOrganizationModeEnum.LIVE;
+    mode = tenant_enum_1.SettingsOrganizationModeEnum.LIVE;
 }
 exports.DashboardFinanceCashRequestValidator = DashboardFinanceCashRequestValidator;
 __decorate([
-    (0, class_validator_1.IsEnum)(organization_enum_1.SettingsOrganizationModeEnum),
+    (0, class_validator_1.IsEnum)(tenant_enum_1.SettingsOrganizationModeEnum),
     (0, class_validator_1.IsOptional)(),
     __metadata("design:type", String)
 ], DashboardFinanceCashRequestValidator.prototype, "mode", void 0);

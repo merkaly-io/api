@@ -12,16 +12,6 @@ export declare enum SettingsOrganizationSocialEnum {
     X = "x",
     YOUTUBE = "youtube"
 }
-export declare enum SettingsOrganizationStoreNameReasonEnum {
-    INVALID = "invalid",
-    RESERVED = "reserved",
-    SAME = "same",
-    TAKEN = "taken"
-}
 export declare enum SettingsOrganizationSellingErrorCodeEnum {
     NOT_SELLING = "STORE_NOT_SELLING"
-}
-export declare enum SettingsOrganizationModeEnum {
-    TEST = "test",
-    LIVE = "live"
 }

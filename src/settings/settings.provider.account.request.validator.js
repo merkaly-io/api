@@ -47,4 +47,4 @@ __decorate([
     (0, class_validator_1.Length)(0, 80),
     __metadata("design:type", String)
 ], UpdateSettingsProviderAccountRequestValidator.prototype, "label", void 0);
-//# sourceMappingURL=provider.account.request.validator.js.map
+//# sourceMappingURL=settings.provider.account.request.validator.js.map

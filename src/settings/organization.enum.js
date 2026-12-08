@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.SettingsOrganizationModeEnum = exports.SettingsOrganizationSellingErrorCodeEnum = exports.SettingsOrganizationStoreNameReasonEnum = exports.SettingsOrganizationSocialEnum = exports.SettingsOrganizationBrandingAssetEnum = void 0;
+exports.SettingsOrganizationSellingErrorCodeEnum = exports.SettingsOrganizationSocialEnum = exports.SettingsOrganizationBrandingAssetEnum = void 0;
 var SettingsOrganizationBrandingAssetEnum;
 (function (SettingsOrganizationBrandingAssetEnum) {
     SettingsOrganizationBrandingAssetEnum["FAVICON"] = "favicon";
@@ -17,20 +17,8 @@ var SettingsOrganizationSocialEnum;
     SettingsOrganizationSocialEnum["X"] = "x";
     SettingsOrganizationSocialEnum["YOUTUBE"] = "youtube";
 })(SettingsOrganizationSocialEnum || (exports.SettingsOrganizationSocialEnum = SettingsOrganizationSocialEnum = {}));
-var SettingsOrganizationStoreNameReasonEnum;
-(function (SettingsOrganizationStoreNameReasonEnum) {
-    SettingsOrganizationStoreNameReasonEnum["INVALID"] = "invalid";
-    SettingsOrganizationStoreNameReasonEnum["RESERVED"] = "reserved";
-    SettingsOrganizationStoreNameReasonEnum["SAME"] = "same";
-    SettingsOrganizationStoreNameReasonEnum["TAKEN"] = "taken";
-})(SettingsOrganizationStoreNameReasonEnum || (exports.SettingsOrganizationStoreNameReasonEnum = SettingsOrganizationStoreNameReasonEnum = {}));
 var SettingsOrganizationSellingErrorCodeEnum;
 (function (SettingsOrganizationSellingErrorCodeEnum) {
     SettingsOrganizationSellingErrorCodeEnum["NOT_SELLING"] = "STORE_NOT_SELLING";
 })(SettingsOrganizationSellingErrorCodeEnum || (exports.SettingsOrganizationSellingErrorCodeEnum = SettingsOrganizationSellingErrorCodeEnum = {}));
-var SettingsOrganizationModeEnum;
-(function (SettingsOrganizationModeEnum) {
-    SettingsOrganizationModeEnum["TEST"] = "test";
-    SettingsOrganizationModeEnum["LIVE"] = "live";
-})(SettingsOrganizationModeEnum || (exports.SettingsOrganizationModeEnum = SettingsOrganizationModeEnum = {}));
 //# sourceMappingURL=organization.enum.js.map

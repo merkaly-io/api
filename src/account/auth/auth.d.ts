@@ -43,7 +43,6 @@ export interface AccountAuthPasswordTicket {
 }
 export interface AccountAuthOrganizationMetadata {
     email?: string | null;
-    mode?: string | null;
     ORG_COUNTRY?: string | null;
     ORG_CURRENCY?: string | null;
     ORG_SIZE?: string | null;

@@ -1,4 +1,5 @@
-import { SettingsOrganizationModeEnum, SettingsOrganizationSocialEnum, SettingsOrganizationStoreNameReasonEnum } from "./organization.enum";
+import { SettingsOrganizationModeEnum } from "./tenant.enum";
+import { SettingsOrganizationSocialEnum } from "./organization.enum";
 import { SettingsOrganizationKeyEnum } from "./organization.key.enum";
 import type { SettingsBillingPlanReadiness } from './billing';
 import type { SettingsGatewaySubaccountReadinessEnum } from "./gateway.subaccount.enum";
@@ -57,11 +58,6 @@ export interface SettingsOrganizationStoreContract {
 }
 export interface SettingsOrganizationStorePayload {
     name: string;
-}
-export interface SettingsOrganizationStoreAvailabilityContract {
-    name: string;
-    available: boolean;
-    reason?: SettingsOrganizationStoreNameReasonEnum;
 }
 export interface SettingsOrganizationProfileContract {
     address: SettingsOrganizationAddressContract;

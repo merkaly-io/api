@@ -10,6 +10,7 @@ export interface FinancePaymentReportFailure {
     message: string;
     orgId: string;
     orgName: string;
+    summaryMissing?: boolean;
 }
 export interface FinancePaymentReportStore {
     attemptCount: number;
