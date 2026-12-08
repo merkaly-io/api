@@ -1,7 +1,7 @@
 import { Schema as MongoSchema, Types } from 'mongoose';
+import { AbstractEntity } from "../../../abstract.entity";
 import { AssetEntity } from "../../../assets/asset/asset.entity";
 import { CatalogProductProviderStateEnum } from "./product.supplier.enum";
-import { AbstractEntity } from "../../../abstract.entity";
 import type { CatalogCategoryEntity } from '../category/category.entity';
 import type { CatalogVariantEntity } from '../variant/variant.entity';
 import type { ContactVendorEntity } from "../../../contact/vendor/vendor.entity";

@@ -12,8 +12,8 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.FinancePaymentReportSearchRequestValidator = exports.FinancePaymentReportRangeRequestValidator = void 0;
 const class_transformer_1 = require("class-transformer");
 const class_validator_1 = require("class-validator");
-const gateway_charge_enum_1 = require("../../settings/gateway.charge.enum");
 const abstract_validator_1 = require("../../abstract.validator");
+const gateway_charge_enum_1 = require("../../settings/gateway.charge.enum");
 const payment_enum_1 = require("./payment.enum");
 class FinancePaymentReportRangeRequestValidator extends abstract_validator_1.AbstractRequestValidator {
     from;

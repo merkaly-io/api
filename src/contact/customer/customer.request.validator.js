@@ -11,8 +11,8 @@ var __metadata = (this && this.__metadata) || function (k, v) {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.UpdateContactCustomerRequestValidator = exports.CreateContactCustomerRequestValidator = void 0;
 const class_validator_1 = require("class-validator");
-const customer_enum_1 = require("./customer.enum");
 const abstract_validator_1 = require("../../abstract.validator");
+const customer_enum_1 = require("./customer.enum");
 class CreateContactCustomerRequestValidator extends abstract_validator_1.AbstractRequestValidator {
     name;
     type = customer_enum_1.ContactCustomerTypeEnum.B2C;

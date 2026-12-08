@@ -13,8 +13,8 @@ exports.CatalogVariantEntity = exports.CatalogVariantSourcingSchema = exports.Ca
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../../app.schemas");
-const asset_entity_1 = require("../../../assets/asset/asset.entity");
 const abstract_entity_1 = require("../../../abstract.entity");
+const asset_entity_1 = require("../../../assets/asset/asset.entity");
 const variant_option_entity_1 = require("./variant.option.entity");
 const cents = {
     min: 0,

@@ -12,8 +12,8 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.CreateCheckoutRequestValidator = exports.CheckoutItemRequestValidator = void 0;
 const class_transformer_1 = require("class-transformer");
 const class_validator_1 = require("class-validator");
-const gateway_charge_1 = require("../../settings/gateway.charge");
 const abstract_validator_1 = require("../../abstract.validator");
+const gateway_charge_1 = require("../../settings/gateway.charge");
 const delivery_request_validator_1 = require("./delivery.request.validator");
 class CheckoutItemRequestValidator extends abstract_validator_1.AbstractRequestValidator {
     product;

@@ -1,6 +1,6 @@
 import type { FinancePaymentMethodEnum, FinancePaymentStatusEnum } from './payment.enum';
-import type { SettingsGatewayChargeStatusEnum } from "../../settings/gateway.charge.enum";
 import type { MetaPagination } from "../../query.types";
+import type { SettingsGatewayChargeStatusEnum } from "../../settings/gateway.charge.enum";
 export type FinancePaymentReportStatus = SettingsGatewayChargeStatusEnum;
 export interface FinancePaymentReportTotal {
     amount: number;

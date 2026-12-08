@@ -13,9 +13,9 @@ exports.CatalogProductEntity = exports.CatalogProductProviderSchema = exports.Ca
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../../app.schemas");
+const abstract_entity_1 = require("../../../abstract.entity");
 const asset_entity_1 = require("../../../assets/asset/asset.entity");
 const product_supplier_enum_1 = require("./product.supplier.enum");
-const abstract_entity_1 = require("../../../abstract.entity");
 let CatalogProductPropertyEntity = class CatalogProductPropertyEntity {
     name;
     value;

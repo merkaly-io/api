@@ -12,8 +12,8 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.ContentPageEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
-const page_enum_1 = require("./page.enum");
 const abstract_entity_1 = require("../../abstract.entity");
+const page_enum_1 = require("./page.enum");
 let ContentPageEntity = class ContentPageEntity extends abstract_entity_1.AbstractEntity {
     value;
 };
