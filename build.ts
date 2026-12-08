@@ -202,7 +202,7 @@ function collectManifestModules(
 function normalizeManifestSourcePath(sourceBase: string, sourcePath: string): string {
   const normalized = sourcePath.replace(/^src\//, '').replace(/\.ts$/, '');
 
-  if (normalized.startsWith('tenant/') || normalized.startsWith('infrastructure/')) {
+  if (['tenant/', 'platform/', 'infrastructure/'].some((root) => normalized.startsWith(root))) {
     return `src/${normalized}`;
   }
 

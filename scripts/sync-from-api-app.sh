@@ -65,6 +65,7 @@ function resolveSourcePath(sourceBase, sourcePath) {
 
   if (
     normalized.startsWith('tenant/') ||
+    normalized.startsWith('platform/') || // Merkaly global data (src/platform)
     normalized.startsWith('infrastructure/') ||
     normalized.startsWith('application/') // validators of one app (e.g. application/www/validators)
   ) {

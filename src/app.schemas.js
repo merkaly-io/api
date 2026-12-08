@@ -2,11 +2,6 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.AppSchemas = void 0;
 class AppSchemas {
-    static get platform() {
-        return {
-            providerAccounts: 'providers.accounts',
-        };
-    }
     static get account() {
         return {
             carts: 'account.carts',
