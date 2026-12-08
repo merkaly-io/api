@@ -19,7 +19,7 @@
       "infrastructure/abstracts/abstract.entity",
       "infrastructure/abstracts/abstract.transition",
       "infrastructure/abstracts/abstract.validator",
-      "domain/catalog/enums/relation.status.enum"
+      "tenant/catalog/enums/relation.status.enum"
     ],
     "@/account": {
       "cart": [
@@ -120,19 +120,19 @@
     "@/inventory": {
       "catalog": {
         "category": [
-          "domain/catalog/entities/category.entity",
-          "domain/catalog/validators/category/request.validator"
+          "tenant/catalog/entities/category.entity",
+          "tenant/catalog/validators/category/request.validator"
         ],
         "product": [
-          "domain/catalog/entities/product.entity",
-          "domain/catalog/validators/product/request.validator",
-          "domain/catalog/enums/product.supplier.enum",
-          "domain/catalog/types/product"
+          "tenant/catalog/entities/product.entity",
+          "tenant/catalog/validators/product/request.validator",
+          "tenant/catalog/enums/product.supplier.enum",
+          "tenant/catalog/types/product"
         ],
         "variant": [
-          "domain/catalog/entities/variant.entity",
-          "domain/catalog/entities/variant.option.entity",
-          "domain/catalog/validators/variant/request.validator"
+          "tenant/catalog/entities/variant.entity",
+          "tenant/catalog/entities/variant.option.entity",
+          "tenant/catalog/validators/variant/request.validator"
         ]
       }
     },
