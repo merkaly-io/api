@@ -1,5 +1,5 @@
 import { AbstractRequestValidator } from "../../abstract.validator";
-import { SettingsOrganizationModeEnum } from "../../settings/organization.enum";
+import { SettingsOrganizationModeEnum } from "../../settings/tenant.enum";
 import type { DashboardClientPayload } from "./client";
 export declare class DashboardSearchClientsRequestValidator extends AbstractRequestValidator {
     page?: number;

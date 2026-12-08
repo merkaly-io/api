@@ -13,7 +13,7 @@ exports.DashboardUpdateClientRequestValidator = exports.DashboardClientParamsReq
 const class_transformer_1 = require("class-transformer");
 const class_validator_1 = require("class-validator");
 const abstract_validator_1 = require("../../abstract.validator");
-const organization_enum_1 = require("../../settings/organization.enum");
+const tenant_enum_1 = require("../../settings/tenant.enum");
 class DashboardSearchClientsRequestValidator extends abstract_validator_1.AbstractRequestValidator {
     page;
     limit;
@@ -52,7 +52,7 @@ class DashboardUpdateClientRequestValidator extends abstract_validator_1.Abstrac
 }
 exports.DashboardUpdateClientRequestValidator = DashboardUpdateClientRequestValidator;
 __decorate([
-    (0, class_validator_1.IsEnum)(organization_enum_1.SettingsOrganizationModeEnum),
+    (0, class_validator_1.IsEnum)(tenant_enum_1.SettingsOrganizationModeEnum),
     __metadata("design:type", String)
 ], DashboardUpdateClientRequestValidator.prototype, "mode", void 0);
 //# sourceMappingURL=account.clients.request.validator.js.map

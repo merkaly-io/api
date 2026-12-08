@@ -1,5 +1,5 @@
 import type { DashboardTenantStoreFailure } from './store';
-import type { SettingsOrganizationModeEnum } from "../../settings/organization.enum";
+import type { SettingsOrganizationModeEnum } from "../../settings/tenant.enum";
 export interface DashboardFinanceSplitMerchant {
     pending: number;
     released: number;

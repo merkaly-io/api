@@ -1,4 +1,5 @@
-import type { SettingsProviderAccountStatusEnum, SettingsProviderEnum } from "./provider.enum";
+import type { SettingsProviderAccount } from './provider.account';
+import type { SettingsProviderAccountStatusEnum, SettingsProviderEnum } from './provider.enum';
 export interface SettingsProviderAccountPoolMeta {
     authorization: SettingsProviderAccountAuthorization | null;
     waiting: number;
@@ -21,4 +22,8 @@ export interface SettingsProviderAccountUpdateRequest {
     account: string;
     status?: SettingsProviderAccountStatusEnum;
     label?: string | null;
+}
+export interface PlatformProviderAccountList {
+    accounts: SettingsProviderAccount[];
+    authorization: SettingsProviderAccountAuthorization | null;
 }

@@ -1,4 +1,4 @@
-import type { SettingsOrganizationModeEnum } from "../../settings/organization.enum";
+import type { SettingsOrganizationModeEnum } from "../../settings/tenant.enum";
 export interface DashboardTenantStore {
     orgId: string;
     orgName: string;

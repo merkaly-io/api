@@ -1,6 +1,5 @@
 import type { DashboardTenantStore, DashboardTenantStoreFailure } from './store';
-import type { SettingsBillingPlanEnum } from "../../settings/billing.enum";
-import type { SettingsOrganizationModeEnum } from "../../settings/organization.enum";
+import type { SettingsBillingPlanEnum, SettingsOrganizationModeEnum } from "../../settings/tenant.enum";
 export interface DashboardFinanceRevenueTotal {
     amount: number;
     count: number;

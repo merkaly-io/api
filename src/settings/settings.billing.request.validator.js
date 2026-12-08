@@ -12,13 +12,13 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.AdminUpdateBillingPlanRequestValidator = void 0;
 const class_validator_1 = require("class-validator");
 const abstract_validator_1 = require("../abstract.validator");
-const billing_enum_1 = require("./billing.enum");
+const tenant_enum_1 = require("./tenant.enum");
 class AdminUpdateBillingPlanRequestValidator extends abstract_validator_1.AbstractRequestValidator {
     plan;
 }
 exports.AdminUpdateBillingPlanRequestValidator = AdminUpdateBillingPlanRequestValidator;
 __decorate([
-    (0, class_validator_1.IsEnum)(billing_enum_1.SettingsBillingPlanEnum),
+    (0, class_validator_1.IsEnum)(tenant_enum_1.SettingsBillingPlanEnum),
     __metadata("design:type", String)
 ], AdminUpdateBillingPlanRequestValidator.prototype, "plan", void 0);
 //# sourceMappingURL=settings.billing.request.validator.js.map

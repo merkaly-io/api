@@ -1,13 +1,9 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.SettingsBillingErrorCodeEnum = exports.SETTINGS_BILLING_PAID_PLANS = exports.SettingsBillingPlanEnum = void 0;
-var SettingsBillingPlanEnum;
-(function (SettingsBillingPlanEnum) {
-    SettingsBillingPlanEnum["FREE"] = "FREE";
-    SettingsBillingPlanEnum["VARIABLE"] = "VARIABLE";
-})(SettingsBillingPlanEnum || (exports.SettingsBillingPlanEnum = SettingsBillingPlanEnum = {}));
+exports.SettingsBillingErrorCodeEnum = exports.SETTINGS_BILLING_PAID_PLANS = void 0;
+const tenant_enum_1 = require("./tenant.enum");
 exports.SETTINGS_BILLING_PAID_PLANS = [
-    SettingsBillingPlanEnum.VARIABLE,
+    tenant_enum_1.SettingsBillingPlanEnum.VARIABLE,
 ];
 var SettingsBillingErrorCodeEnum;
 (function (SettingsBillingErrorCodeEnum) {
