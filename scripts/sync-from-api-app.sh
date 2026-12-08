@@ -481,14 +481,27 @@ for (const [publicPath, node] of Object.entries(manifest.paths)) {
 const copiedTargets = new Set();
 const copiedFiles = [];
 const targetBySourcePath = new Map();
+const sourceByTargetPath = new Map(); // one source per package file: a name clash would overwrite types silently
+const collisions = [];
 
 for (const group of exportGroups) {
   for (const file of group.sources) {
-    targetBySourcePath.set(
-      normalizeImportSource(file.sourcePath),
-      file.targetPath,
-    );
+    const source = normalizeImportSource(file.sourcePath);
+    const previous = sourceByTargetPath.get(file.targetPath);
+
+    if (previous && previous !== source) {
+      collisions.push(`  src/${file.targetPath}: ${previous} and ${source}`);
+    }
+
+    sourceByTargetPath.set(file.targetPath, previous ?? source);
+    targetBySourcePath.set(source, file.targetPath);
   }
+}
+
+if (collisions.length) {
+  throw new Error(
+    `Different api files land on the same package file (rename one in the api):\n${collisions.join('\n')}`,
+  );
 }
 
 targetBySourcePath.set('infrastructure/abstracts/abstract.repository', 'repository.types');
