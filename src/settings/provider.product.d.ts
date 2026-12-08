@@ -1,4 +1,4 @@
-import type { SettingsProviderErrorCodeEnum, SettingsProviderEnum } from './provider.enum';
+import type { SettingsProviderErrorCodeEnum, SettingsProviderEnum } from "./provider.enum";
 import type { AssetType } from "../assets/asset/asset.enum";
 export interface SettingsProviderProductAsset {
     type: AssetType;

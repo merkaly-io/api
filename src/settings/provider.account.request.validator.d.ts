@@ -1,5 +1,5 @@
 import { AbstractRequestValidator } from "../abstract.validator";
-import { SettingsProviderAccountStatusEnum } from './provider.enum';
+import { SettingsProviderAccountStatusEnum } from "./provider.enum";
 export declare class CreateSettingsProviderAccountRequestValidator extends AbstractRequestValidator {
     code: string;
     state: string;

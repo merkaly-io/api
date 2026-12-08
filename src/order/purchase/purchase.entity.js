@@ -15,9 +15,9 @@ const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../app.schemas");
 const abstract_entity_1 = require("../../abstract.entity");
 const transaction_entity_1 = require("../../transaction.entity");
+const provider_enum_1 = require("../../settings/provider.enum");
 const vendor_entity_1 = require("../../contact/vendor/vendor.entity");
 const purchase_item_schema_1 = require("../schemas/purchase.item.schema");
-const provider_enum_1 = require("../../settings/provider.enum");
 const purchase_enum_1 = require("./purchase.enum");
 const isCentsOrNull = (value) => value == null || Number.isInteger(value);
 let OrderPurchaseProviderErrorEntity = class OrderPurchaseProviderErrorEntity {
