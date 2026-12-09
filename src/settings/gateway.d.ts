@@ -49,6 +49,7 @@ export interface SettingsGatewayChargeVoucher {
     url: string;
     code: string;
     expiresAt: Date | string;
+    simulateUrl?: string | null;
 }
 export interface SettingsGatewayCharge {
     id: string;

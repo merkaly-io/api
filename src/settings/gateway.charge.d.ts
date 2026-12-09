@@ -12,6 +12,7 @@ export interface SettingsGatewayChargeConfirmation {
 export interface SettingsGatewayChargeVoucher {
     url: string;
     code: string;
+    simulateUrl?: string | null;
 }
 export interface SettingsGatewayCharge {
     amount: number;
