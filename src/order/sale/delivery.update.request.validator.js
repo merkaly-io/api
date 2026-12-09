@@ -29,7 +29,7 @@ class UpdateSaleDeliveryRecipientRequestValidator extends abstract_validator_1.A
     email;
     phone;
     document;
-    birthday;
+    birthDate;
 }
 exports.UpdateSaleDeliveryRecipientRequestValidator = UpdateSaleDeliveryRecipientRequestValidator;
 __decorate([
@@ -60,10 +60,10 @@ __decorate([
 ], UpdateSaleDeliveryRecipientRequestValidator.prototype, "document", void 0);
 __decorate([
     Sent(),
-    (0, person_validator_1.IsBirthday)(),
+    (0, person_validator_1.IsBirthDate)(),
     (0, class_transformer_1.Transform)(transform_validator_1.trim),
     __metadata("design:type", String)
-], UpdateSaleDeliveryRecipientRequestValidator.prototype, "birthday", void 0);
+], UpdateSaleDeliveryRecipientRequestValidator.prototype, "birthDate", void 0);
 class UpdateSaleDeliveryAddressRequestValidator extends abstract_validator_1.AbstractRequestValidator {
     zipCode;
     street;

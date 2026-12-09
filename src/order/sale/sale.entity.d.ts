@@ -9,7 +9,7 @@ export declare class OrderSaleDeliveryRecipientEntity {
     email: string;
     phone: string;
     document: string;
-    birthday?: string;
+    birthDate?: string;
 }
 export declare const OrderSaleDeliveryRecipientSchema: MongoSchema<OrderSaleDeliveryRecipientEntity, import("mongoose").Model<OrderSaleDeliveryRecipientEntity, any, any, any, import("mongoose").Document<unknown, any, OrderSaleDeliveryRecipientEntity, any, {}> & OrderSaleDeliveryRecipientEntity & {
     _id: import("mongoose").Types.ObjectId;

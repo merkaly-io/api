@@ -99,7 +99,7 @@ __decorate([
     __metadata("design:type", String)
 ], AdminGatewayAccountPersonValidator.prototype, "taxId", void 0);
 __decorate([
-    (0, person_validator_1.IsBirthday)(),
+    (0, person_validator_1.IsBirthDate)(),
     __metadata("design:type", String)
 ], AdminGatewayAccountPersonValidator.prototype, "birthDate", void 0);
 __decorate([

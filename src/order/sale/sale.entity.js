@@ -24,7 +24,7 @@ let OrderSaleDeliveryRecipientEntity = class OrderSaleDeliveryRecipientEntity {
     email;
     phone;
     document;
-    birthday;
+    birthDate;
 };
 exports.OrderSaleDeliveryRecipientEntity = OrderSaleDeliveryRecipientEntity;
 __decorate([
@@ -46,7 +46,7 @@ __decorate([
 __decorate([
     (0, mongoose_1.Prop)({ default: null, trim: true, type: String }),
     __metadata("design:type", String)
-], OrderSaleDeliveryRecipientEntity.prototype, "birthday", void 0);
+], OrderSaleDeliveryRecipientEntity.prototype, "birthDate", void 0);
 exports.OrderSaleDeliveryRecipientEntity = OrderSaleDeliveryRecipientEntity = __decorate([
     (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
 ], OrderSaleDeliveryRecipientEntity);

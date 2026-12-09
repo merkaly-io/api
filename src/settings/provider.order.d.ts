@@ -11,7 +11,7 @@ export interface SettingsProviderOrderRecipient {
     email: string;
     phone: string;
     document: string;
-    birthday?: string;
+    birthDate?: string;
 }
 export interface SettingsProviderOrderAddress {
     zipCode: string;
