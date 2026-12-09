@@ -48,7 +48,7 @@ export interface DashboardClientOrderDelivery {
         zipCode: string;
     } | null;
     recipient: {
-        birthday: string | null;
+        birthDate: string | null;
         document: string;
         email: string;
         name: string;

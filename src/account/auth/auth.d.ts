@@ -27,6 +27,15 @@ export interface AccountIdentityProfile {
     birthDate: string;
     cpf: string;
 }
+export interface AccountAddressProfile {
+    city: string;
+    complement?: string;
+    district: string;
+    number?: string;
+    postalCode: string;
+    state: string;
+    street: string;
+}
 export interface AccountAuthMembership {
     id: string;
     name: string;

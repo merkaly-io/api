@@ -7,7 +7,7 @@ export declare class SaleDeliveryRecipientRequestValidator extends AbstractReque
     email: string;
     phone: string;
     document: string;
-    birthday?: string;
+    birthDate?: string;
 }
 export declare class SaleDeliveryAddressRequestValidator extends AbstractRequestValidator {
     zipCode: string;

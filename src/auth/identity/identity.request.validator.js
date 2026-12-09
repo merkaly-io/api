@@ -25,7 +25,7 @@ __decorate([
     __metadata("design:type", String)
 ], SaveAccountIdentityRequestValidator.prototype, "cpf", void 0);
 __decorate([
-    (0, person_validator_1.IsBirthday)(),
+    (0, person_validator_1.IsBirthDate)(),
     (0, class_transformer_1.Transform)(transform_validator_1.trim),
     __metadata("design:type", String)
 ], SaveAccountIdentityRequestValidator.prototype, "birthDate", void 0);

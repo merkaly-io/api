@@ -44,14 +44,14 @@ exports.BRAZIL_STATES = [
     'SP',
     'TO',
 ];
-function BirthdayForBrazil() {
+function BirthDateForBrazil() {
     return (0, class_validator_1.ValidateBy)({
-        name: 'birthdayForBrazil',
+        name: 'birthDateForBrazil',
         validator: {
-            defaultMessage: () => 'recipient.birthday is required for deliveries to Brazil',
+            defaultMessage: () => 'recipient.birthDate is required for deliveries to Brazil',
             validate: (recipient, args) => {
                 const { address } = args.object;
-                return address?.country !== 'BR' || Boolean(recipient?.birthday);
+                return address?.country !== 'BR' || Boolean(recipient?.birthDate);
             },
         },
     });
@@ -74,7 +74,7 @@ class SaleDeliveryRecipientRequestValidator extends abstract_validator_1.Abstrac
     email;
     phone;
     document;
-    birthday;
+    birthDate;
 }
 exports.SaleDeliveryRecipientRequestValidator = SaleDeliveryRecipientRequestValidator;
 __decorate([
@@ -100,11 +100,11 @@ __decorate([
     __metadata("design:type", String)
 ], SaleDeliveryRecipientRequestValidator.prototype, "document", void 0);
 __decorate([
-    (0, person_validator_1.IsBirthday)(),
+    (0, person_validator_1.IsBirthDate)(),
     (0, class_validator_1.IsOptional)(),
     (0, class_transformer_1.Transform)(transform_validator_1.trim),
     __metadata("design:type", String)
-], SaleDeliveryRecipientRequestValidator.prototype, "birthday", void 0);
+], SaleDeliveryRecipientRequestValidator.prototype, "birthDate", void 0);
 class SaleDeliveryAddressRequestValidator extends abstract_validator_1.AbstractRequestValidator {
     zipCode;
     street;
@@ -178,7 +178,7 @@ class SaleDeliveryRequestValidator extends abstract_validator_1.AbstractRequestV
 exports.SaleDeliveryRequestValidator = SaleDeliveryRequestValidator;
 __decorate([
     (0, class_validator_1.IsDefined)(),
-    BirthdayForBrazil(),
+    BirthDateForBrazil(),
     FullNameForBrazil(),
     (0, class_transformer_1.Type)(() => SaleDeliveryRecipientRequestValidator),
     (0, class_validator_1.ValidateNested)(),

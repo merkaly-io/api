@@ -1,10 +1,10 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.BIRTHDAY_MIN_AGE = void 0;
+exports.BIRTH_DATE_MIN_AGE = void 0;
 exports.isCpf = isCpf;
 exports.IsCpf = IsCpf;
-exports.isBirthday = isBirthday;
-exports.IsBirthday = IsBirthday;
+exports.isBirthDate = isBirthDate;
+exports.IsBirthDate = IsBirthDate;
 exports.isFullName = isFullName;
 const brazilian_utils_1 = require("@brazilian-utils/brazilian-utils");
 const class_validator_1 = require("class-validator");
@@ -20,8 +20,8 @@ function IsCpf() {
         },
     });
 }
-exports.BIRTHDAY_MIN_AGE = 16;
-function isBirthday(value, today = new Date()) {
+exports.BIRTH_DATE_MIN_AGE = 16;
+function isBirthDate(value, today = new Date()) {
     const [, y, m, d] = (typeof value === 'string' && value.match(/^(\d{4})-(\d{2})-(\d{2})$/)) || [];
     if (!y)
         return false;
@@ -32,17 +32,17 @@ function isBirthday(value, today = new Date()) {
         date.getUTCDate() !== day) {
         return false;
     }
-    const birthdayPassed = today.getUTCMonth() > month - 1 ||
+    const anniversaryPassed = today.getUTCMonth() > month - 1 ||
         (today.getUTCMonth() === month - 1 && today.getUTCDate() >= day);
-    const age = today.getUTCFullYear() - year - (birthdayPassed ? 0 : 1);
-    return age >= exports.BIRTHDAY_MIN_AGE;
+    const age = today.getUTCFullYear() - year - (anniversaryPassed ? 0 : 1);
+    return age >= exports.BIRTH_DATE_MIN_AGE;
 }
-function IsBirthday() {
+function IsBirthDate() {
     return (0, class_validator_1.ValidateBy)({
-        name: 'isBirthday',
+        name: 'isBirthDate',
         validator: {
-            defaultMessage: () => `$property must be a real date (YYYY-MM-DD) of someone aged ${exports.BIRTHDAY_MIN_AGE} or older`,
-            validate: (value) => isBirthday(value),
+            defaultMessage: () => `$property must be a real date (YYYY-MM-DD) of someone aged ${exports.BIRTH_DATE_MIN_AGE} or older`,
+            validate: (value) => isBirthDate(value),
         },
     });
 }

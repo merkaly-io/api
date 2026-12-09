@@ -216,6 +216,9 @@
     "@/auth": {
       "identity": [
         "application/auth/validators/identity.request.validator"
+      ],
+      "address": [
+        "application/auth/validators/address.request.validator"
       ]
     },
     "@/www": {
