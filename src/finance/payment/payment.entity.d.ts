@@ -10,6 +10,7 @@ import type { FinanceRefundEntity } from '../refund/refund.entity';
 export interface FinancePaymentVoucherDetails {
     url: string;
     code: string;
+    simulateUrl?: string | null;
 }
 export type FinancePaymentGatewayDetails = FinancePaymentVoucherDetails;
 export declare class FinancePaymentGatewayEntity {
