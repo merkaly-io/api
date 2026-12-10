@@ -20,5 +20,6 @@ var SettingsOrganizationSocialEnum;
 var SettingsOrganizationSellingErrorCodeEnum;
 (function (SettingsOrganizationSellingErrorCodeEnum) {
     SettingsOrganizationSellingErrorCodeEnum["NOT_SELLING"] = "STORE_NOT_SELLING";
+    SettingsOrganizationSellingErrorCodeEnum["PAYMENTS_UNAVAILABLE"] = "STORE_PAYMENTS_UNAVAILABLE";
 })(SettingsOrganizationSellingErrorCodeEnum || (exports.SettingsOrganizationSellingErrorCodeEnum = SettingsOrganizationSellingErrorCodeEnum = {}));
 //# sourceMappingURL=organization.enum.js.map
