@@ -13,5 +13,6 @@ export declare enum SettingsOrganizationSocialEnum {
     YOUTUBE = "youtube"
 }
 export declare enum SettingsOrganizationSellingErrorCodeEnum {
-    NOT_SELLING = "STORE_NOT_SELLING"
+    NOT_SELLING = "STORE_NOT_SELLING",
+    PAYMENTS_UNAVAILABLE = "STORE_PAYMENTS_UNAVAILABLE"
 }
