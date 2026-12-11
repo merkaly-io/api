@@ -63,8 +63,7 @@ export interface SettingsProviderProductSource {
     offers: SettingsProviderProductVariant[];
 }
 export interface SettingsProviderProductImportRequest {
-    url: string;
-    markup?: number;
+    urls: string[];
 }
 export interface SettingsProviderProductSyncRequest {
     product: string;

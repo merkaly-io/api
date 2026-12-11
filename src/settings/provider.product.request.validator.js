@@ -21,15 +21,17 @@ __decorate([
     (0, class_validator_1.Length)(0, 2048),
     __metadata("design:type", String)
 ], PreviewSettingsProviderProductRequestValidator.prototype, "url", void 0);
-class ImportSettingsProviderProductRequestValidator extends PreviewSettingsProviderProductRequestValidator {
-    markup;
+class ImportSettingsProviderProductRequestValidator extends abstract_validator_1.AbstractRequestValidator {
+    urls;
 }
 exports.ImportSettingsProviderProductRequestValidator = ImportSettingsProviderProductRequestValidator;
 __decorate([
-    (0, class_validator_1.IsOptional)(),
-    (0, class_validator_1.IsNumber)({ allowNaN: false, allowInfinity: false, maxDecimalPlaces: 2 }),
-    (0, class_validator_1.Min)(0),
-    (0, class_validator_1.Max)(1000),
-    __metadata("design:type", Number)
-], ImportSettingsProviderProductRequestValidator.prototype, "markup", void 0);
+    (0, class_validator_1.IsArray)(),
+    (0, class_validator_1.ArrayMinSize)(1),
+    (0, class_validator_1.ArrayMaxSize)(20),
+    (0, class_validator_1.ArrayUnique)(),
+    (0, class_validator_1.IsUrl)({ require_protocol: true }, { each: true }),
+    (0, class_validator_1.Length)(0, 2048, { each: true }),
+    __metadata("design:type", Array)
+], ImportSettingsProviderProductRequestValidator.prototype, "urls", void 0);
 //# sourceMappingURL=provider.product.request.validator.js.map
