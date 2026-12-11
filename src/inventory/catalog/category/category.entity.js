@@ -9,20 +9,39 @@ var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CatalogCategoryEntity = void 0;
+exports.CatalogCategoryEntity = exports.CatalogCategoryProviderSchema = exports.CatalogCategoryProviderEntity = void 0;
 const mongoose_1 = require("@nestjs/mongoose");
 const mongoose_2 = require("mongoose");
 const app_schemas_1 = require("../../../app.schemas");
 const abstract_entity_1 = require("../../../abstract.entity");
+const provider_enum_1 = require("../../../settings/provider.enum");
 const relation_status_enum_1 = require("../../../relation.status.enum");
 const productsRef = app_schemas_1.AppSchemas.catalog.products;
 const categoriesRef = app_schemas_1.AppSchemas.catalog.categories;
 const assetsRef = app_schemas_1.AppSchemas.assets.files;
+let CatalogCategoryProviderEntity = class CatalogCategoryProviderEntity {
+    name;
+    categoryId;
+};
+exports.CatalogCategoryProviderEntity = CatalogCategoryProviderEntity;
+__decorate([
+    (0, mongoose_1.Prop)({ enum: provider_enum_1.SettingsProviderEnum, required: true, type: String }),
+    __metadata("design:type", String)
+], CatalogCategoryProviderEntity.prototype, "name", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true, trim: true, type: String }),
+    __metadata("design:type", String)
+], CatalogCategoryProviderEntity.prototype, "categoryId", void 0);
+exports.CatalogCategoryProviderEntity = CatalogCategoryProviderEntity = __decorate([
+    (0, mongoose_1.Schema)({ _id: false, timestamps: false, versionKey: false })
+], CatalogCategoryProviderEntity);
+exports.CatalogCategoryProviderSchema = mongoose_1.SchemaFactory.createForClass(CatalogCategoryProviderEntity);
 let CatalogCategoryEntity = class CatalogCategoryEntity extends abstract_entity_1.AbstractEntity {
     name;
     description;
     icon;
     parent;
+    provider;
     posterId;
     poster;
     children = [];
@@ -46,6 +65,10 @@ __decorate([
     (0, mongoose_1.Prop)({ ref: categoriesRef, type: mongoose_2.Types.ObjectId, default: null }),
     __metadata("design:type", CatalogCategoryEntity)
 ], CatalogCategoryEntity.prototype, "parent", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: null, type: exports.CatalogCategoryProviderSchema }),
+    __metadata("design:type", CatalogCategoryProviderEntity)
+], CatalogCategoryEntity.prototype, "provider", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, type: mongoose_2.Types.ObjectId }),
     __metadata("design:type", String)

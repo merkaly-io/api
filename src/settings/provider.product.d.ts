@@ -36,9 +36,15 @@ export interface SettingsProviderProductShipping {
         max?: number;
     };
 }
+export interface SettingsProviderCategory {
+    externalCategoryId: string;
+    externalParentId: string | null;
+    name: string;
+}
 export interface SettingsProviderProduct {
     provider: SettingsProviderEnum;
     externalProductId: string;
+    externalCategoryId?: string | null;
     name: string;
     description: string;
     assets: SettingsProviderProductAsset[];
