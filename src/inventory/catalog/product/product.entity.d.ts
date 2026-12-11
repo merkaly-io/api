@@ -43,6 +43,7 @@ export declare class CatalogProductEntity extends AbstractEntity {
     name: string;
     description?: string;
     active: boolean;
+    setupPending: boolean;
     vendor?: ContactVendorEntity;
     provider?: CatalogProductProviderEntity | null;
     properties?: CatalogProductPropertyEntity[];

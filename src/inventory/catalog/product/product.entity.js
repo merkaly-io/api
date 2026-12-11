@@ -90,6 +90,7 @@ let CatalogProductEntity = class CatalogProductEntity extends abstract_entity_1.
     name;
     description;
     active;
+    setupPending;
     vendor;
     provider;
     properties;
@@ -120,6 +121,10 @@ __decorate([
     (0, mongoose_1.Prop)({ default: true, type: Boolean }),
     __metadata("design:type", Boolean)
 ], CatalogProductEntity.prototype, "active", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: false, type: Boolean }),
+    __metadata("design:type", Boolean)
+], CatalogProductEntity.prototype, "setupPending", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ default: null, ref: app_schemas_1.AppSchemas.contact.vendors, type: mongoose_2.Schema.Types.ObjectId }),
     __metadata("design:type", Function)
